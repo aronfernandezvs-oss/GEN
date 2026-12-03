@@ -9,7 +9,7 @@
   --line: #315e33;
   --text: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
   --display: "Bricolage Grotesque", var(--text);
-  --radar-size: min(790px, 92vw, max(320px, calc(100svh - 132px)));
+  --radar-size: min(790px, calc(100vw - 360px), max(320px, calc(100svh - 132px)));
 }
 * { box-sizing: border-box }
 body { margin: 0; background: var(--black); color: var(--bright); font: 1rem/1.5 var(--text) }
@@ -408,19 +408,41 @@ h1, h2, h3, p { margin: 0 }
   .facts { grid-template-columns: minmax(0, 1fr) }
 }
 
-@media (max-width: 1180px) {
-  .radar-screen { grid-template: "title title" "location sectors" "radar radar" 1fr "footer footer" / repeat(2, minmax(0, 1fr)); gap: 6px 12px }
-  .radar-controls { display: flex; flex-wrap: wrap; width: auto; gap: 5px }
-  .location-options { justify-self: start }
-  .sector-options { justify-self: end; justify-content: end }
-  .radar-options summary { min-height: 40px }
-  .radar-stage { justify-self: center }
+@media (max-width: 900px) {
+  .radar-screen {
+    --radar-size: min(640px, 100%, max(320px, calc(100svh - 132px)));
+    grid-template: "title title" auto "radar radar" auto "location sectors" auto "footer footer" 1fr / repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+  }
+  .radar-stage { width: 100%; display: grid; justify-items: center }
+  .radar-controls { width: min(100%, 310px); justify-self: end }
+  .sector-options { justify-self: start }
+  .filter-menu {
+    position: static;
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    margin-top: 4px;
+    box-shadow: none;
+  }
+  .filter-option { min-height: 44px }
 }
 @media (max-width: 560px) {
-  .radar-screen { padding: 16px 10px 11px }
-  .radar-options summary { font-size: .86rem; padding-inline: 7px }
+  .radar-screen {
+    --radar-size: min(100%, 480px);
+    grid-template: "title" auto "radar" auto "location" auto "sectors" auto "footer" 1fr / minmax(0, 1fr);
+    padding: 18px 14px 12px;
+    gap: 8px;
+  }
   .radar-title { padding-bottom: 4px }
-  .results { grid-template-columns: minmax(0, 1fr) }
+  .radar-stage { padding-bottom: 14px }
+  .radar-controls { width: min(100%, 480px); justify-self: center }
+  .radar-options summary { min-height: 48px; font-size: .96rem; padding-inline: 12px }
+  .sector-content { gap: 2px; width: 26% }
+  .sector-name { font-size: clamp(.64rem, 2.6vw, .86rem) }
+  .sector-count { font-size: clamp(.86rem, 3.5vw, 1.05rem) }
+  .radar-sector:nth-of-type(6) { --x:22%; --y:63% }
 }
 @media (prefers-reduced-motion: reduce) {
   .radar-sweep { animation: none }
