@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#050b06">
+<title>Generación de Oportunidades</title>
+<meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
+<link rel="stylesheet" href="estilos.css">
+<script defer src="catalogo.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<main class="radar-screen" id="radar" aria-labelledby="radar-title">
+  <header class="radar-title">
+    <h1 id="radar-title">Generación de Oportunidades</h1>
+  </header>
+  <aside class="radar-controls location-options" id="location-controls" aria-label="Ubicación">
+    <details class="radar-options">
+      <summary><span>Ubicación <small id="ubicacion-activa" class="filter-selection"></small></span></summary>
+      <div class="filter-menu option-list" id="ubicacion" role="group" aria-label="Elegir ubicación"></div>
+    </details>
+  </aside>
+  <aside class="radar-controls sector-options" id="sector-controls" aria-label="Sector y condiciones">
+    <details class="radar-options">
+      <summary><span>Sectorización <small id="tema-activo" class="filter-selection"></small></span></summary>
+      <div class="filter-menu option-list" id="temas" role="group" aria-label="Elegir uno o varios temas"></div>
+    </details>
+    <details class="radar-options">
+      <summary><span>Modalidad <small id="modalidad-activa" class="filter-selection"></small></span></summary>
+      <div class="filter-menu option-list" id="modalidad" role="group" aria-label="Elegir una o varias modalidades"></div>
+    </details>
+  </aside>
+  <div class="radar-stage" id="radar-stage">
+    <div class="radar-bezel">
+      <div class="radar-face" role="group" aria-label="Tipos de oportunidades">
+        <div class="radar-sweep" aria-hidden="true"></div>
+        <div class="radar-hub" aria-hidden="true"></div>
+        <button class="radar-sector" type="button" data-sector="Trabajo">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">◇</span>
+            <span class="sector-name">Trabajo</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Pasantía">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">＋</span>
+            <span class="sector-name">Pasantías</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Beca">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">✦</span>
+            <span class="sector-name">Becas</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Curso">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">▤</span>
+            <span class="sector-name">Cursos</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Voluntariado">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">♡</span>
+            <span class="sector-name">Voluntariado</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Eventos y concursos">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">✧</span>
+            <span class="sector-name">Eventos y convocatorias</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Financiamiento">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">◉</span>
+            <span class="sector-name">Fondos</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+        <button class="radar-sector" type="button" data-sector="Intercambio">
+          <span class="sector-content">
+            <span class="sector-icon" aria-hidden="true">⇄</span>
+            <span class="sector-name">Intercambios</span>
+            <span class="sector-count" aria-hidden="true"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+  </div>
+  <section id="panel" class="results-page" aria-labelledby="panel-titulo" hidden>
+    <header class="panel-head">
+      <a id="volver-radar" class="back-link" href="#radar">← Volver al radar</a>
+      <h2 id="panel-titulo" tabindex="-1">Oportunidades</h2>
+      <p id="panel-meta" role="status"></p>
+    </header>
+    <section id="resultados" class="results" aria-label="Oportunidades"></section>
+  </section>
+  <footer class="radar-footer">La Paz</footer>
+</main>
+</body>
+</html>
