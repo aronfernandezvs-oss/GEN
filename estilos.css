@@ -1,5 +1,5 @@
-@font-face { font-family:"Instrument Sans"; src:url("instrument-sans.woff2") format("woff2"); font-display:swap; font-weight:400 700 }
-@font-face { font-family:"Bricolage Grotesque"; src:url("bricolage-grotesque.woff2") format("woff2"); font-display:swap; font-weight:400 800 }
+@font-face { font-family:"Instrument Sans"; src:url("fonts/instrument-sans.woff2") format("woff2"); font-display:swap; font-weight:400 700 }
+@font-face { font-family:"Bricolage Grotesque"; src:url("fonts/bricolage-grotesque.woff2") format("woff2"); font-display:swap; font-weight:400 800 }
 :root {
   color-scheme: dark;
   --black: #050b06;
@@ -40,6 +40,27 @@ h1, h2, h3, p { margin: 0 }
   color: var(--bright);
   text-shadow: 0 0 18px #64ff5960;
 }
+.radar-shortcuts {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 12px;
+}
+.radar-shortcuts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  padding: 6px 12px;
+  border: 1px solid var(--line);
+  border-radius: 5px;
+  background: #0a170c;
+  color: var(--bright);
+  font-size: .88rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.radar-shortcuts a:hover, .radar-shortcuts a[aria-current="page"] { border-color: var(--signal); background: #183619 }
 .radar-stage { grid-area: radar; padding: 6px 0 }
 .radar-footer { grid-area: footer; color: var(--muted); text-align: center; font-size: .78rem; padding-top: 11px }
 
@@ -455,3 +476,37 @@ h1, h2, h3, p { margin: 0 }
 @media (prefers-reduced-motion: reduce) {
   .radar-sweep { animation: none }
 }
+
+.eligibility {
+  padding: 8px 11px;
+  border-left: 3px solid #287247;
+  border-radius: 3px;
+  background: #dceedd;
+  color: #163625;
+  font-weight: 650;
+}
+.application-tracker {
+  display: grid;
+  gap: 10px;
+  border-top: 1px solid #b9d3bf;
+  padding-top: 10px;
+  color: #173e2b;
+}
+.application-tracker label { display: grid; gap: 4px; font-weight: 700 }
+.application-tracker select, .application-tracker textarea, .application-tracker button {
+  color-scheme: light;
+  color: #173e2b;
+  background: #fff;
+  border: 1px solid #9fbaa6;
+  border-radius: 5px;
+  padding: 7px 9px;
+  min-height: 40px;
+  font: inherit;
+  font-weight: 500;
+  min-width: 0;
+}
+.application-tracker textarea { width: 100%; resize: vertical }
+.application-tracker button:hover { background: #dceedd }
+.reminder-controls { display: flex; align-items: end; flex-wrap: wrap; gap: 8px }
+.tracker-help { font-size: .875rem }
+.profile-area { margin-top: 10px; font-weight: 700 }

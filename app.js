@@ -2,6 +2,7 @@
   const byId = id => document.getElementById(id);
   const base = globalThis.radarBase;
   const dateFormat = new Intl.DateTimeFormat("es-BO", {dateStyle:"medium", timeZone:"America/La_Paz"});
+  const dateTime = new Intl.DateTimeFormat("es-BO", {dateStyle:"medium", timeStyle:"short", timeZone:"America/La_Paz"});
   const localDate = new Intl.DateTimeFormat("sv-SE", {timeZone:"America/La_Paz"});
   const today = () => localDate.format(new Date());
   const fold = value => String(value ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
@@ -18,6 +19,15 @@
   let category = "Todas";
   let search = "";
   let onlySaved = false;
+  let onlyTop = false;
+
+  function inProfileArea(item) {
+    const description = fold([item.titulo,...(item.temas || []),item.razon,item.requisito].join(" "));
+    return /ciencia[s]? politica[s]?|politicas publicas|gestion publica|administracion publica|servicio publico|asuntos publicos|gestion (?:municipal|legislativa|parlamentaria)|gobernanza|gobierno abierto|gobiernos? (?:subnacionales|locales)|democraci|participacion (?:ciudadana|politica|juvenil|civica)|diplomacia|relaciones internacionales|marketing politico|comunicacion politic|transparencia|derechos humanos|cooperacion (?:internacional|regional|sur sur)|monitoreo|seguimiento y evaluacion|investigacion social|ciencias sociales|liderazgo (?:juvenil|civico|democratico|publico)/.test(description);
+  }
+
+  const trackingStates = ["Por revisar","Preparando documentos","Ya postulé"];
+  let lastRenderKey = "";
   function element(tag, label, className) {
     const node = document.createElement(tag);
     if (label) node.textContent = label;
@@ -36,28 +46,36 @@
     return Math.round((Date.parse(item.cierre) - Date.parse(today())) / 86400000);
   }
   function status(item) {
-    if (deadline(item) < 0) return "Cerrada";
-    if (item.estado === "Próxima" && item.apertura && item.apertura <= today()) return "Abierta";
+    if (item.estado === "Cerrada" || (item.cierreExacto ? Date.parse(item.cierreExacto) <= Date.now() : deadline(item) < 0)) return "Cerrada";
+    if (item.apertura && item.apertura > today()) return "Próxima";
+    if (item.estado === "Próxima" && item.apertura) return "Abierta";
     return item.estado;
   }
   function score(item) {
     const days = deadline(item);
     const current = status(item);
-    const interests = fold([item.titulo,...(item.temas || [])].join(" "));
+    const interests = fold([item.titulo,...(item.temas || []),item.razon].join(" "));
+    const profileMatch = /ciencia[s]? politica[s]?|politicas publicas|gestion publica|monitoreo|seguimiento y evaluacion|cooperacion internacional|marketing politico/.test(interests);
     const publicInterest = /liderazgo|gestion publica|politicas publicas|democracia|transparencia|derechos|cooperacion|participacion|incidencia|servicio publico|gobernanza|desarrollo comunitario/.test(interests);
     const publicEmployer = Object.hasOwn(employerLabels,item.empleador) && ["municipal","nacional","departamental"].includes(item.empleador);
     const dateWeight = current === "Abierta" && days <= 14 ? (days <= 3 ? 18 : days <= 7 ? 12 : 6) : 0;
     const laPaz = !Object.hasOwn(departmentNames,currentLocation) && departmentsFor(item).includes("la-paz");
-    return (item.afinidad || 0) * 8 + (publicInterest ? 20 : 0) + (publicInterest && publicEmployer ? 15 : 0) + dateWeight +
+    return (item.afinidad || 0) * 8 + (profileMatch ? 25 : 0) + (publicInterest ? 20 : 0) + (publicInterest && publicEmployer ? 15 : 0) + dateWeight +
       (current === "Abierta" ? 20 : current === "Permanente" ? 13 : current === "Próxima" ? 4 : 0) +
       (item.tipo === "Curso" && item.costo === "Gratuito" ? 8 : 0) + (laPaz ? 17 : 0);
   }
 
-  function setTracked(item, value) {
-    if (value) tracked[item.id] = {estado:value, item};
-    else delete tracked[item.id];
+  function persistTracked() {
     try { localStorage.setItem("rumbo-civico-seguimiento", JSON.stringify(tracked)); } catch {}
+  }
+  function setTracked(item, value, action) {
+    if (value) tracked[item.id] = {...tracked[item.id],estado:value,item};
+    else delete tracked[item.id];
+    persistTracked();
     draw();
+    if (onlySaved && !Object.keys(tracked).length) return;
+    const updatedCard = byId("oportunidad-" + item.id);
+    (updatedCard?.querySelector('[data-action="' + action + '"]') || byId("panel-titulo")).focus({preventScroll:true});
   }
   function meaningful(value) {
     return value && !/^(por confirmar|no declarado|no publicado|no informad[ao]|a consultar)$/i.test(value) ? value : "";
@@ -72,6 +90,103 @@
 
   const modalityNames = {presencial:"Presencial",virtual:"Virtual",hibrida:"Híbrida"};
   const selectedModalities = new Set();
+  function eligibilityFor(item) {
+    if (meaningful(item.elegibilidad)) return item.elegibilidad;
+    if (meaningful(item.desde)) return "Admite postulaciones desde " + item.desde;
+    if (isNational(item)) return "Pueden postular desde cualquier departamento de Bolivia";
+    if (/nacionalidad boliviana|residentes en bolivia|postular desde bolivia|postulantes bolivian/.test(fold(item.requisito))) return "La convocatoria admite postulaciones desde Bolivia";
+    if (modalityFor(item) === "virtual" && /\bdesde bolivia\b/.test(fold(item.lugar))) return "Accesible desde Bolivia";
+    return "";
+  }
+
+  function hasApplicationDeadline(item) {
+    return Boolean(item.cierre && !item.fechaTipo && item.tipo !== "Evento");
+  }
+
+  function deadlineOrder(item) {
+    return item.cierreExacto ? Date.parse(item.cierreExacto) :
+      item.cierre ? Date.parse(item.cierre + "T23:59:59-04:00") : Infinity;
+  }
+
+  const dateLabel = day => dateFormat.format(new Date(day + "T12:00:00-04:00"));
+
+  function workbench(item, record) {
+    const box = element("section",null,"application-tracker");
+    box.setAttribute("aria-label","Seguimiento de la postulación");
+
+    const state = element("select");
+    for (const name of trackingStates) state.append(element("option",name));
+    state.value = record.estado === "Postulada" ? "Ya postulé" :
+      trackingStates.includes(record.estado) ? record.estado : "Por revisar";
+    state.onchange = () => {
+      record.estado = state.value;
+      record.item = item;
+      persistTracked();
+    };
+    const stateLabel = element("label","Estado de mi postulación");
+    stateLabel.append(state);
+
+    const note = element("textarea");
+    note.rows = 2;
+    note.maxLength = 1000;
+    note.value = record.nota || "";
+    note.placeholder = "Ej. Pedir la carta a la universidad";
+    note.oninput = () => {
+      record.nota = note.value;
+      record.item = item;
+      persistTracked();
+    };
+    const noteLabel = element("label","Documentos pendientes o notas");
+    noteLabel.append(note);
+    box.append(stateLabel,noteLabel);
+
+    if (hasApplicationDeadline(item) && ["Abierta","Próxima"].includes(status(item))) {
+      const days = element("select");
+      for (const [value,label] of [["1","1 día antes"],["2","2 días antes"],["7","7 días antes"]]) {
+        const option = element("option",label);
+        option.value = value;
+        days.append(option);
+      }
+      days.value = record.aviso || "1";
+      days.onchange = () => { record.aviso = days.value; persistTracked(); };
+      const interval = element("label","Recordarme");
+      interval.append(days);
+      const download = element("button","Descargar para mi calendario");
+      download.type = "button";
+      download.onclick = () => downloadReminder(item,Number(days.value));
+      const controls = element("div",null,"reminder-controls");
+      controls.append(interval,download);
+      box.append(controls,element("p","Importa el archivo .ics en tu calendario para activar el aviso.","tracker-help"));
+    }
+    return box;
+  }
+
+  function downloadReminder(item, days) {
+    const escape = value => String(value).replace(/\\/g,"\\\\").replace(/\r\n|\r|\n/g,"\\n").replace(/,/g,"\\,").replace(/;/g,"\\;");
+    const stamp = date => new Date(date).toISOString().replace(/[-:]/g,"").replace(/\.\d{3}/,"");
+    const now = Date.now();
+    const closesAt = deadlineOrder(item);
+    const notification = Math.min(closesAt - 60000,Math.max(now + 1000,
+      Date.parse(item.cierre + "T09:00:00-04:00") - days * 86400000));
+    const upcoming = notification > now;
+    const lines = [
+      "BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Rumbo Civico//Convocatorias//ES","BEGIN:VEVENT",
+      "UID:" + item.id + "@rumbo-civico","DTSTAMP:" + stamp(now),
+      item.cierreExacto ? "DTSTART:" + stamp(closesAt) : "DTSTART;VALUE=DATE:" + item.cierre.replace(/-/g,""),
+      "SUMMARY:" + escape("Cierre · " + item.titulo),
+      "DESCRIPTION:" + escape(item.organizacion + "\n" + item.url),
+      ...(upcoming ? ["BEGIN:VALARM","TRIGGER;VALUE=DATE-TIME:" + stamp(notification),
+        "ACTION:DISPLAY","DESCRIPTION:" + escape("Revisar " + item.titulo),"END:VALARM"] : []),
+      "END:VEVENT","END:VCALENDAR",""
+    ];
+    const target = URL.createObjectURL(new Blob([lines.join("\r\n")],{type:"text/calendar;charset=utf-8"}));
+    const download = element("a");
+    download.href = target;
+    download.download = item.id + ".ics";
+    download.click();
+    setTimeout(() => URL.revokeObjectURL(target),1000);
+  }
+
   function termsFor(item) {
     const labor = ["Empleo","Consultoría","Pasantía","Voluntariado"].includes(item.tipo);
     const legacy = meaningful(item.costo);
@@ -84,34 +199,36 @@
 
 
   const topics = {
-    derecho:["Derecho, política y gestión pública",/derecho|juridic|abogad|regulacion|legal|gestion publica|politicas publicas|democracia|gobernanza|transparencia|municipal|asuntos publicos/],
+    derecho:["Derecho, política y gestión pública",/derecho|juridic|abogad|regulacion|legal|gestion (?:publica|municipal)|politicas publicas|democracia|gobernanza|transparencia|asuntos publicos|diplomacia/],
     medioambiente:["Medio ambiente",/medio ambiente|ambiental|ecolog|biodivers|sostenib|cambio clim|gestion de riesgos|resilien|reciclaje|residuos solidos|recursos hidric|conservacion|transicion energetica/],
     salud:["Salud, medicina, enfermería y nutrición",/medic|enfermer|nutri|fisioter|salud|radiolog|salubr|hospital|optometr|farmac|odont|dental|bioquim/],
-    sociales:["Ciencias sociales y comunicación",/social|comunicac|periodis|sociolog|antropolog|desarrollo comunitario|cooperacion|incidencia|relaciones internacionales|gestion cultural/],
+    sociales:["Ciencias sociales y comunicación",/ciencias sociales|trabajo social|inclusion social|proteccion social|investigacion social|comunicac|periodis|sociolog|antropolog|desarrollo comunitario|cooperacion internacional|incidencia|relaciones internacionales|gestion cultural/],
     economicas:["Economía, administración y finanzas",/econom|administr|contab|financ|comerci|ventas|banca|tesorer|recursos humanos|talento humano|negocios|marketing|cobranz|presupuesto|auditor/],
     humanidades:["Humanidades y educación",/educaci|docen|pedagog|psicolog|linguist|traduc|bibliotec|histor|filosof|literatura|idioma|turismo/],
     agronomia:["Agronomía, alimentos y desarrollo rural",/agrono|agricol|agropec|agroaliment|veterin|ganader|alimento|forestal|gestion rural/],
-    arquitectura:["Arquitectura, artes, diseño y urbanismo",/arquitect|urbanism|diseno graf|disenador|artes visu|artistic|ilustra|fotogra|audiovisual|paisaj/],
+    arquitectura:["Arquitectura, artes, diseño y urbanismo",/arquitect|urbanism|diseno graf|disenador|artes visu|arte joven|arte contemporaneo|artistic|ilustra|fotogra|audiovisual|paisaj/],
     farmaceuticas:["Farmacia, bioquímica y biotecnología",/farmac|bioquim|biotec|laboratorio clin/],
     geologia:["Geología, geografía y recursos naturales",/geologi|geogra|geotec|mineri|mineral|topograf|cartograf|recursos natural|petrol/],
     puras:["Ciencias puras, naturales y datos",/matemat|estadist|ciencia de datos|analitica de datos|analisis de datos|fisica|biolog|quimica|ecolog|biodivers|investigacion cientif/],
-    ingenieria:["Ingeniería e industria",/ingenier|industrial|produccion|civil|automatiza|gestion ambiental|proyectista|energia|procesos|construct/],
+    ingenieria:["Ingeniería e industria",/ingenieri[ao](?! comercial| financiera| de negocios)|industrial|ingenieria civil|automatiza|proyectista|energia|construccion|obras civiles/],
     odontologia:["Odontología",/odont|dental|estomatol/],
-    tecnologia:["Tecnología, informática y oficios técnicos",/tecnolo|informat|sistemas|soporte|programac|software|desarrollador|electri|mecanic|mantenimiento|operativ|operador|logist|inventario|almacen|distribuc|cibersegur|calder|refriger/]
+    tecnologia:["Tecnología e informática",/tecnolo|informat|sistemas informaticos|soporte tecnico|programac|software|desarrollador|cibersegur|inteligencia artificial|telecomunicac|transformacion digital/]
   };
   const groupedTopics = {
     derecho:"Gobierno, derecho y participación",
     salud:"Salud",
-    medioambiente:"Medio ambiente, agro y territorio",
+    medioambiente:"Medio ambiente y territorio",
+    agronomia:"Agro, alimentos y desarrollo rural",
     sociales:"Sociedad y comunicación",
     economicas:"Economía y administración",
     humanidades:"Educación y humanidades",
     arquitectura:"Arte, diseño y urbanismo",
-    ingenieria:"Ciencia, ingeniería y tecnología"
+    puras:"Ciencias e investigación",
+    ingenieria:"Ingeniería e industria",
+    tecnologia:"Tecnología e informática"
   };
   const relatedTopics = {
-    farmaceuticas:"salud",odontologia:"salud",agronomia:"medioambiente",geologia:"medioambiente",
-    puras:"ingenieria",tecnologia:"ingenieria"
+    farmaceuticas:"salud",odontologia:"salud",geologia:"medioambiente"
   };
   const groupTopic = topic => Object.hasOwn(relatedTopics,topic) ? relatedTopics[topic] : topic;
   const selectedTopics = new Set();
@@ -127,16 +244,15 @@
   }
 
   function topicsFor(item) {
-    const text = fold([item.titulo,...(item.temas || []),item.razon].join(" "));
-    if (Array.isArray(item.areas) && item.areas.length) {
-      const keys = new Set(item.areas);
-      for (const topic of ["salud","medioambiente"]) {
-        if (topics[topic][1].test(text)) keys.add(topic);
-      }
-      if (keys.has("odontologia") || keys.has("farmaceuticas")) keys.add("salud");
-      return [...keys];
-    }
-    return Object.entries(topics).filter(([,topic]) => topic[1].test(text)).map(([key]) => key);
+    const explicit = Array.isArray(item.areas) ? item.areas.filter(key => Object.hasOwn(topics,key)) : [];
+    if (explicit.length) return explicit;
+    const infer = value => Object.entries(topics).filter(([,topic]) => topic[1].test(value)).map(([key]) => key);
+    const tagged = infer(fold([item.titulo,...(item.temas || [])].join(" ")));
+    return tagged.length ? tagged : infer(fold(item.razon));
+  }
+
+  function areaGroupsFor(item) {
+    return [...new Set(topicsFor(item).map(groupTopic))];
   }
 
   function employerFor(item) {
@@ -160,6 +276,7 @@
 
   function card(item) {
     const node = element("article",null,"card opportunity-card");
+    node.id = "oportunidad-" + item.id;
     node.dataset.type = isConsultancy(item) ? "Consultoría" : item.tipo;
     const labels = element("div",null,"badges");
     const days = deadline(item);
@@ -176,26 +293,54 @@
       labels.append(element("span","Nacional","tag nacional"));
     }
     node.append(labels,element("h3",item.titulo),element("p",item.organizacion,"org"));
-    if (item.razon) node.append(element("p",item.razon,"why"));
+    const eligibility = eligibilityFor(item);
+    if (eligibility) node.append(element("p",eligibility,"eligibility"));
+    else if (meaningful(item.requisito)) {
+      node.append(element("p",item.requisito,"eligibility"));
+    }
+    const savedRecord = tracked[item.id];
+    if (savedRecord && !onlySaved) node.append(element("p",
+      savedRecord.estado === "Postulada" ? "Ya postulé" : trackingStates.includes(savedRecord.estado) ? savedRecord.estado : "Por revisar",
+      "topics"));
 
     const facts = element("dl",null,"facts");
-    const closing = item.cierre && Number.isFinite(days)
-      ? dateFormat.format(new Date(item.cierre + "T12:00:00-04:00")) : "Fecha no publicada";
+    const profileReason = !onlySaved && currentApplicantProfile ? applicantProfileMatch(item,currentApplicantProfile) : "";
+    addFact(facts,"Coincide con tu perfil",profileReason,"fact-priority");
+    const groups = areaGroupsFor(item);
+    const visibleAreas = !onlySaved && selectedTopics.size ? groups.filter(key => selectedTopics.has(key)) : groups;
+    addFact(facts,"Áreas",visibleAreas.map(key => groupedTopics[key]).join(" · "));
+    const closing = item.cierreExacto ? dateTime.format(new Date(item.cierreExacto)) + " (hora Bolivia)" :
+      item.cierre && Number.isFinite(days) ? dateFormat.format(new Date(item.cierre + "T12:00:00-04:00")) :
+      state === "Permanente" ? "Registro permanente" : "Fecha no publicada";
     const {labor,pay,coverage,fee} = termsFor(item);
     addFact(facts,item.fechaTipo || (item.tipo === "Evento" ? "Fecha del evento" : item.tipo === "Curso" ? "Inscripción hasta" : "Postulación hasta"),
-      closing + (item.plazoDetalle ? " · " + item.plazoDetalle : ""),urgent ? "fact-priority fact-urgent" : "fact-priority");
+      closing + (item.plazoDetalle && !item.cierreExacto ? " · " + item.plazoDetalle : ""),urgent ? "fact-priority fact-urgent" : "fact-priority");
+    if (state === "Próxima" && item.apertura) addFact(facts,"Inscripciones desde",dateFormat.format(new Date(item.apertura + "T12:00:00-04:00")),"fact-priority");
+    else if (state === "Abierta" && Number.isFinite(days) && !item.fechaTipo && item.tipo !== "Evento")
+      addFact(facts,"Tiempo para postular",days === 0 ? "Cierra hoy" : days === 1 ? "Queda 1 día" : "Quedan " + days + " días",urgent ? "fact-priority fact-urgent" : "fact-priority");
+    addFact(facts,"Duración",item.duracion || "No publicada","fact-priority");
     if (labor) addFact(facts,"Remuneración",pay === "Remunerado" ? "Remunerado · monto no publicado" : pay || "No informada","fact-priority");
     if (fee || ["Curso","Beca","Intercambio"].includes(item.tipo)) addFact(facts,"Costo de participación",fee || "No informado","fact-priority");
-    addFact(facts,"Lugar",item.lugar);
-    if (workTypes.includes(item.tipo)) addFact(facts,"Temas",[...new Set(topicsFor(item).map(groupTopic))].map(key => groupedTopics[key]).filter(Boolean).join(" · "));
+    addFact(facts,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage,"fact-priority");
+    addFact(facts,"Desde dónde puedes postular",item.desde || (isNational(item) ? "Toda Bolivia" : ""));
+    addFact(facts,item.destino || ["Beca","Intercambio","Admisión"].includes(item.tipo) ? "Destino" : "Lugar",item.destino || item.lugar);
+    addFact(facts,"Viaje",item.movilidad || (modalityFor(item) === "virtual" ? "Se realiza en línea" : ""));
+    if (item.cambioPlazo?.anterior && item.cierre) {
+      const previous = item.cambioPlazo.anteriorExacto;
+      const oldDeadline = previous && Number.isFinite(Date.parse(previous)) ? dateTime.format(new Date(previous)) :
+        dateLabel(item.cambioPlazo.anterior);
+      addFact(facts,"Cambio de plazo","Antes, " + oldDeadline,"fact-priority");
+    }
+    if (item.verificado && Number.isFinite(Date.parse(item.verificado))) {
+      addFact(facts,"Fuente revisada",dateTime.format(new Date(item.verificado)) + " (hora Bolivia)");
+    }
     addFact(facts,"Modalidad",item.modalidad || modalityNames[modalityFor(item)] || "No publicada");
-    addFact(facts,"Duración",item.duracion || (["Pasantía","Curso","Intercambio"].includes(item.tipo) ? "No publicada" : ""));
     addFact(facts,"Jornada",item.jornada);
     addFact(facts,"Inicio",item.inicio);
-    addFact(facts,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage);
     node.append(facts);
 
-    if (item.requisito) {
+    if (item.razon) node.append(element("p",item.razon,"why"));
+    if (eligibility && meaningful(item.requisito) && item.requisito !== eligibility) {
       const requirement = element("p",null,"requirement");
       requirement.append(element("strong",item.tipo === "Evento" ? "Para asistir. " : "Requisitos. "),document.createTextNode(item.requisito));
       node.append(requirement);
@@ -203,22 +348,15 @@
     if (item.temas?.length) node.append(element("p",item.temas.join(" · "),"topics"));
     const actions = element("div",null,"actions");
     const official = safeUrl(item.url);
-    const callToAction = state === "Por confirmar" ? "Consultar fuente" : item.tipo === "Curso" ? "Ver curso e inscripción" : item.tipo === "Evento" ? "Ver programa oficial" : "Ver convocatoria oficial";
-    if (official) actions.append(link(callToAction,official));
-    const saved = tracked[item.id]?.estado;
-    const save = element("button",saved ? "Quitar" : "Guardar");
+    if (official) actions.append(link("Ver fuente · " + new URL(official).hostname.replace(/^www\./,""),official));
+    const save = element("button",savedRecord ? "Quitar" : "Guardar");
     save.type = "button";
-    save.setAttribute("aria-pressed",String(Boolean(saved)));
-    save.onclick = () => setTracked(item,saved ? null : "Guardada");
+    save.dataset.action = "save";
+    save.setAttribute("aria-pressed",String(Boolean(savedRecord)));
+    save.onclick = () => setTracked(item,savedRecord ? null : "Por revisar","save");
     actions.append(save);
-    if (saved) {
-      const applied = element("button",saved === "Postulada" ? "✓ Postulada" : "Marcar postulación");
-      applied.type = "button";
-      applied.setAttribute("aria-pressed",String(saved === "Postulada"));
-      applied.onclick = () => setTracked(item,saved === "Postulada" ? "Guardada" : "Postulada");
-      actions.append(applied);
-    }
     node.append(actions);
+    if (savedRecord && onlySaved) node.append(workbench(item,savedRecord));
     return node;
   }
 
@@ -250,9 +388,13 @@
   };
   const locationNames = {todas:"Todas las ubicaciones",bolivia:"Bolivia",...departmentNames,latam:"América Latina y el Caribe"};
   const locationButtons = new Map();
+  const applicantProfiles = {egresado:"Egresado sin título",titulado:"Con título universitario"};
+  const applicantMenu = byId("perfil-postulacion");
+  const applicantButtons = new Map();
   const topicButtons = new Map();
 
   let currentLocation = defaultLocation;
+  let currentApplicantProfile = "";
   const modalityMenu = byId("modalidad");
   const modalityButtons = new Map();
   const pickers = Array.from(document.querySelectorAll(".radar-options"));
@@ -286,14 +428,46 @@
       (type === "Trabajo" ? ["Empleo","Consultoría"].includes(item.tipo) : item.tipo === type);
   }
 
+  function applicantProfileMatch(item, profile) {
+    // Use the eligibility fields, where a degree is more likely to be a requirement.
+    const clauses = [item.elegibilidad,item.requisito].filter(Boolean)
+      .flatMap(value => fold(value).split(/[.!?;\n]+/));
+    const degree = /\b(?:licenciad[oa]s?|licenciatura|titulos? (?:universitari[oa]s?|profesional(?:es)?|de (?:grado|pregrado)|en provision nacional)|grado universitario concluido|abogad[oa]s? titulad[oa]s?)\b/;
+    const technicalTitle = /\b(?:titulos? (?:de )?tecnicos?|tecnic[oa]s? (?:superior(?:es)?|medio(?:s)?)|titulad[oa]s? (?:a nivel|como) tecnic[oa]s?)\b/;
+    const requiresDegree = /\b(?:(?:requisito|indispensable)[: ]+titulo (?:universitario|profesional)|(?:titulo (?:universitario|profesional)|titulacion) (?:obligatori[oa]|indispensable))\b/;
+    if (profile === "egresado") {
+      const rejectsGraduates = /\bno (?:se )?(?:admiten?|aceptan?) egresad[oa]s?\b/;
+      if (clauses.some(clause => requiresDegree.test(clause) || rejectsGraduates.test(clause))) return "";
+      const acceptsGraduates = clauses.some(clause => /\begresad[oa]s?\b/.test(clause) &&
+        !/\begresad[oa]s? (?:(?:ya |debidamente )?titulad[oa]s?|con (?:un )?titulo|(?:de|en) (?:una? )?(?:maestria|doctorado|posgrado))\b/.test(clause));
+      if (acceptsGraduates) return "El aviso acepta egresados";
+      const restrictedToStudents = /\b(?:(?:solo|exclusiv[oa](?:mente)?) (?:a |para )?|(?:se requiere|requisito:?)[ ]+ser )(?:estudiantes?|bachiller(?:es)?)\b/;
+      if (item.tipo !== "Curso" || clauses.some(clause => restrictedToStudents.test(clause)) ||
+          applicantProfileMatch(item,"titulado")) return "";
+      const openToPublic = clauses.some(clause => /\b(?:abiert[oa] al publico|publico (?:en )?general|cualquier persona)\b/.test(clause));
+      return openToPublic ? "Curso abierto al público" : "El aviso del curso no indica que se requiera título";
+    }
+    const acceptsDegrees = clauses.some(clause => {
+      const requirements = clause
+        .replace(/\b(?:becas? (?:de|para)|estudiantes? (?:de|en)|egresad[oa]s? (?:de|en)|(?:estudiar|cursar|ingresar a|para|ingreso a|postular a))\s+(?:(?:la|una|un|programas? de)\s+)?licenciatura\b/g,"")
+        .replace(/\b(?:estudiantes?|alumn[oa]s?) (?:de|del|en) [^,]{0,55}\b(?:la|una) licenciatura\b/g,"")
+        .replace(/\b(?:no (?:se )?(?:requiere|exige|solicita)|sin(?: necesidad de)?)\s+(?:un\s+|el\s+)?titulos? (?:universitari[oa]s?|profesional(?:es)?|de (?:grado|pregrado)|en provision nacional)\b/g,"");
+      return degree.test(requirements) || (/\b(?:egresad[oa]s? o |estudiantes?(?:, egresad[oa]s?)? y )titulad[oa]s?\b/.test(requirements) &&
+        !technicalTitle.test(requirements));
+    });
+    return acceptsDegrees ? "El aviso menciona un título universitario entre los perfiles admitidos" : "";
+  }
+
   function matchesFilters(item) {
     if (!matchesLocation(item,currentLocation) || (onlySaved ? !tracked[item.id] : status(item) === "Cerrada")) return false;
-    return (!selectedModalities.size || selectedModalities.has(modalityFor(item))) &&
-      (!selectedTopics.size || topicsFor(item).some(topic => selectedTopics.has(groupTopic(topic))));
+    return (!currentApplicantProfile || applicantProfileMatch(item,currentApplicantProfile)) &&
+      (!selectedModalities.size || selectedModalities.has(modalityFor(item))) &&
+      (!selectedTopics.size || areaGroupsFor(item).some(topic => selectedTopics.has(topic)));
   }
 
   function routeWithLocation(route) {
     const query = new URLSearchParams({ubicacion:currentLocation});
+    if (currentApplicantProfile) query.set("perfil",currentApplicantProfile);
     for (const modality of selectedModalities) query.append("modalidad",modality);
     for (const topic of selectedTopics) query.append("area",topic);
     return "#" + route + "?" + query.toString();
@@ -311,6 +485,10 @@
     const locationName = locationNames[currentLocation];
     byId("ubicacion-activa").textContent = locationName;
     for (const [key,button] of locationButtons) button.setAttribute("aria-pressed",String(key === currentLocation));
+    byId("perfil-activo").textContent = applicantProfiles[currentApplicantProfile] || "";
+    for (const [key,button] of applicantButtons) button.setAttribute("aria-pressed",String(key === currentApplicantProfile));
+    applicantMenu.closest("details").querySelector("summary").toggleAttribute("data-active",Boolean(currentApplicantProfile));
+    byId("abrir-top").href = routeWithLocation("top");
     syncChoices(topicMenu,topicButtons,selectedTopics,groupedTopics,"tema-activo","temas");
     syncChoices(modalityMenu,modalityButtons,selectedModalities,modalityNames,"modalidad-activa","modalidades");
   }
@@ -338,6 +516,13 @@
     optionButton(locationMenu,key,name,locationButtons,key => {
       currentLocation = key;
       applyFilters(locationMenu.closest("details"));
+    });
+  }
+
+  for (const [key,label] of [["","Cualquier perfil"],...Object.entries(applicantProfiles)]) {
+    optionButton(applicantMenu,key,label,applicantButtons,key => {
+      currentApplicantProfile = key;
+      applyFilters(applicantMenu.closest("details"));
     });
   }
 
@@ -405,27 +590,37 @@
   }
 
   function draw() {
+    const savedCount = Object.keys(tracked).length;
+    const savedLink = byId("abrir-guardadas");
+    savedLink.hidden = !savedCount;
+    if (savedCount) savedLink.textContent = "Convocatorias guardadas (" + savedCount + ")";
+    if (onlySaved && !savedCount) {
+      location.replace(routeWithLocation("radar"));
+      return;
+    }
     if (panel.hidden) {
       drawSectors();
       return;
     }
     const button = sectorButtons.find(button => button.dataset.sector === category);
     const categoryLabel = button?.querySelector(".sector-name").textContent;
-    byId("panel-titulo").textContent = onlySaved ? "Guardadas" : categoryLabel || "Oportunidades";
+    byId("panel-titulo").textContent = onlySaved ? "Convocatorias guardadas" : onlyTop ? "Para ti" : categoryLabel || "Oportunidades";
 
     const candidates = onlySaved
       ? Object.entries(tracked).map(([id,record]) => items.find(item => item.id === id) || record.item).filter(Boolean)
       : items;
     const filtered = candidates.filter(item => {
       const alias = /konrad.adenauer/i.test(item.organizacion) ? "KAS" : "";
-      return belongsTo(item,category) && matchesFilters(item) &&
+      const eligible = onlySaved || matchesFilters(item) && (!onlyTop ||
+        ["Abierta","Permanente"].includes(status(item)) && inProfileArea(item));
+      return belongsTo(item,category) && eligible &&
         matches(search,[item.titulo,item.organizacion,item.tipo,item.razon,item.lugar,item.temas?.join(" "),alias]);
     });
     const selectedDepartment = Object.hasOwn(departmentNames,currentLocation) ? currentLocation : null;
     filtered.sort((a,b) => {
       const closed = Number(status(a) === "Cerrada") - Number(status(b) === "Cerrada");
       if (closed) return closed;
-      if (selectedDepartment) {
+      if (selectedDepartment && !onlyTop && !onlySaved) {
         const localFirst = Number(departmentsFor(b).includes(selectedDepartment)) - Number(departmentsFor(a).includes(selectedDepartment));
         if (localFirst) return localFirst;
       }
@@ -452,11 +647,11 @@
     const scope = locationNames[currentLocation];
     const condition = [...selectedModalities].map(modality => modalityNames[modality]).join(", ");
     const topicNames = [...selectedTopics].map(topic => groupedTopics[topic]).join(", ");
-    const meta = [scope,totals,condition,topicNames,showKas && "Ficha de la institución"];
+    const meta = onlySaved ? [filtered.length === 1 ? "1 guardada" : filtered.length + " guardadas"] :
+      [scope,totals,applicantProfiles[currentApplicantProfile],condition,topicNames,showKas && "Ficha de la institución"];
     byId("panel-meta").replaceChildren(...meta.filter(Boolean).map(value => element("span",value,"panel-chip")));
     byId("resultados").replaceChildren(...(results.length ? results :
-      [element("p",onlySaved ? "Aquí aparecerán las oportunidades que guardes y que coincidan con tus filtros." :
-        "No hay oportunidades disponibles para esta selección. Puedes elegir otra ubicación o sector desde el radar.","empty")]));
+      [element("p","No hay oportunidades para esta selección. Puedes cambiar los filtros desde el radar.","empty")]));
   }
 
   function renderRoute(shouldFocus = false) {
@@ -464,7 +659,13 @@
     const params = new URLSearchParams(query);
     const requestedLocation = params.get("ubicacion");
     currentLocation = Object.hasOwn(locationNames,requestedLocation) ? requestedLocation :
-      ["kas","seguimiento"].includes(route) ? "todas" : defaultLocation;
+      ["kas","seguimiento","top"].includes(route) ? "todas" : defaultLocation;
+    const requestedProfile = params.get("perfil");
+    currentApplicantProfile = Object.hasOwn(applicantProfiles,requestedProfile) ? requestedProfile : "";
+    if (params.has("nivel")) {
+      params.delete("nivel");
+      history.replaceState(null,"","#" + route + (params.size ? "?" + params.toString() : ""));
+    }
     selectedModalities.clear();
     for (const modality of params.getAll("modalidad")) {
       if (Object.hasOwn(modalityNames,modality)) selectedModalities.add(modality);
@@ -480,11 +681,16 @@
     category = Object.hasOwn(routes,categoryRoute) ? routes[categoryRoute] : "Todas";
     search = route === "kas" ? "KAS" : "";
     onlySaved = route === "seguimiento";
+    onlyTop = route === "top";
+    byId("perfil-area").hidden = !onlyTop;
     if (route === "kas") kasOpen = true;
-    panel.hidden = category === "Todas" && !search && !onlySaved;
+    panel.hidden = category === "Todas" && !search && !onlySaved && !onlyTop;
     for (const part of radarParts) part.hidden = !panel.hidden;
     for (const picker of pickers) picker.open = false;
     byId("volver-radar").href = routeWithLocation("radar");
+    byId("abrir-guardadas").href = routeWithLocation("seguimiento");
+    byId("abrir-top").setAttribute("aria-current",onlyTop ? "page" : "false");
+    byId("abrir-guardadas").setAttribute("aria-current",onlySaved ? "page" : "false");
     draw();
 
     if (shouldFocus) {
@@ -497,26 +703,44 @@
       const res = await fetch(location.protocol === "file:" ? "actualizaciones.json" : new URL("actualizaciones.json", location.href), {cache:"no-store"});
       if (!res.ok) return;
       const data = await res.json();
+      if (data.revisado && Number.isFinite(Date.parse(data.revisado))) {
+        const revision = byId("ultima-revision");
+        revision.textContent = "Última revisión · " + dateTime.format(new Date(data.revisado)) + " (hora Bolivia)";
+        revision.hidden = false;
+        byId("pie-ubicacion").hidden = true;
+      }
       const combined = new Map(base.oportunidades.map(item => [item.id,item]));
+      let migrated = false;
       const idsByUrl = new Map();
       for (const item of base.oportunidades) {
         const url = safeUrl(item.url);
         if (url) idsByUrl.set(url,idsByUrl.has(url) ? null : item.id);
       }
-      for (const item of data.oportunidades || []) {
+      const live = data.oportunidades || [];
+      const liveUrlCounts = new Map();
+      for (const item of live) {
+        const url = safeUrl(item.url);
+        if (url) liveUrlCounts.set(url,(liveUrlCounts.get(url) || 0) + 1);
+      }
+      for (const item of live) {
         const url = safeUrl(item.url);
         if (!item.id || !url) continue;
-        const id = combined.has(item.id) ? item.id : idsByUrl.get(url) || item.id;
+        const id = !combined.has(item.id) && liveUrlCounts.get(url) === 1 ? idsByUrl.get(url) || item.id : item.id;
         const current = combined.get(id);
         combined.set(id,{...current,...item,id});
         if (id !== item.id && tracked[item.id]) {
           tracked[id] ??= {...tracked[item.id],item:combined.get(id)};
           delete tracked[item.id];
+          migrated = true;
         }
-        if (!idsByUrl.has(url)) idsByUrl.set(url,id);
       }
+      if (migrated) persistTracked();
       items = [...combined.values()];
-      draw();
+      const renderKey = JSON.stringify([data.revisado,today(),items.map(status)]);
+      if (lastRenderKey !== renderKey) {
+        lastRenderKey = renderKey;
+        draw();
+      }
     } catch {}
   }
   window.addEventListener("hashchange",() => renderRoute(true));
