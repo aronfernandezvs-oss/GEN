@@ -28,6 +28,8 @@
 
   const trackingStates = ["Por revisar","Preparando documentos","Ya postulé"];
   let lastRenderKey = "";
+  let revisionStamp = null;
+  let availabilityTimer;
   function element(tag, label, className) {
     const node = document.createElement(tag);
     if (label) node.textContent = label;
@@ -106,6 +108,25 @@
   function deadlineOrder(item) {
     return item.cierreExacto ? Date.parse(item.cierreExacto) :
       item.cierre ? Date.parse(item.cierre + "T23:59:59-04:00") : Infinity;
+  }
+
+  function refreshAvailability() {
+    clearTimeout(availabilityTimer);
+    const now = Date.now();
+    const midnight = Date.parse(today() + "T00:00:00-04:00") + 86400000;
+    let nextChange = midnight;
+    for (const item of items) {
+      if (item.estado === "Cerrada") continue;
+      const closes = deadlineOrder(item) + (item.cierreExacto ? 0 : 1000);
+      if (closes > now && closes < nextChange) nextChange = closes;
+    }
+    availabilityTimer = setTimeout(refreshAvailability, Math.max(1,nextChange - Date.now()));
+
+    const renderKey = JSON.stringify([revisionStamp,today(),items.map(status)]);
+    if (lastRenderKey !== renderKey) {
+      lastRenderKey = renderKey;
+      draw();
+    }
   }
 
   const dateLabel = day => dateFormat.format(new Date(day + "T12:00:00-04:00"));
@@ -736,16 +757,19 @@
       }
       if (migrated) persistTracked();
       items = [...combined.values()];
-      const renderKey = JSON.stringify([data.revisado,today(),items.map(status)]);
-      if (lastRenderKey !== renderKey) {
-        lastRenderKey = renderKey;
-        draw();
-      }
+      revisionStamp = data.revisado;
+      refreshAvailability();
     } catch {}
   }
   window.addEventListener("hashchange",() => renderRoute(true));
-  document.addEventListener("visibilitychange", () => { if (!document.hidden) update(); });
+  document.addEventListener("visibilitychange", () => {
+    if (!document.hidden) {
+      refreshAvailability();
+      update();
+    }
+  });
   renderRoute();
+  refreshAvailability();
   update();
   if (location.protocol !== "file:") setInterval(update, 300000);
 })();
