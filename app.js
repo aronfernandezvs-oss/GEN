@@ -129,7 +129,6 @@
     }
   }
 
-  const dateLabel = day => dateFormat.format(new Date(day + "T12:00:00-04:00"));
 
   function workbench(item, record) {
     const box = element("section",null,"application-tracker");
@@ -324,29 +323,49 @@
     [/\bpeace direct\b/,"https://www.peacedirect.org/content/uploads/2023/08/social-share-image.png"]
   ];
 
+  const coverScenes = {
+    Empleo:"trabajo",Trabajo:"trabajo",Consultoría:"trabajo",Pasantía:"pasantias",
+    Beca:"becas",Curso:"cursos",Admisión:"cursos",Voluntariado:"voluntariado",
+    Evento:"eventos",Concurso:"eventos",Financiamiento:"fondos",Intercambio:"intercambios"
+  };
+
   function opportunityImage(item) {
+    const sourceUrl = safeUrl(item.url);
+    const source = sourceUrl ? new URL(sourceUrl) : null;
+    if (source) source.hash = "";
+    const found = source ? globalThis.radarImages?.[source.href] : null;
     const poster = Object.hasOwn(callImages,item.id) ? callImages[item.id] : null;
     const institution = fold(item.organizacion);
     const logo = institutionImages.find(([name]) => name.test(institution))?.[1];
-    if (!poster && !logo) return null;
     const frame = element("div",null,"opportunity-media");
+    frame.dataset.scene = coverScenes[item.tipo] || "eventos";
+    const placeholder = element("div",null,"media-illustration");
+    placeholder.append(element("span","Ilustración","media-credit"));
+    frame.append(placeholder);
+    const candidates = [["poster",poster],found?.[0] !== "source" ? found : null,["logo",logo],found?.[0] === "source" ? found : null]
+      .filter(entry => entry?.[1]);
+    if (!candidates.length) return frame;
     const img = element("img");
     img.alt = "";
     img.loading = "lazy";
     img.decoding = "async";
     img.referrerPolicy = "no-referrer";
-    const useLogo = () => {
-      frame.classList.add("is-logo");
-      img.addEventListener("error",() => frame.remove(),{once:true});
-      img.src = logo;
+    let active;
+    const tryNext = () => {
+      active = candidates.shift();
+      if (active) img.src = active[1];
+      else img.remove();
     };
-    if (poster) {
-      img.addEventListener("error",() => logo ? useLogo() : frame.remove(),{once:true});
-      img.src = poster;
-    } else {
-      useLogo();
-    }
+    img.addEventListener("error",tryNext);
+    img.addEventListener("load",() => {
+      frame.dataset.image = active[0];
+      frame.classList.toggle("is-wide",active[0] === "poster" && img.naturalWidth / img.naturalHeight >= 2.15);
+      frame.classList.toggle("is-light-logo",active[0] === "logo" && /logo-madisa-blanco|logo-bg-light/i.test(active[1]));
+      placeholder.hidden = active[0] !== "source";
+      if (active[0] === "source") frame.append(element("span","Fuente · " + source.hostname.replace(/^www\./,""),"media-source"));
+    });
     frame.append(img);
+    tryNext();
     return frame;
   }
 
@@ -373,8 +392,7 @@
     body.append(element("h3",item.titulo),element("p",item.organizacion,"org"));
     if (labels.childElementCount) body.append(labels);
     if (item.razon) body.append(element("p",item.razon,"why"));
-    const eligibility = eligibilityFor(item);
-    const primaryRequirement = eligibility || (meaningful(item.requisito) ? item.requisito : "");
+    const primaryRequirement = meaningful(item.requisito) ? item.requisito : eligibilityFor(item);
     if (primaryRequirement) {
       const requirement = element("p",null,"eligibility");
       requirement.append(element("strong",item.tipo === "Evento" ? "Para asistir" : "Quién puede postular"),document.createTextNode(primaryRequirement));
@@ -386,51 +404,20 @@
       "topics"));
 
     const essentials = element("dl",null,"facts facts-essential");
-    const facts = element("dl",null,"facts");
-    const profileReason = !onlySaved && currentApplicantProfile ? applicantProfileMatch(item,currentApplicantProfile) : "";
-    addFact(facts,"Coincide con tu perfil",profileReason,"fact-priority");
-    const groups = areaGroupsFor(item);
-    const visibleAreas = !onlySaved && selectedTopics.size ? groups.filter(key => selectedTopics.has(key)) : groups;
-    addFact(facts,"Áreas",visibleAreas.map(key => groupedTopics[key]).join(" · "));
     const closing = item.cierreExacto ? dateTime.format(new Date(item.cierreExacto)) + " (hora Bolivia)" :
       item.cierre && Number.isFinite(days) ? dateFormat.format(new Date(item.cierre + "T12:00:00-04:00")) :
       state === "Permanente" ? "Registro permanente" : "Fecha no publicada";
     const {labor,pay,coverage,fee} = termsFor(item);
     addFact(essentials,item.fechaTipo || (item.tipo === "Evento" ? "Fecha del evento" : item.tipo === "Curso" ? "Inscripción hasta" : "Postulación hasta"),
       closing + (item.plazoDetalle && !item.cierreExacto ? " · " + item.plazoDetalle : ""),urgent ? "fact-priority fact-urgent" : "fact-priority");
-    if (state === "Próxima" && item.apertura) addFact(facts,"Inscripciones desde",dateFormat.format(new Date(item.apertura + "T12:00:00-04:00")),"fact-priority");
-    else if (state === "Abierta" && Number.isFinite(days) && !item.fechaTipo && item.tipo !== "Evento")
-      addFact(facts,"Tiempo para postular",days === 0 ? "Cierra hoy" : days === 1 ? "Queda 1 día" : "Quedan " + days + " días",urgent ? "fact-priority fact-urgent" : "fact-priority");
-    addFact(essentials,"Duración",item.duracion);
-    if (labor) addFact(essentials,"Remuneración",pay === "Remunerado" ? "Remunerado · monto no publicado" : pay || "No informada");
-    if (fee || ["Curso","Beca","Intercambio"].includes(item.tipo)) addFact(essentials,"Costo de participación",fee || "No informado");
-    addFact(essentials,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage);
-    addFact(facts,"Desde dónde puedes postular",item.desde || (isNational(item) ? "Toda Bolivia" : ""));
-    addFact(essentials,item.destino || ["Beca","Intercambio","Admisión"].includes(item.tipo) ? "Destino" : "Lugar",item.destino || item.lugar);
-    addFact(facts,"Viaje",item.movilidad || (modalityFor(item) === "virtual" ? "Se realiza en línea" : ""));
-    if (item.cambioPlazo?.anterior && item.cierre) {
-      const previous = item.cambioPlazo.anteriorExacto;
-      const oldDeadline = previous && Number.isFinite(Date.parse(previous)) ? dateTime.format(new Date(previous)) :
-        dateLabel(item.cambioPlazo.anterior);
-      addFact(facts,"Cambio de plazo","Antes, " + oldDeadline,"fact-priority");
-    }
-    if (item.verificado && Number.isFinite(Date.parse(item.verificado))) {
-      addFact(facts,"Fuente revisada",dateTime.format(new Date(item.verificado)) + " (hora Bolivia)");
-    }
+    if (state === "Próxima" && item.apertura) addFact(essentials,"Inscripciones desde",dateFormat.format(new Date(item.apertura + "T12:00:00-04:00")),"fact-priority");
     addFact(essentials,"Modalidad",item.modalidad || modalityNames[modalityFor(item)]);
-    addFact(facts,"Jornada",item.jornada);
-    addFact(facts,"Inicio",item.inicio);
+    addFact(essentials,item.destino ? "Destino" : "Lugar",item.destino || item.lugar);
+    addFact(essentials,item.duracion ? "Duración" : "Jornada",item.duracion || item.jornada);
+    if (labor) addFact(essentials,"Remuneración",pay === "Remunerado" ? "Remunerado · monto no publicado" : pay || "No informada");
+    if (fee || item.tipo === "Curso") addFact(essentials,"Costo",fee || "No informado");
+    addFact(essentials,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage);
     body.append(essentials);
-    const details = element("details",null,"opportunity-details");
-    details.append(element("summary","Más detalles"));
-    if (eligibility && meaningful(item.requisito) && item.requisito !== eligibility) {
-      const requirement = element("p",null,"requirement");
-      requirement.append(element("strong",item.tipo === "Evento" ? "Para asistir. " : "Requisitos. "),document.createTextNode(item.requisito));
-      details.append(requirement);
-    }
-    if (facts.childElementCount) details.append(facts);
-    if (item.temas?.length) details.append(element("p",item.temas.join(" · "),"topics"));
-    if (details.childElementCount > 1) body.append(details);
     const actions = element("div",null,"actions");
     const official = safeUrl(item.url);
     if (official) {
@@ -446,9 +433,7 @@
     actions.append(save);
     body.append(actions);
     if (savedRecord && onlySaved) body.append(workbench(item,savedRecord));
-    const media = opportunityImage(item);
-    if (media) node.append(media);
-    node.append(cover,body);
+    node.append(opportunityImage(item),cover,body);
     return node;
   }
 
@@ -648,10 +633,29 @@
     active.querySelector("summary").focus();
   });
 
+  let dialSector;
+  function showDialSector(button) {
+    if (button !== dialSector) {
+      dialSector?.classList.remove("is-dial-active");
+      button.classList.add("is-dial-active");
+      dialSector = button;
+    }
+    byId("dial-icon").textContent = button.querySelector(".sector-icon").textContent;
+    byId("dial-label").textContent = button.querySelector(".sector-name").textContent;
+    const count = byId("dial-count");
+    count.textContent = button.querySelector(".sector-count").textContent;
+    count.hidden = !count.textContent;
+  }
+
   for (const button of sectorButtons) {
     const type = button.dataset.sector;
     const route = Object.keys(routes).find(key => routes[key] === type);
-    button.addEventListener("click",() => { location.hash = routeWithLocation(route); });
+    button.addEventListener("pointerenter",() => showDialSector(button));
+    button.addEventListener("focus",() => showDialSector(button));
+    button.addEventListener("click",() => {
+      showDialSector(button);
+      location.hash = routeWithLocation(route);
+    });
   }
 
   function drawSectors() {
@@ -660,7 +664,9 @@
       const type = button.dataset.sector;
       const count = String(available.filter(item => belongsTo(item,type)).length);
       button.querySelector(".sector-count").textContent = count;
+      button.setAttribute("aria-description",count === "1" ? "1 oportunidad" : count + " oportunidades");
     }
+    if (dialSector) showDialSector(dialSector);
   }
 
   let kasOpen = false;

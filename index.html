@@ -3,12 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#080706">
+<meta name="theme-color" content="#080b10">
 <title>Generación de Oportunidades</title>
 <meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
-<link rel="stylesheet" href="estilos.css?v=portadas">
+<link rel="stylesheet" href="estilos.css?v=selector">
 <script defer src="catalogo.js"></script>
-<script defer src="app.js?v=portadas"></script>
+<script defer src="portadas.js?v=selector"></script>
+<script defer src="app.js?v=selector"></script>
 </head>
 <body>
 <main class="radar-screen" id="radar" aria-labelledby="radar-title">
@@ -43,7 +44,11 @@
     <div class="radar-bezel">
       <div class="radar-face" role="group" aria-label="Tipos de oportunidades">
         <div class="radar-sweep" aria-hidden="true"></div>
-        <div class="radar-hub" aria-hidden="true"></div>
+        <div class="radar-hub" aria-hidden="true">
+          <span class="dial-icon" id="dial-icon">◎</span>
+          <span class="dial-label" id="dial-label">Elige una categoría</span>
+          <span class="dial-count" id="dial-count" hidden></span>
+        </div>
         <button class="radar-sector" type="button" data-sector="Trabajo">
           <span class="sector-content">
             <span class="sector-icon" aria-hidden="true">◇</span>
