@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#050b06">
+<meta name="theme-color" content="#080706">
 <title>Generación de Oportunidades</title>
 <meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
-<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="estilos.css?v=radar-naranja">
 <script defer src="catalogo.js"></script>
-<script defer src="app.js"></script>
+<script defer src="app.js?v=radar-naranja"></script>
 </head>
 <body>
 <main class="radar-screen" id="radar" aria-labelledby="radar-title">
@@ -104,13 +104,18 @@
     </div>
   </div>
   <section id="panel" class="results-page" aria-labelledby="panel-titulo" hidden>
-    <header class="panel-head">
+    <aside class="results-sidebar">
       <a id="volver-radar" class="back-link" href="#radar">← Volver al radar</a>
-      <h2 id="panel-titulo" tabindex="-1">Oportunidades</h2>
-      <p class="profile-area" id="perfil-area" hidden>Ciencia Política y Gestión Pública</p>
-      <p id="panel-meta" role="status"></p>
-    </header>
-    <section id="resultados" class="results" aria-label="Oportunidades"></section>
+      <nav id="panel-nav" aria-label="Categorías del radar"></nav>
+    </aside>
+    <div class="results-main">
+      <header class="panel-head">
+        <h2 id="panel-titulo" tabindex="-1">Oportunidades</h2>
+        <p class="profile-area" id="perfil-area" hidden>Ciencia Política y Gestión Pública</p>
+        <p id="panel-meta" role="status"></p>
+      </header>
+      <section id="resultados" class="results" aria-label="Oportunidades"></section>
+    </div>
   </section>
   <footer class="radar-footer"><span id="ultima-revision" hidden></span><span id="pie-ubicacion">La Paz</span></footer>
 </main>

@@ -299,31 +299,38 @@
     const node = element("article",null,"card opportunity-card");
     node.id = "oportunidad-" + item.id;
     node.dataset.type = isConsultancy(item) ? "Consultoría" : item.tipo;
+    const cover = element("header",null,"opportunity-cover");
+    const coverTitle = element("span",node.dataset.type,"cover-type");
+    const body = element("div",null,"opportunity-body");
     const labels = element("div",null,"badges");
     const days = deadline(item);
     const state = status(item);
-    labels.append(element("span",node.dataset.type,"tag type-tag"));
     const employer = employerFor(item);
     if (employer && workTypes.includes(item.tipo)) labels.append(element("span",employer,"tag local"));
     const urgent = state === "Abierta" && days >= 0 && days <= 7 && !item.fechaTipo;
-    labels.append(element("span",urgent ? (days ? "Cierra en " + days + " d" : "Cierra hoy") : state,
-      "tag " + (urgent ? "soon" : "dim")));
+    cover.append(coverTitle,element("span",urgent ? (days ? "Cierra en " + days + (days === 1 ? " día" : " días") : "Cierra hoy") : state,
+      "tag cover-status" + (urgent ? " soon" : "")));
     if (Object.hasOwn(departmentNames,currentLocation) && departmentsFor(item).includes(currentLocation)) {
       labels.append(element("span",departmentNames[currentLocation],"tag local"));
     } else if (isNational(item)) {
       labels.append(element("span","Nacional","tag nacional"));
     }
-    node.append(labels,element("h3",item.titulo),element("p",item.organizacion,"org"));
+    body.append(element("h3",item.titulo),element("p",item.organizacion,"org"));
+    if (labels.childElementCount) body.append(labels);
+    if (item.razon) body.append(element("p",item.razon,"why"));
     const eligibility = eligibilityFor(item);
-    if (eligibility) node.append(element("p",eligibility,"eligibility"));
-    else if (meaningful(item.requisito)) {
-      node.append(element("p",item.requisito,"eligibility"));
+    const primaryRequirement = eligibility || (meaningful(item.requisito) ? item.requisito : "");
+    if (primaryRequirement) {
+      const requirement = element("p",null,"eligibility");
+      requirement.append(element("strong",item.tipo === "Evento" ? "Para asistir" : "Quién puede postular"),document.createTextNode(primaryRequirement));
+      body.append(requirement);
     }
     const savedRecord = tracked[item.id];
-    if (savedRecord && !onlySaved) node.append(element("p",
+    if (savedRecord && !onlySaved) body.append(element("p",
       savedRecord.estado === "Postulada" ? "Ya postulé" : trackingStates.includes(savedRecord.estado) ? savedRecord.estado : "Por revisar",
       "topics"));
 
+    const essentials = element("dl",null,"facts facts-essential");
     const facts = element("dl",null,"facts");
     const profileReason = !onlySaved && currentApplicantProfile ? applicantProfileMatch(item,currentApplicantProfile) : "";
     addFact(facts,"Coincide con tu perfil",profileReason,"fact-priority");
@@ -334,17 +341,17 @@
       item.cierre && Number.isFinite(days) ? dateFormat.format(new Date(item.cierre + "T12:00:00-04:00")) :
       state === "Permanente" ? "Registro permanente" : "Fecha no publicada";
     const {labor,pay,coverage,fee} = termsFor(item);
-    addFact(facts,item.fechaTipo || (item.tipo === "Evento" ? "Fecha del evento" : item.tipo === "Curso" ? "Inscripción hasta" : "Postulación hasta"),
+    addFact(essentials,item.fechaTipo || (item.tipo === "Evento" ? "Fecha del evento" : item.tipo === "Curso" ? "Inscripción hasta" : "Postulación hasta"),
       closing + (item.plazoDetalle && !item.cierreExacto ? " · " + item.plazoDetalle : ""),urgent ? "fact-priority fact-urgent" : "fact-priority");
     if (state === "Próxima" && item.apertura) addFact(facts,"Inscripciones desde",dateFormat.format(new Date(item.apertura + "T12:00:00-04:00")),"fact-priority");
     else if (state === "Abierta" && Number.isFinite(days) && !item.fechaTipo && item.tipo !== "Evento")
       addFact(facts,"Tiempo para postular",days === 0 ? "Cierra hoy" : days === 1 ? "Queda 1 día" : "Quedan " + days + " días",urgent ? "fact-priority fact-urgent" : "fact-priority");
-    addFact(facts,"Duración",item.duracion || "No publicada","fact-priority");
-    if (labor) addFact(facts,"Remuneración",pay === "Remunerado" ? "Remunerado · monto no publicado" : pay || "No informada","fact-priority");
-    if (fee || ["Curso","Beca","Intercambio"].includes(item.tipo)) addFact(facts,"Costo de participación",fee || "No informado","fact-priority");
-    addFact(facts,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage,"fact-priority");
+    addFact(essentials,"Duración",item.duracion);
+    if (labor) addFact(essentials,"Remuneración",pay === "Remunerado" ? "Remunerado · monto no publicado" : pay || "No informada");
+    if (fee || ["Curso","Beca","Intercambio"].includes(item.tipo)) addFact(essentials,"Costo de participación",fee || "No informado");
+    addFact(essentials,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage);
     addFact(facts,"Desde dónde puedes postular",item.desde || (isNational(item) ? "Toda Bolivia" : ""));
-    addFact(facts,item.destino || ["Beca","Intercambio","Admisión"].includes(item.tipo) ? "Destino" : "Lugar",item.destino || item.lugar);
+    addFact(essentials,item.destino || ["Beca","Intercambio","Admisión"].includes(item.tipo) ? "Destino" : "Lugar",item.destino || item.lugar);
     addFact(facts,"Viaje",item.movilidad || (modalityFor(item) === "virtual" ? "Se realiza en línea" : ""));
     if (item.cambioPlazo?.anterior && item.cierre) {
       const previous = item.cambioPlazo.anteriorExacto;
@@ -355,29 +362,36 @@
     if (item.verificado && Number.isFinite(Date.parse(item.verificado))) {
       addFact(facts,"Fuente revisada",dateTime.format(new Date(item.verificado)) + " (hora Bolivia)");
     }
-    addFact(facts,"Modalidad",item.modalidad || modalityNames[modalityFor(item)] || "No publicada");
+    addFact(essentials,"Modalidad",item.modalidad || modalityNames[modalityFor(item)]);
     addFact(facts,"Jornada",item.jornada);
     addFact(facts,"Inicio",item.inicio);
-    node.append(facts);
-
-    if (item.razon) node.append(element("p",item.razon,"why"));
+    body.append(essentials);
+    const details = element("details",null,"opportunity-details");
+    details.append(element("summary","Más detalles"));
     if (eligibility && meaningful(item.requisito) && item.requisito !== eligibility) {
       const requirement = element("p",null,"requirement");
       requirement.append(element("strong",item.tipo === "Evento" ? "Para asistir. " : "Requisitos. "),document.createTextNode(item.requisito));
-      node.append(requirement);
+      details.append(requirement);
     }
-    if (item.temas?.length) node.append(element("p",item.temas.join(" · "),"topics"));
+    if (facts.childElementCount) details.append(facts);
+    if (item.temas?.length) details.append(element("p",item.temas.join(" · "),"topics"));
+    if (details.childElementCount > 1) body.append(details);
     const actions = element("div",null,"actions");
     const official = safeUrl(item.url);
-    if (official) actions.append(link("Ver fuente · " + new URL(official).hostname.replace(/^www\./,""),official));
+    if (official) {
+      const source = link("Ver convocatoria",official);
+      source.setAttribute("aria-label","Ver convocatoria de " + item.titulo + " en " + new URL(official).hostname.replace(/^www\./,""));
+      actions.append(source);
+    }
     const save = element("button",savedRecord ? "Quitar" : "Guardar");
     save.type = "button";
     save.dataset.action = "save";
     save.setAttribute("aria-pressed",String(Boolean(savedRecord)));
     save.onclick = () => setTracked(item,savedRecord ? null : "Por revisar","save");
     actions.append(save);
-    node.append(actions);
-    if (savedRecord && onlySaved) node.append(workbench(item,savedRecord));
+    body.append(actions);
+    if (savedRecord && onlySaved) body.append(workbench(item,savedRecord));
+    node.append(cover,body);
     return node;
   }
 
@@ -492,6 +506,31 @@
     for (const modality of selectedModalities) query.append("modalidad",modality);
     for (const topic of selectedTopics) query.append("area",topic);
     return "#" + route + "?" + query.toString();
+  }
+
+  function drawPanelNavigation() {
+    const views = [["top","Para ti","★"],...Object.entries(routes).map(([route,type]) => {
+      const sector = sectorButtons.find(button => button.dataset.sector === type);
+      return [route,sector.querySelector(".sector-name").textContent,sector.querySelector(".sector-icon").textContent];
+    })];
+    if (Object.keys(tracked).length) views.push(["seguimiento","Guardadas","☆"]);
+    const active = onlyTop ? "top" : onlySaved ? "seguimiento" : Object.keys(routes).find(key => routes[key] === category);
+    const nav = byId("panel-nav");
+    for (const [route,label,icon] of views) {
+      let entry = nav.querySelector('[data-view="' + route + '"]');
+      if (!entry) {
+        entry = element("a");
+        entry.dataset.view = route;
+        const symbol = element("span",icon,"panel-nav-icon");
+        symbol.setAttribute("aria-hidden","true");
+        entry.append(symbol,element("span",label));
+        nav.append(entry);
+      }
+      entry.href = routeWithLocation(route);
+      if (route === active) entry.setAttribute("aria-current","page");
+      else entry.removeAttribute("aria-current");
+    }
+    if (!Object.keys(tracked).length) nav.querySelector('[data-view="seguimiento"]')?.remove();
   }
 
   function optionButton(menu,key,name,buttons,onSelect) {
@@ -623,6 +662,7 @@
       drawSectors();
       return;
     }
+    drawPanelNavigation();
     const button = sectorButtons.find(button => button.dataset.sector === category);
     const categoryLabel = button?.querySelector(".sector-name").textContent;
     byId("panel-titulo").textContent = onlySaved ? "Convocatorias guardadas" : onlyTop ? "Para ti" : categoryLabel || "Oportunidades";
