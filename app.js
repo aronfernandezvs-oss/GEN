@@ -295,6 +295,61 @@
     facts.append(line);
   }
 
+  const callImages = {
+    "bid-participacion":"https://knowledge.iadb.org/sites/default/files/2026-11/bid_cursos_de_divulgacion_a_participacion_significativa_diseno_de_procesos_participativos_efectivos.jpg",
+    "ventana-clacso-racismo":"https://www.clacso.org/wp-content/uploads/2026/10/Congreso-Nucleo2027-1170x720-1.webp",
+    "ydl-bolivia-freedom-250-2026":"https://cba.ucb.edu.bo/wp-content/uploads/2026/12/Postula-a-las-Becas-YDL-Fellows-2026%E2%80%932027.avif",
+    "oei-construyendo-democracia-2027":"https://oei.int/wp-content/uploads/2026/11/jovenesddhh-horizontal-1-1.png",
+    "fao-suelo-tierra-clima":"https://elearning.fao.org/pluginfile.php/528924/course/overviewfiles/header_course_1.jpg?forcedownload=1",
+    "ucb-sucre-docencia-sistemas-2027":"https://ucb.edu.bo/sucre/wp-content/uploads/2026/11/CONVOCATORIA-DOCENTE-3.png",
+    "unssc-participacion-segura-2026":"https://www.unssc.org/sites/default/files/commerce_product/course/field_hero_image/2025-12/ACT-002223_1.jpg"
+  };
+  const institutionImages = [
+    [/\bpro mujer\b/,"https://promujer.org/wp-content/uploads/2021/12/cropped-logo512-192x192.webp"],
+    [/\becofuturo\b/,"https://www.bancoecofuturo.com.bo/img/favicon.ico"],
+    [/\bmercantil santa cruz\b/,"https://www.bmsc.com.bo/favicon.ico"],
+    [/\bcontraloria general del estado\b/,"https://i0.wp.com/www.contraloria.gob.bo/wp-content/uploads/2024/01/cropped-IMAGOTIPO_CGE_VERTICAL-scaled-1.jpg?fit=192%2C192&ssl=1"],
+    [/\bescuela de gestion publica plurinacional\b|\begpp\b/,"https://egpp.gob.bo/wp-content/uploads/2026/06/cropped-icono2026-192x192.png"],
+    [/\bclacso\b/,"https://www.clacso.org/wp-content/uploads/2025/09/cropped-logo-clacso-512x512-1-192x192.png"],
+    [/\bfao\b/,"https://elearning.fao.org/pluginfile.php/3/theme_mtfaoadvanced/allfavicon/1585675801/android-icon-192x192.png"],
+    [/\buniversidad tecnica de oruro\b|\buto\b/,"https://www.uto.edu.bo/wp-content/uploads/2025/09/uto_big-3-300x300.png"],
+    [/\bcampus france\b/,"https://www.bolivie.campusfrance.org/favicon.ico"],
+    [/\boei\b|\borganizacion de estados iberoamericanos\b/,"https://oei.int/wp-content/uploads/2024/11/cropped-favicon-192x192.png"],
+    [/\bbolivia sostenible\b|\bsustainable bolivia\b/,"https://sustainablebolivia.org/wp-content/uploads/2022/02/sbImageLogo.png"],
+    [/\bcif[- ]oit\b|\bcentro internacional de formacion de la oit\b/,"https://www.itcilo.org/themes/custom/itcilo_theme/dist/images/brand-icons/apple-touch-icon.png"],
+    [/\bunifranz\b|\buniversidad franz tamayo\b/,"https://unifranz.edu.bo/wp-content/uploads/2026/06/cropped-favicon-192x192.webp"],
+    [/\bucb\b|\buniversidad catolica boliviana\b/,"https://www.ucb.edu.bo/wp-content/uploads/2024/12/cropped-UCB-Ereccion-Canonica_Escudo-01-copia-192x192.webp"],
+    [/\bfriedrich ebert\b|\bfes bolivia\b/,"https://bolivia.fes.de/_assets/9cec337f7d9b8a112ff7bc4a21068e10/Icons/Favicons/apple-touch-icon.png?1791184718"],
+    [/\bnational endowment for democracy\b|\bned\b/,"https://www.ned.org/wp-content/uploads/2021/05/cropped-ned-favicon-192x192.png"],
+    [/\bpeace direct\b/,"https://www.peacedirect.org/content/uploads/2023/08/social-share-image.png"]
+  ];
+
+  function opportunityImage(item) {
+    const poster = Object.hasOwn(callImages,item.id) ? callImages[item.id] : null;
+    const institution = fold(item.organizacion);
+    const logo = institutionImages.find(([name]) => name.test(institution))?.[1];
+    if (!poster && !logo) return null;
+    const frame = element("div",null,"opportunity-media");
+    const img = element("img");
+    img.alt = "";
+    img.loading = "lazy";
+    img.decoding = "async";
+    img.referrerPolicy = "no-referrer";
+    const useLogo = () => {
+      frame.classList.add("is-logo");
+      img.addEventListener("error",() => frame.remove(),{once:true});
+      img.src = logo;
+    };
+    if (poster) {
+      img.addEventListener("error",() => logo ? useLogo() : frame.remove(),{once:true});
+      img.src = poster;
+    } else {
+      useLogo();
+    }
+    frame.append(img);
+    return frame;
+  }
+
   function card(item) {
     const node = element("article",null,"card opportunity-card");
     node.id = "oportunidad-" + item.id;
@@ -391,6 +446,8 @@
     actions.append(save);
     body.append(actions);
     if (savedRecord && onlySaved) body.append(workbench(item,savedRecord));
+    const media = opportunityImage(item);
+    if (media) node.append(media);
     node.append(cover,body);
     return node;
   }
@@ -506,31 +563,6 @@
     for (const modality of selectedModalities) query.append("modalidad",modality);
     for (const topic of selectedTopics) query.append("area",topic);
     return "#" + route + "?" + query.toString();
-  }
-
-  function drawPanelNavigation() {
-    const views = [["top","Para ti","★"],...Object.entries(routes).map(([route,type]) => {
-      const sector = sectorButtons.find(button => button.dataset.sector === type);
-      return [route,sector.querySelector(".sector-name").textContent,sector.querySelector(".sector-icon").textContent];
-    })];
-    if (Object.keys(tracked).length) views.push(["seguimiento","Guardadas","☆"]);
-    const active = onlyTop ? "top" : onlySaved ? "seguimiento" : Object.keys(routes).find(key => routes[key] === category);
-    const nav = byId("panel-nav");
-    for (const [route,label,icon] of views) {
-      let entry = nav.querySelector('[data-view="' + route + '"]');
-      if (!entry) {
-        entry = element("a");
-        entry.dataset.view = route;
-        const symbol = element("span",icon,"panel-nav-icon");
-        symbol.setAttribute("aria-hidden","true");
-        entry.append(symbol,element("span",label));
-        nav.append(entry);
-      }
-      entry.href = routeWithLocation(route);
-      if (route === active) entry.setAttribute("aria-current","page");
-      else entry.removeAttribute("aria-current");
-    }
-    if (!Object.keys(tracked).length) nav.querySelector('[data-view="seguimiento"]')?.remove();
   }
 
   function optionButton(menu,key,name,buttons,onSelect) {
@@ -662,7 +694,6 @@
       drawSectors();
       return;
     }
-    drawPanelNavigation();
     const button = sectorButtons.find(button => button.dataset.sector === category);
     const categoryLabel = button?.querySelector(".sector-name").textContent;
     byId("panel-titulo").textContent = onlySaved ? "Convocatorias guardadas" : onlyTop ? "Para ti" : categoryLabel || "Oportunidades";
@@ -764,12 +795,6 @@
       const res = await fetch(location.protocol === "file:" ? "actualizaciones.json" : new URL("actualizaciones.json", location.href), {cache:"no-store"});
       if (!res.ok) return;
       const data = await res.json();
-      if (data.revisado && Number.isFinite(Date.parse(data.revisado))) {
-        const revision = byId("ultima-revision");
-        revision.textContent = "Última revisión · " + dateTime.format(new Date(data.revisado)) + " (hora Bolivia)";
-        revision.hidden = false;
-        byId("pie-ubicacion").hidden = true;
-      }
       const combined = new Map(base.oportunidades.map(item => [item.id,item]));
       let migrated = false;
       const idsByUrl = new Map();
