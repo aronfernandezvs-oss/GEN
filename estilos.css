@@ -402,45 +402,13 @@ h1, h2, h3, p { margin: 0 }
 .opportunity-media {
   display: grid;
   place-items: center;
-  position: relative;
-  overflow: hidden;
   width: 100%;
-  height: clamp(128px, 13vw, 172px);
-  background: #e7f3f4;
+  height: clamp(128px, 14vw, 188px);
+  background: #e8f3f4;
 }
-.opportunity-media img { position: absolute; width: 100%; height: 100%; object-fit: contain; opacity: 0 }
-.opportunity-media[data-image] img { opacity: 1 }
-.opportunity-media.is-wide img { object-fit: cover }
-.opportunity-media[data-image="logo"], .opportunity-media[data-image="source"] { background: #f3f9fa }
-.opportunity-media.is-light-logo[data-image="logo"] { background: #141f22 }
-.opportunity-media[data-image="logo"] img { width: 75%; height: 64%; max-width: 190px }
-.opportunity-media[data-image="source"] img { width: 24px; height: 24px; inset: auto 9px 36px auto; border-radius: 3px; background: #f4fbff }
-.media-source {
-  position: absolute;
-  inset: auto 8px 8px auto;
-  max-width: 59%;
-  border-radius: 4px;
-  padding: 2px 5px;
-  background: #102127;
-  color: #f4fbff;
-  font-size: .72rem;
-  text-align: right;
-  overflow-wrap: anywhere;
-}
-.media-illustration {
-  position: absolute;
-  inset: 0;
-  background-color: #121f23;
-  background-image: linear-gradient(0deg,#08131978,transparent 48%),url("ilustraciones-radar.jpg");
-  background-repeat: no-repeat;
-  background-size: 100% 100%,200% 400%;
-  background-position: center,var(--image-column,0%) var(--image-row,0%);
-}
-.media-credit { position: absolute; inset: auto auto 8px 8px; padding: 2px 6px; border-radius: 4px; background: #102127; color: #f4fbff; font-size: .72rem }
-.opportunity-media[data-scene="pasantias"], .opportunity-media[data-scene="cursos"], .opportunity-media[data-scene="eventos"], .opportunity-media[data-scene="intercambios"] { --image-column: 100% }
-.opportunity-media[data-scene="becas"], .opportunity-media[data-scene="cursos"] { --image-row: 33.333% }
-.opportunity-media[data-scene="voluntariado"], .opportunity-media[data-scene="eventos"] { --image-row: 66.667% }
-.opportunity-media[data-scene="fondos"], .opportunity-media[data-scene="intercambios"] { --image-row: 100% }
+.opportunity-media img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: contain }
+.opportunity-media.is-logo { background: #f4f9fa }
+.opportunity-media.is-logo img { width: 72%; max-height: 85px; max-width: 180px }
 .cover-type { font: 750 1rem/1.2 var(--display) }
 .cover-status { background: #e3f6f7; color: #1f4653 }
 .opportunity-body { display: flex; flex: 1; min-width: 0; flex-direction: column; padding: clamp(14px, 2.5vw, 22px) }

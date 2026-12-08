@@ -323,49 +323,29 @@
     [/\bpeace direct\b/,"https://www.peacedirect.org/content/uploads/2023/08/social-share-image.png"]
   ];
 
-  const coverScenes = {
-    Empleo:"trabajo",Trabajo:"trabajo",Consultoría:"trabajo",Pasantía:"pasantias",
-    Beca:"becas",Curso:"cursos",Admisión:"cursos",Voluntariado:"voluntariado",
-    Evento:"eventos",Concurso:"eventos",Financiamiento:"fondos",Intercambio:"intercambios"
-  };
-
   function opportunityImage(item) {
-    const sourceUrl = safeUrl(item.url);
-    const source = sourceUrl ? new URL(sourceUrl) : null;
-    if (source) source.hash = "";
-    const found = source ? globalThis.radarImages?.[source.href] : null;
     const poster = Object.hasOwn(callImages,item.id) ? callImages[item.id] : null;
     const institution = fold(item.organizacion);
     const logo = institutionImages.find(([name]) => name.test(institution))?.[1];
+    if (!poster && !logo) return null;
     const frame = element("div",null,"opportunity-media");
-    frame.dataset.scene = coverScenes[item.tipo] || "eventos";
-    const placeholder = element("div",null,"media-illustration");
-    placeholder.append(element("span","Ilustración","media-credit"));
-    frame.append(placeholder);
-    const candidates = [["poster",poster],found?.[0] !== "source" ? found : null,["logo",logo],found?.[0] === "source" ? found : null]
-      .filter(entry => entry?.[1]);
-    if (!candidates.length) return frame;
     const img = element("img");
     img.alt = "";
     img.loading = "lazy";
     img.decoding = "async";
     img.referrerPolicy = "no-referrer";
-    let active;
-    const tryNext = () => {
-      active = candidates.shift();
-      if (active) img.src = active[1];
-      else img.remove();
+    const useLogo = () => {
+      frame.classList.add("is-logo");
+      img.addEventListener("error",() => frame.remove(),{once:true});
+      img.src = logo;
     };
-    img.addEventListener("error",tryNext);
-    img.addEventListener("load",() => {
-      frame.dataset.image = active[0];
-      frame.classList.toggle("is-wide",active[0] === "poster" && img.naturalWidth / img.naturalHeight >= 2.15);
-      frame.classList.toggle("is-light-logo",active[0] === "logo" && /logo-madisa-blanco|logo-bg-light/i.test(active[1]));
-      placeholder.hidden = active[0] !== "source";
-      if (active[0] === "source") frame.append(element("span","Fuente · " + source.hostname.replace(/^www\./,""),"media-source"));
-    });
+    if (poster) {
+      img.addEventListener("error",() => logo ? useLogo() : frame.remove(),{once:true});
+      img.src = poster;
+    } else {
+      useLogo();
+    }
     frame.append(img);
-    tryNext();
     return frame;
   }
 
@@ -433,7 +413,9 @@
     actions.append(save);
     body.append(actions);
     if (savedRecord && onlySaved) body.append(workbench(item,savedRecord));
-    node.append(opportunityImage(item),cover,body);
+    const media = opportunityImage(item);
+    if (media) node.append(media);
+    node.append(cover,body);
     return node;
   }
 
