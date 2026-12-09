@@ -352,7 +352,8 @@
     img.addEventListener("load",() => {
       frame.dataset.image = active[0];
       frame.classList.toggle("is-wide",active[0] === "poster" && img.naturalWidth / img.naturalHeight >= 2.15);
-      frame.classList.toggle("is-light-logo",active[0] === "logo" && /logo-madisa-blanco|logo-bg-light/i.test(active[1]));
+      frame.classList.toggle("is-light-logo",active[0] === "logo" && /logo-madisa-blanco|logo-bg-light|letra%20blanca/i.test(active[1]));
+      frame.classList.toggle("is-small-logo",active[0] === "logo" && img.naturalWidth <= 48);
     });
     frame.append(img);
     tryNext();
@@ -625,40 +626,70 @@
     active.querySelector("summary").focus();
   });
 
-  let dialSector;
-  function showDialSector(button) {
-    if (button !== dialSector) {
-      dialSector?.classList.remove("is-dial-active");
-      button.classList.add("is-dial-active");
-      dialSector = button;
-    }
-    byId("dial-icon").textContent = button.querySelector(".sector-icon").textContent;
-    byId("dial-label").textContent = button.querySelector(".sector-name").textContent;
-    const count = byId("dial-count");
-    count.textContent = button.querySelector(".sector-count").textContent;
-    count.hidden = !count.textContent;
+  const dial = byId("dial-selector");
+  let dialIndex = 0;
+  let dialTurn = 0;
+  let swipeStart;
+  let lastSwipe = -Infinity;
+  function moveDial(step) {
+    const previous = sectorButtons[dialIndex];
+    const hadFocus = document.activeElement === previous;
+    dialIndex = (dialIndex + step + sectorButtons.length) % sectorButtons.length;
+    dialTurn += step * 360 / sectorButtons.length;
+    dial.style.setProperty("--dial-turn",dialTurn + "deg");
+    dial.dataset.direction = step > 0 ? "next" : "prev";
+    previous.hidden = true;
+    const current = sectorButtons[dialIndex];
+    current.hidden = false;
+    byId("dial-position").textContent = (dialIndex + 1) + " / " + sectorButtons.length;
+    if (hadFocus) current.focus({preventScroll:true});
+    else byId("dial-announcement").textContent = current.querySelector(".sector-name").textContent + ". " + (current.getAttribute("aria-description") || "");
   }
+
+  byId("dial-prev").onclick = () => moveDial(-1);
+  byId("dial-next").onclick = () => moveDial(1);
+  dial.addEventListener("keydown",event => {
+    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+    event.preventDefault();
+    moveDial(event.key === "ArrowRight" ? 1 : -1);
+  });
+  dial.addEventListener("pointerdown",event => {
+    if (!event.isPrimary || event.button !== 0 || event.target.closest(".dial-arrow")) return;
+    swipeStart = {id:event.pointerId,x:event.clientX,y:event.clientY};
+  });
+  window.addEventListener("pointercancel",event => {
+    if (swipeStart?.id === event.pointerId) swipeStart = null;
+  });
+  window.addEventListener("pointerup",event => {
+    if (swipeStart?.id !== event.pointerId) return;
+    const x = event.clientX - swipeStart.x;
+    const y = event.clientY - swipeStart.y;
+    swipeStart = null;
+    if (Math.abs(x) < 34 || Math.abs(x) < 1.25 * Math.abs(y)) return;
+    lastSwipe = performance.now();
+    moveDial(x < 0 ? 1 : -1);
+  });
+  dial.addEventListener("click",event => {
+    if (!event.detail || performance.now() - lastSwipe > 400) return;
+    event.preventDefault();
+    event.stopPropagation();
+  },true);
 
   for (const button of sectorButtons) {
     const type = button.dataset.sector;
     const route = Object.keys(routes).find(key => routes[key] === type);
-    button.addEventListener("pointerenter",() => showDialSector(button));
-    button.addEventListener("focus",() => showDialSector(button));
-    button.addEventListener("click",() => {
-      showDialSector(button);
-      location.hash = routeWithLocation(route);
-    });
+    button.addEventListener("click",() => { location.hash = routeWithLocation(route); });
   }
 
   function drawSectors() {
     const available = items.filter(matchesFilters);
     for (const button of sectorButtons) {
       const type = button.dataset.sector;
-      const count = String(available.filter(item => belongsTo(item,type)).length);
-      button.querySelector(".sector-count").textContent = count;
-      button.setAttribute("aria-description",count === "1" ? "1 oportunidad" : count + " oportunidades");
+      const count = available.filter(item => belongsTo(item,type)).length;
+      const label = count + (count === 1 ? " oportunidad" : " oportunidades");
+      button.querySelector(".sector-count").textContent = label;
+      button.setAttribute("aria-description",label);
     }
-    if (dialSector) showDialSector(dialSector);
   }
 
   let kasOpen = false;

@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#080706">
 <title>Generación de Oportunidades</title>
 <meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
-<link rel="stylesheet" href="estilos.css?v=logos-oficiales">
+<link rel="stylesheet" href="estilos.css?v=selector-lateral">
 <script defer src="catalogo.js"></script>
-<script defer src="portadas.js?v=logos-oficiales"></script>
-<script defer src="app.js?v=logos-oficiales"></script>
+<script defer src="portadas.js?v=selector-lateral"></script>
+<script defer src="app.js?v=selector-lateral"></script>
 </head>
 <body>
 <main class="radar-screen" id="radar" aria-labelledby="radar-title">
@@ -42,69 +42,54 @@
   </aside>
   <div class="radar-stage" id="radar-stage">
     <div class="radar-bezel">
-      <div class="radar-face" role="group" aria-label="Tipos de oportunidades">
-        <div class="radar-sweep" aria-hidden="true"></div>
-        <div class="radar-hub" aria-hidden="true">
-          <span class="dial-icon" id="dial-icon">◎</span>
-          <span class="dial-label" id="dial-label">Elige una categoría</span>
-          <span class="dial-count" id="dial-count" hidden></span>
-        </div>
-        <button class="radar-sector" type="button" data-sector="Trabajo">
-          <span class="sector-content">
-            <span class="sector-icon" aria-hidden="true">◇</span>
+      <div class="radar-face" id="dial-selector" role="group" aria-label="Selector de oportunidades">
+        <div class="dial-ring" aria-hidden="true"></div>
+        <button class="dial-arrow dial-arrow-prev" id="dial-prev" type="button" aria-label="Categoría anterior"><span aria-hidden="true">‹</span></button>
+        <div class="dial-window">
+          <button class="radar-sector" type="button" data-sector="Trabajo">
+            <span class="sector-icon" aria-hidden="true">💼︎</span>
             <span class="sector-name">Trabajo</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Pasantía">
-          <span class="sector-content">
-            <span class="sector-icon" aria-hidden="true">＋</span>
+          </button>
+          <button class="radar-sector" type="button" data-sector="Pasantía" hidden>
+            <span class="sector-icon" aria-hidden="true">📋︎</span>
             <span class="sector-name">Pasantías</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Beca">
-          <span class="sector-content">
-            <span class="sector-icon" aria-hidden="true">✦</span>
+          </button>
+          <button class="radar-sector" type="button" data-sector="Beca" hidden>
+            <span class="sector-icon" aria-hidden="true">🎓︎</span>
             <span class="sector-name">Becas</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Curso">
-          <span class="sector-content">
-            <span class="sector-icon" aria-hidden="true">▤</span>
+          </button>
+          <button class="radar-sector" type="button" data-sector="Curso" hidden>
+            <span class="sector-icon" aria-hidden="true">📖︎</span>
             <span class="sector-name">Cursos</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Voluntariado">
-          <span class="sector-content">
+          </button>
+          <button class="radar-sector" type="button" data-sector="Voluntariado" hidden>
             <span class="sector-icon" aria-hidden="true">♡</span>
             <span class="sector-name">Voluntariado</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Eventos y concursos">
-          <span class="sector-content">
-            <span class="sector-icon" aria-hidden="true">✧</span>
+          </button>
+          <button class="radar-sector" type="button" data-sector="Eventos y concursos" hidden>
+            <span class="sector-icon" aria-hidden="true">▦</span>
             <span class="sector-name">Eventos y convocatorias</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Financiamiento">
-          <span class="sector-content">
+          </button>
+          <button class="radar-sector" type="button" data-sector="Financiamiento" hidden>
             <span class="sector-icon" aria-hidden="true">◉</span>
             <span class="sector-name">Fondos</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
-        <button class="radar-sector" type="button" data-sector="Intercambio">
-          <span class="sector-content">
+          </button>
+          <button class="radar-sector" type="button" data-sector="Intercambio" hidden>
             <span class="sector-icon" aria-hidden="true">⇄</span>
             <span class="sector-name">Intercambios</span>
             <span class="sector-count" aria-hidden="true"></span>
-          </span>
-        </button>
+          </button>
+        </div>
+        <button class="dial-arrow dial-arrow-next" id="dial-next" type="button" aria-label="Categoría siguiente"><span aria-hidden="true">›</span></button>
+        <p class="dial-position" id="dial-position" aria-hidden="true">1 / 8</p>
+        <p class="dial-announcement" id="dial-announcement" aria-live="polite"></p>
       </div>
     </div>
   </div>

@@ -734,3 +734,45 @@ radarBase.fuentes.push(
     ["IEEE · MatchDays Bolivia","Tecnología","La Paz. Convocatorias y avisos de la feria universitaria de empleo y emprendimiento.","https://events.vtools.ieee.org/m/577722"]
   ].filter(source => !existing.has(source[3])));
 }
+
+// Portales verificados para las revisiones del radar, diciembre de 2026.
+radarBase.fuentes.push(
+  ["GAM La Paz · SMILE","Empleo","Bolsa municipal de trabajo en La Paz","https://lapaz.bo/bolsadeempleo/"],
+  ["UMSS · Ciencias Económicas","Pasantías","Pasantías, adscripciones y modalidades de titulación en Cochabamba","https://www.fce.umss.edu.bo/pages/Pasantias"],
+  ["UMSS · DICYT","Universidades","Investigación y contratación por proyecto en Cochabamba","https://web.dicyt.umss.edu.bo/"],
+  ["USFX · DICYT","Universidades","Concursos, cursos e investigación en Chuquisaca","https://dicyt.usfx.bo/"],
+  ["USFX · Portal universitario","Universidades","Avisos académicos en Chuquisaca","https://usfx.bo/principal-nueva/"],
+  ["UAJMS · Sistema de convocatorias","Universidades","Convocatorias por facultad en Tarija","https://sicam.uajms.edu.bo/convocatorias/convocatoriasPublic.zul"],
+  ["Gobernación de Tarija · Juventudes","Gobernaciones","Programas y convocatorias juveniles","https://www.tarija.gob.bo/gobierno/desarrollo-humano/juventudes"],
+  ["UAGRM · Comercio Internacional","Empleo","Bolsa laboral de Santa Cruz","https://lici-uagrm.com/bolsaTrabajos"],
+  ["UAGRM · Comercio Internacional","Pasantías","Bolsa de pasantías universitarias","https://lici-uagrm.com/pasantias"],
+  ["UPSA · Bolsa laboral","Empleo","Empleos y prácticas en Santa Cruz","https://upsa.bo/es/bolsa-laboral"],
+  ["UATF · Portal universitario","Universidades","Noticias y convocatorias en Potosí","https://uatf.edu.bo/"],
+  ["GAD Potosí · Noticias","Gobernaciones","Programas, festivales y avisos departamentales","https://potosi.gob.bo/noticias/"],
+  ["Municipio de Potosí · Cultura y Patrimonio","Alcaldías","Agenda cultural municipal","https://potosi.bo/secretaria-de-desarrollo-cultural-y-patrimonial/"],
+  ["Concejo Municipal de Potosí","Alcaldías","Comunicados y actividades del Concejo","https://concejomunicipalpotosi.gob.bo/"],
+  ["Alcaldía de Sucre","Alcaldías","Programas municipales y avisos locales","https://sucre.bo/"],
+  ["Gobernación del Beni","Gobernaciones","Programas y actividades departamentales","https://beni.gob.bo/"],
+  ["Gobierno Municipal de Cobija","Alcaldías","Canales de secretarías municipales de Cobija","https://cobija.gob.bo/doc/index.php/contact-us"],
+  ["UABJB · Portal universitario","Universidades","Avisos académicos en Beni","https://uabjb.edu.bo/"],
+  ["UTO · Portal universitario","Universidades","Convocatorias y avisos de Oruro","https://www.uto.edu.bo/"],
+  ["ONU Bolivia · Oportunidades","Cooperación","Empleos y voluntariado con agencias ONU","https://www.oportunidades.onu.org.bo/"],
+  ["PNUD Bolivia · Empleo","Cooperación","Vacantes y procesos de selección","https://www.undp.org/es/bolivia/empleo"],
+  ["AECID Bolivia · Elijo Cooperación","Cooperación","Becas, prácticas y empleos en cooperación","https://bolivia.aecid.es/web/guest/elijo-trabajar-en-cooperacion"],
+  ["Embajada de Alemania · Microproyectos","Fondos","Programa de apoyo a microproyectos","https://la-paz.diplo.de/bo-es/themen/entwicklungszusammenarbeit/kleinstprojekte-1987654"],
+  ["Fondo Canadá para Iniciativas Locales","Fondos","Convocatorias por misión y país","https://www.international.gc.ca/world-monde/funding-financement/cfli-fcil/index.aspx?lang=eng"],
+  ["Embajada de Australia · Cooperación regional","Fondos","Cooperación de la misión para Perú y Bolivia","https://peru.embassy.gov.au/lima/DevelopmentDevelopment.html"],
+  ["WWF Bolivia · Vacantes","Empleo","Portal institucional de vacantes","https://www.wwf.org.bo/sobre_nosotros/vacantes/"],
+  ["WCS Bolivia · Oportunidades laborales","Medio ambiente","Empleo y consultorías ambientales","https://bolivia.wcs.org/es-es/Nosotros/oportunidades-Laborales.aspx"],
+  ["WCS · Llanos de Moxos","Medio ambiente","Convocatorias del programa en Beni","https://programs.wcs.org/llanosdemoxos/Convocatorias"],
+  ["Conservación Internacional Bolivia","Medio ambiente","Oportunidades laborales en conservación","https://bolivia.conservation.org/oportunidades"],
+  ["Cámara Nacional de Industrias","Empleo","Bolsa laboral del sector industrial","https://bolsalaboral.cni.bo/"],
+  ["Banco de Desarrollo Productivo","Empleo","Bolsa de trabajo y pasantías","https://www.bdp.com.bo/trabaja-bdp/"],
+  ["Banco FIE · Convocatorias","Empleo","Convocatorias del banco por puesto","https://www.bancofie.com.bo/trabaja-en-banco-fie/convocatorias"],
+  ["Banco Nacional de Bolivia · Portal Empleo","Empleo","Portal de vacantes del banco","https://bancadigital.bnb.com.bo/PortalEmpleo/"],
+  ["PIL Bolivia · Trabaja con nosotros","Empleo","Portal laboral de la empresa","https://pilandina.com.bo/trabaja-con-nosotros/"],
+  ["SOBOCE · Empleos","Empleo","Portal de reclutamiento de la cementera","https://soboce.evaluar.com/"],
+  ["CBN · Portal de carreras","Empleo","Vacantes y procesos de selección de CBN","https://cbn.gupy.io/"],
+  ["Farmacorp · Trabaja con nosotros","Empleo","Empleos en salud y comercio","https://farmacorp.com/pages/work-with-us"],
+  ["Centro de la Revolución Cultural","Fondos","Fomento a la creación artística en Bolivia","https://www.fundacionculturalbcb.gob.bo/cultura/cul-fomento-a-la-productividad.php"]
+);
