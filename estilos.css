@@ -4,14 +4,14 @@
   color-scheme: dark;
   --black: #080706;
   --signal: #ff8d48;
-  --orange: #e65000;
+  --orange: #e65305;
   --orange-hover: #ff752c;
   --bright: #fff8f3;
   --muted: #d5c1b4;
   --line: #a2471a;
   --text: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
   --display: "Bricolage Grotesque", var(--text);
-  --radar-size: min(790px, calc(100vw - 360px), max(320px, calc(100svh - 132px)));
+  --radar-size: min(790px, calc(100vw - 360px), max(320px, calc(100svh - 240px)));
 }
 * { box-sizing: border-box }
 body { margin: 0; background: var(--black); color: var(--bright); font: 1rem/1.5 var(--text) }
@@ -24,12 +24,12 @@ h1, h2, h3, p { margin: 0 }
 .radar-screen {
   min-height: 100svh;
   display: grid;
-  grid-template: "title title title" auto "location radar sectors" 1fr / minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template: "title title title" auto ". filter-top ." auto "filter-left radar filter-right" auto ". filter-bottom ." auto / minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
+  align-content: center;
   column-gap: clamp(10px, 2vw, 32px);
   padding: 24px clamp(14px, 3.6vw, 54px) 14px;
   background:
-    radial-gradient(ellipse at center, #87310053, transparent 65%),
     repeating-linear-gradient(90deg, #ed5a111f 0 1px, transparent 1px 26px),
     repeating-linear-gradient(0deg, #ed5a111f 0 1px, transparent 1px 26px),
     var(--black);
@@ -65,13 +65,11 @@ h1, h2, h3, p { margin: 0 }
 .radar-shortcuts a:hover, .radar-shortcuts a[aria-current="page"] { border-color: var(--signal); background: #352013 }
 .radar-stage { grid-area: radar; padding: 8px 0; isolation: isolate }
 
-.radar-controls {
-  width: min(100%, 178px);
-  display: grid;
-  gap: 11px;
-}
-.location-options { grid-area: location; justify-self: end }
-.sector-options { grid-area: sectors; justify-self: start }
+.radar-controls { display: contents }
+.filter-left { grid-area: filter-left; justify-self: end; max-width: 178px }
+.filter-top { grid-area: filter-top; justify-self: center }
+.filter-right { grid-area: filter-right; justify-self: start; max-width: 178px }
+.filter-bottom { grid-area: filter-bottom; justify-self: center }
 .radar-options { position: relative }
 .radar-options[open] { z-index: 4 }
 .radar-options summary {
@@ -90,7 +88,7 @@ h1, h2, h3, p { margin: 0 }
   line-height: 1.12;
   cursor: pointer;
 }
-.location-options summary { flex-direction: row-reverse; text-align: right }
+.filter-left summary { flex-direction: row-reverse; text-align: right }
 .filter-dial-icon {
   flex: none;
   display: grid;
@@ -100,7 +98,7 @@ h1, h2, h3, p { margin: 0 }
   padding: 4px;
   border: 1px solid #a55c35;
   border-radius: 11px;
-  background: linear-gradient(#ed965855,#1c120bc2 62%,#6a391f62),repeating-linear-gradient(90deg,#30190f 0 2px,#8a4d2d 2px 4px);
+  background: repeating-linear-gradient(90deg,#2b2521 0 2px,#564840 2px 4px);
   box-shadow: inset 0 0 0 2px #170e09,0 3px 7px #000b;
   color: var(--signal);
   font: 750 1.2rem/1 var(--display);
@@ -112,14 +110,14 @@ h1, h2, h3, p { margin: 0 }
   aspect-ratio: 1;
   border: 1px solid #a65a34;
   border-radius: 50%;
-  background: radial-gradient(circle at 35% 28%,#53301c,#1f120b 80%);
+  background: #191410;
 }
 .filter-dial-icon small { display: none }
 .filter-label { min-width: 0; flex: 1; overflow-wrap: anywhere }
 .filter-selection { display: block; color: var(--muted); font-size: .76rem; font-weight: 550; margin-top: 1px }
 .filter-selection:empty { display: none }
 .radar-options summary::-webkit-details-marker { display: none }
-.radar-options summary::after {
+:is(.filter-left,.filter-right) summary::after {
   content: "";
   position: absolute;
   z-index: -1;
@@ -128,10 +126,10 @@ h1, h2, h3, p { margin: 0 }
   height: 17px;
   transform: translateY(-50%);
   border-radius: 4px;
-  background: linear-gradient(#955630,#3c2114 45%,#703a21);
+  background: #5d4032;
 }
-.location-options summary::after { right: -8px }
-.sector-options summary::after { left: -8px }
+.filter-left summary::after { right: -8px }
+.filter-right summary::after { left: -8px }
 .radar-options summary:is(:hover,[data-active]) .filter-dial-icon, .radar-options[open] .filter-dial-icon { border-color: var(--signal) }
 .radar-options[open] .filter-glyph { background: var(--orange); color: var(--black) }
 .filter-menu {
@@ -148,7 +146,9 @@ h1, h2, h3, p { margin: 0 }
   color: var(--bright);
   box-shadow: 0 10px 30px #000a;
 }
-.sector-options .filter-menu { left: auto; right: 0 }
+.filter-right .filter-menu { left: auto; right: 0 }
+:is(.filter-top,.filter-bottom) .filter-menu { left: 50%; transform: translateX(-50%) }
+.filter-bottom .filter-menu { top: auto; bottom: calc(100% + 4px) }
 .option-list { display: grid; gap: 3px; max-height: min(42svh, 330px); overflow-y: auto }
 .filter-option {
   min-height: 36px;
@@ -175,7 +175,7 @@ h1, h2, h3, p { margin: 0 }
   border: 2px solid #7a4329;
   border-radius: 50%;
   background: repeating-conic-gradient(from -2deg, #ff8d48 .3deg 1deg, transparent 1deg 45deg),
-    conic-gradient(#1f1611, #78462c, #211611, #78462c, #1f1611);
+    #26211e;
   box-shadow: inset 0 0 0 3px #080706, 0 0 0 6px #100b09, 0 0 42px #e6500050;
 }
 .radar-face {
@@ -186,7 +186,7 @@ h1, h2, h3, p { margin: 0 }
   touch-action: pan-y pinch-zoom;
   user-select: none;
   border-radius: 50%;
-  background: radial-gradient(circle at 50% 38%, #3e1e10, #170e0a 56%, #080706 76%);
+  background: #100e0c;
   box-shadow: inset 0 0 0 3px #110a07, inset 0 0 36px #000;
 }
 .dial-ring {
@@ -195,7 +195,7 @@ h1, h2, h3, p { margin: 0 }
   border: 1px solid #ed6c2c;
   border-radius: 50%;
   background: conic-gradient(from -22.5deg,#ffb17a 0deg 11deg,transparent 11deg 360deg),
-    repeating-conic-gradient(from -22.5deg,#a34b21 0 3deg,#e65000 3deg 40deg,#24120c 40deg 45deg);
+    repeating-conic-gradient(from -22.5deg,#2b211b 0 3deg,var(--orange) 3deg 40deg,#24120c 40deg 45deg);
   transform: rotate(var(--dial-turn,0deg));
   transition: transform .32s ease;
   pointer-events: none;
@@ -213,30 +213,32 @@ h1, h2, h3, p { margin: 0 }
 .dial-ring::after {
   inset: 12%;
   border: 2px solid #100a07;
-  background: radial-gradient(circle at 50% 36%,#31180d,#180e09 59%,#0b0806);
+  background: #161210;
   box-shadow: 0 0 0 1px #8d4b2d,inset 0 0 24px #0009;
 }
 .dial-core {
   position: absolute;
-  inset: 19%;
-  border-radius: 50%;
+  inset: 10% 22%;
   pointer-events: none;
-  background: conic-gradient(from -38deg,#ed682b 0 76deg,transparent 77deg 180deg,#ac431b 180deg 256deg,transparent 257deg);
 }
-.dial-core::before {
+.dial-core::before, .dial-core::after {
   content: "";
   position: absolute;
-  inset: 5%;
-  border: 1px solid #884420;
-  border-radius: inherit;
-  background: radial-gradient(circle at 50% 35%,#32190d,#140c08 71%);
+  inset: 0 0 49%;
+  background: var(--orange);
+  clip-path: polygon(12% 0,88% 0,100% 22%,50% 100%,0 22%);
 }
+.dial-core::after { inset: 49% 0 0; transform: rotate(180deg) }
 .dial-window {
   position: absolute;
-  inset: 19% 26%;
+  inset: 19%;
   display: grid;
   place-items: center;
   overflow: hidden;
+  border: 2px solid #f17a35;
+  border-radius: 50%;
+  background: #120f0e;
+  box-shadow: 0 0 0 4px #110a07,0 0 24px #280d07,inset 0 0 20px #080706;
 }
 .radar-sector {
   width: 100%;
@@ -247,7 +249,7 @@ h1, h2, h3, p { margin: 0 }
   gap: clamp(4px,1.25vw,17px);
   padding: 5px;
   border: 0;
-  border-radius: 18px;
+  border-radius: 50%;
   background: transparent;
   color: var(--bright);
   text-align: center;
@@ -261,19 +263,19 @@ h1, h2, h3, p { margin: 0 }
 .sector-icon {
   display: grid;
   place-items: center;
-  width: clamp(64px, 15vw, 158px);
+  width: clamp(60px, 13vw, 142px);
   aspect-ratio: 1;
   border: 2px solid #ff8d48;
   border-radius: 50%;
-  background: radial-gradient(circle at 38% 28%,#582810,#261109 75%);
+  background: #231b17;
   box-shadow: 0 0 26px #e6500055,inset 0 0 17px #e6500033;
   color: var(--signal);
   font: 750 clamp(2rem,6vw,5rem)/1 var(--display);
   font-variant-emoji: text;
-  text-shadow: 0 0 16px #e65000;
+  text-shadow: 0 0 16px #e65305;
 }
-.sector-name { padding: .1em .22em; border-radius: 5px; background: #130b07f2; font: 800 clamp(1.13rem, 3.8vw, 3.2rem)/1.05 var(--display); text-wrap: balance; overflow-wrap: anywhere }
-.sector-count { padding: .15em .42em; border-radius: 5px; background: #130b07f2; color: var(--signal); font: 730 clamp(.7rem,1.7vw,1.24rem)/1.2 var(--text) }
+.sector-name { max-width: 91%; font: 800 clamp(1.13rem, 3.6vw, 3rem)/1.05 var(--display); text-wrap: balance; overflow-wrap: anywhere }
+.sector-count { color: var(--signal); font: 730 clamp(.7rem,1.7vw,1.24rem)/1.2 var(--text) }
 .dial-arrow {
   position: absolute;
   top: 50%;
@@ -295,7 +297,12 @@ h1, h2, h3, p { margin: 0 }
 .dial-arrow-next { right: 12.5% }
 .dial-position {
   position: absolute;
-  inset: auto 0 10.3%;
+  inset: auto 0 7.7%;
+  width: max-content;
+  margin-inline: auto;
+  padding: .24em .55em;
+  border-radius: 99px;
+  background: #130b07;
   pointer-events: none;
   color: var(--muted);
   text-align: center;
@@ -328,7 +335,7 @@ h1, h2, h3, p { margin: 0 }
   isolation: isolate;
   padding: clamp(20px, 4vw, 46px);
   border-bottom: 3px solid var(--orange);
-  background: linear-gradient(120deg, #17100c, #3b1d0d);
+  background: #241910;
   color: #fffaf6;
 }
 .panel-head::after {
@@ -411,7 +418,7 @@ h1, h2, h3, p { margin: 0 }
   --card-tint: #f9eee7;
 }
 .opportunity-card[data-type="Financiamiento"], .opportunity-card[data-type="Consultoría"] {
-  --card-accent: #e65000;
+  --card-accent: #e65305;
   --card-tint: #ffe7d3;
 }
 .opportunity-card[data-type="Evento"], .opportunity-card[data-type="Concurso"] {
@@ -434,7 +441,7 @@ h1, h2, h3, p { margin: 0 }
   padding: 12px clamp(14px, 2.5vw, 22px);
   color: #fffaf6;
   background: repeating-radial-gradient(circle at 100% 100%, transparent 0 16px, #ff8d4838 17px 18px, transparent 19px 29px),
-    linear-gradient(110deg,#20120c,#4a230f);
+    #2e1a0f;
   border-bottom: 3px solid var(--card-accent);
 }
 .opportunity-media {
@@ -525,7 +532,7 @@ h1, h2, h3, p { margin: 0 }
 
 @media (min-width: 681px) and (max-width: 900px) {
   .radar-screen {
-    --radar-size: min(calc(100vw - 276px), max(320px, calc(100svh - 132px)));
+    --radar-size: min(calc(100vw - 276px), max(320px, calc(100svh - 240px)));
     padding-inline: 14px;
     column-gap: 12px;
   }
@@ -535,32 +542,32 @@ h1, h2, h3, p { margin: 0 }
   .radar-screen {
     --side-button: clamp(43px, 10vw, 59px);
     --radar-size: min(100%, 500px);
-    grid-template: "title title title" auto "location radar sectors" auto / var(--side-button) minmax(0, 1fr) var(--side-button);
+    grid-template: "title title title" auto ". filter-top ." auto "filter-left radar filter-right" auto ". filter-bottom ." auto / var(--side-button) minmax(0, 1fr) var(--side-button);
     align-content: start;
     gap: 13px 5px;
     padding: 18px 10px 14px;
   }
   .radar-title { padding-bottom: 4px }
   .radar-stage { width: 100%; min-width: 0; display: grid; justify-items: center }
-  .radar-controls { width: 100%; gap: 9px }
+  :is(.filter-left,.filter-right) { width: 100% }
   .radar-options summary { justify-content: center; min-height: 53px; padding: 3px 0 }
-  .location-options summary::after { right: -5px }
-  .sector-options summary::after { left: -5px }
-  .filter-dial-icon { width: 100%; min-height: 50px; gap: 3px; font-size: 1.1rem }
-  .filter-dial-icon small { display: block; font: 750 .65rem/1 var(--text); color: var(--bright) }
-  .filter-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+  .filter-left summary::after { right: -5px }
+  .filter-right summary::after { left: -5px }
+  :is(.filter-left,.filter-right) .filter-dial-icon { width: 100%; min-height: 50px; gap: 3px; font-size: 1.1rem }
+  :is(.filter-left,.filter-right) .filter-dial-icon small { display: block; font: 750 .65rem/1 var(--text); color: var(--bright) }
+  :is(.filter-left,.filter-right) .filter-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
   .filter-menu {
-    top: 0;
-    left: calc(100% + 5px);
     min-width: min(188px, 68vw);
     max-width: min(250px, 74vw);
   }
-  .sector-options .filter-menu { left: auto; right: calc(100% + 5px) }
+  .filter-left .filter-menu { top: 0; left: calc(100% + 5px) }
+  .filter-right .filter-menu { top: 0; right: calc(100% + 5px) }
   .filter-option { min-height: 44px }
   .dial-arrow { width: clamp(36px, 8.4vw, 56px) }
-  .dial-arrow-prev { left: 8% }
-  .dial-arrow-next { right: 8% }
-  .dial-window { inset: 19% 25% }
+  .dial-arrow-prev { left: 6.5% }
+  .dial-arrow-next { right: 6.5% }
+  .dial-window { inset: 17.5% }
+  .radar-sector { gap: 3px }
   .sector-icon { width: clamp(44px, 13vw, 93px); font-size: clamp(1.37rem, 5.9vw, 2.8rem) }
   .sector-name { font-size: clamp(.91rem, 3.5vw, 1.56rem) }
   .sector-count { font-size: clamp(.65rem, 2.15vw, .92rem) }
