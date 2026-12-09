@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#080706">
 <title>Generación de Oportunidades</title>
 <meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
-<link rel="stylesheet" href="estilos.css?v=selector-lateral">
+<link rel="stylesheet" href="estilos.css?v=selector-angular">
 <script defer src="catalogo.js"></script>
 <script defer src="portadas.js?v=selector-lateral"></script>
 <script defer src="app.js?v=selector-lateral"></script>
@@ -22,21 +22,21 @@
   </header>
   <aside class="radar-controls location-options" id="location-controls" aria-label="Ubicación y perfil de postulación">
     <details class="radar-options">
-      <summary><span>Ubicación <small id="ubicacion-activa" class="filter-selection"></small></span></summary>
+      <summary><span class="filter-dial-icon" aria-hidden="true">⌖<small>Ubic.</small></span><span class="filter-label">Ubicación <small id="ubicacion-activa" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="ubicacion" role="group" aria-label="Elegir ubicación"></div>
     </details>
     <details class="radar-options">
-      <summary><span>Perfil para postular <small id="perfil-activo" class="filter-selection"></small></span></summary>
+      <summary><span class="filter-dial-icon" aria-hidden="true">♙<small>Perfil</small></span><span class="filter-label">Perfil para postular <small id="perfil-activo" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="perfil-postulacion" role="group" aria-label="Elegir perfil para postular"></div>
     </details>
   </aside>
   <aside class="radar-controls sector-options" id="sector-controls" aria-label="Sector y condiciones">
     <details class="radar-options">
-      <summary><span>Sectorización <small id="tema-activo" class="filter-selection"></small></span></summary>
+      <summary><span class="filter-dial-icon" aria-hidden="true">▦<small>Área</small></span><span class="filter-label">Sectorización <small id="tema-activo" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="temas" role="group" aria-label="Elegir uno o varios temas"></div>
     </details>
     <details class="radar-options">
-      <summary><span>Modalidad <small id="modalidad-activa" class="filter-selection"></small></span></summary>
+      <summary><span class="filter-dial-icon" aria-hidden="true">◐<small>Modo</small></span><span class="filter-label">Modalidad <small id="modalidad-activa" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="modalidad" role="group" aria-label="Elegir una o varias modalidades"></div>
     </details>
   </aside>
@@ -44,6 +44,7 @@
     <div class="radar-bezel">
       <div class="radar-face" id="dial-selector" role="group" aria-label="Selector de oportunidades">
         <div class="dial-ring" aria-hidden="true"></div>
+        <div class="dial-core" aria-hidden="true"></div>
         <button class="dial-arrow dial-arrow-prev" id="dial-prev" type="button" aria-label="Categoría anterior"><span aria-hidden="true">‹</span></button>
         <div class="dial-window">
           <button class="radar-sector" type="button" data-sector="Trabajo">
