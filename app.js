@@ -327,14 +327,25 @@
     const sourceUrl = safeUrl(item.url);
     const source = sourceUrl ? new URL(sourceUrl) : null;
     if (source) source.hash = "";
+    const exact = source ? globalThis.radarImages?.[source.href] : null;
+    if (source) {
+      for (const key of [...source.searchParams.keys()]) {
+        if (/^(utm_.*|trk|fbclid|gclid)$/i.test(key)) source.searchParams.delete(key);
+      }
+    }
     const found = source ? globalThis.radarImages?.[source.href] : null;
     const poster = Object.hasOwn(callImages,item.id) ? callImages[item.id] : null;
     const institution = fold(item.organizacion);
     const logo = institutionImages.find(([name]) => name.test(institution))?.[1];
     const name = " " + institution.replace(/[^a-z0-9]+/g," ").trim() + " ";
-    const officialLogo = globalThis.radarInstitutionImages?.find(([org]) => name.includes(" " + org + " "))?.[1];
-    const candidates = [["poster",poster],found,["logo",officialLogo],["logo",logo]]
-      .filter(entry => entry?.[1] && ["poster","logo"].includes(entry[0]));
+    const institutionLogos = (globalThis.radarInstitutionImages ?? [])
+      .filter(([org]) => name.includes(" " + org + " "))
+      .sort(([first], [second]) => second.length - first.length)
+      .map(([,url]) => ["logo",url]);
+    const images = [["poster",poster],exact,found,...institutionLogos,["logo",logo]];
+    const candidates = images.filter((entry,index) => entry?.[1] &&
+      ["poster","logo"].includes(entry[0]) &&
+      images.findIndex(other => other?.[1] === entry[1]) === index);
     if (!candidates.length) return null;
     const frame = element("div",null,"opportunity-media");
     const img = element("img");
