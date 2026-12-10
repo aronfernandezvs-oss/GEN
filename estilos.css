@@ -270,6 +270,11 @@ h1, h2, h3, p { margin: 0 }
 .dial-label:nth-child(7) { left: 4.65%; top: 50%; --label-angle: -90deg }
 .dial-label:nth-child(8) { left: 17.93%; top: 17.93%; --label-angle: -45deg }
 .dial-label.is-active { color: #181411 }
+.dial-label-short { display: none }
+@container (max-width: 265px) {
+  .dial-label-full { display: none }
+  .dial-label-short { display: inline }
+}
 .dial-window {
   position: absolute;
   inset: 19%;

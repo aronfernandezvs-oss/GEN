@@ -638,9 +638,14 @@
   });
 
   const dial = byId("dial-selector");
-  const dialLabels = sectorButtons.map(button => element(
-    "span",button.dataset.ringLabel || button.querySelector(".sector-name").textContent,"dial-label"
-  ));
+  const dialLabels = sectorButtons.map(button => {
+    const name = button.dataset.ringLabel || button.querySelector(".sector-name").textContent;
+    const label = element("span",null,"dial-label");
+    if (button.dataset.ringShort) {
+      label.append(element("span",name,"dial-label-full"),element("span",button.dataset.ringShort,"dial-label-short"));
+    } else label.textContent = name;
+    return label;
+  });
   byId("dial-labels").append(...dialLabels);
   let dialIndex = 0;
   dialLabels[dialIndex].classList.add("is-active");
