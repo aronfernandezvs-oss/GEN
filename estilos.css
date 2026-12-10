@@ -216,6 +216,7 @@ h1, h2, h3, p { margin: 0 }
   user-select: none;
   border-radius: 50%;
   background: #151515;
+  container-type: inline-size;
 }
 .dial-ring {
   position: absolute;
@@ -232,7 +233,7 @@ h1, h2, h3, p { margin: 0 }
 .dial-ring::after {
   content: "";
   position: absolute;
-  inset: 4.5%;
+  inset: 12%;
   border: 1px solid #555558;
   border-radius: 50%;
   background: #191a1b;
@@ -251,6 +252,23 @@ h1, h2, h3, p { margin: 0 }
   clip-path: polygon(12% 0,88% 0,100% 22%,50% 100%,0 22%);
 }
 .dial-core::after { inset: 49% 0 0; transform: rotate(180deg) }
+.dial-labels { position: absolute; inset: 0; pointer-events: none }
+.dial-label {
+  position: absolute;
+  translate: -50% -50%;
+  color: var(--dial-ivory);
+  font: 750 clamp(.66rem, 2.6cqi, 1rem)/1 var(--display);
+  white-space: nowrap;
+}
+.dial-label:nth-child(1) { left: 50%; top: 8.5% }
+.dial-label:nth-child(2) { left: 79.35%; top: 20.65%; --label-angle: 45deg }
+.dial-label:nth-child(3) { left: 91.5%; top: 50%; --label-angle: 90deg }
+.dial-label:nth-child(4) { left: 79.35%; top: 79.35%; --label-angle: -45deg }
+.dial-label:nth-child(5) { left: 50%; top: 91.5% }
+.dial-label:nth-child(6) { left: 20.65%; top: 79.35%; --label-angle: 45deg }
+.dial-label:nth-child(7) { left: 8.5%; top: 50%; --label-angle: -90deg }
+.dial-label:nth-child(8) { left: 20.65%; top: 20.65%; --label-angle: -45deg }
+.dial-label.is-active { color: #181411 }
 .dial-window {
   position: absolute;
   inset: 19%;
@@ -328,7 +346,7 @@ h1, h2, h3, p { margin: 0 }
 .dial-arrow-next { right: 12.5% }
 .dial-position {
   position: absolute;
-  inset: auto 0 7.7%;
+  inset: auto 0 16%;
   width: max-content;
   margin-inline: auto;
   padding: .24em .55em;
@@ -554,6 +572,9 @@ h1, h2, h3, p { margin: 0 }
   }
   .radar-options summary { font-size: .88rem }
 }
+@media (max-width: 900px) {
+  .dial-label { rotate: var(--label-angle,0deg) }
+}
 @media (max-width: 680px) {
   .radar-screen {
     --side-button: clamp(44px, 10vw, 59px);
@@ -581,8 +602,8 @@ h1, h2, h3, p { margin: 0 }
   :is(.filter-modality,.filter-sector) .filter-menu { bottom: 0 }
   .filter-option { min-height: 44px }
   .dial-arrow { width: clamp(36px, 8.4vw, 56px) }
-  .dial-arrow-prev { left: 6.5% }
-  .dial-arrow-next { right: 6.5% }
+  .dial-arrow-prev { left: 14% }
+  .dial-arrow-next { right: 14% }
   .dial-window { inset: 17.5% }
   .radar-sector { gap: 3px }
 }

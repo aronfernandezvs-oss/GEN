@@ -638,14 +638,21 @@
   });
 
   const dial = byId("dial-selector");
+  const dialLabels = sectorButtons.map(button => element(
+    "span",button.dataset.ringLabel || button.querySelector(".sector-name").textContent,"dial-label"
+  ));
+  byId("dial-labels").append(...dialLabels);
   let dialIndex = 0;
+  dialLabels[dialIndex].classList.add("is-active");
   let dialTurn = 0;
   let swipeStart;
   let lastSwipe = -Infinity;
   function moveDial(step) {
     const previous = sectorButtons[dialIndex];
     const hadFocus = document.activeElement === previous;
+    dialLabels[dialIndex].classList.remove("is-active");
     dialIndex = (dialIndex + step + sectorButtons.length) % sectorButtons.length;
+    dialLabels[dialIndex].classList.add("is-active");
     dialTurn += step * 360 / sectorButtons.length;
     dial.style.setProperty("--dial-turn",dialTurn + "deg");
     dial.dataset.direction = step > 0 ? "next" : "prev";
