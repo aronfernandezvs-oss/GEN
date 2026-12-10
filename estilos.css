@@ -216,7 +216,6 @@ h1, h2, h3, p { margin: 0 }
   user-select: none;
   border-radius: 50%;
   background: #151515;
-  container-type: inline-size;
 }
 .dial-ring {
   position: absolute;
@@ -252,29 +251,6 @@ h1, h2, h3, p { margin: 0 }
   clip-path: polygon(12% 0,88% 0,100% 22%,50% 100%,0 22%);
 }
 .dial-core::after { inset: 49% 0 0; transform: rotate(180deg) }
-.dial-labels { position: absolute; inset: 0; pointer-events: none }
-.dial-label {
-  position: absolute;
-  translate: -50% -50%;
-  rotate: var(--label-angle,0deg);
-  color: var(--dial-ivory);
-  font: 700 clamp(.55rem, 2.6cqi, .83rem)/1 var(--display);
-  white-space: nowrap;
-}
-.dial-label:nth-child(1) { left: 50%; top: 4.65% }
-.dial-label:nth-child(2) { left: 82.07%; top: 17.93%; --label-angle: 45deg }
-.dial-label:nth-child(3) { left: 95.35%; top: 50%; --label-angle: 90deg }
-.dial-label:nth-child(4) { left: 82.07%; top: 82.07%; --label-angle: -45deg }
-.dial-label:nth-child(5) { left: 50%; top: 95.35% }
-.dial-label:nth-child(6) { left: 17.93%; top: 82.07%; --label-angle: 45deg }
-.dial-label:nth-child(7) { left: 4.65%; top: 50%; --label-angle: -90deg }
-.dial-label:nth-child(8) { left: 17.93%; top: 17.93%; --label-angle: -45deg }
-.dial-label.is-active { color: #181411 }
-.dial-label-short { display: none }
-@container (max-width: 265px) {
-  .dial-label-full { display: none }
-  .dial-label-short { display: inline }
-}
 .dial-window {
   position: absolute;
   inset: 19%;
