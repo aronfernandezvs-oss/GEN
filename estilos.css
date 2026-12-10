@@ -187,9 +187,21 @@ h1, h2, h3, p { margin: 0 }
   width: var(--radar-size);
   aspect-ratio: 1;
   padding: clamp(9px, 1.7vw, 24px);
-  border: 1px solid var(--line);
+  border: 1px solid #55453b;
   border-radius: 50%;
-  background: #1c1c1c;
+  background: #1b1918;
+  box-shadow: inset 0 0 0 2px #121212;
+}
+.radar-bezel::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  border-radius: 50%;
+  background:
+    repeating-conic-gradient(from -1deg, #a16a43 0 2deg, transparent 2deg 45deg),
+    repeating-conic-gradient(from -.32deg, #6b5344 0 .64deg, transparent .64deg 7.5deg);
+  mask-image: radial-gradient(circle closest-side, transparent calc(100% - 7px), #000 calc(100% - 7px), #000 calc(100% - 3px), transparent calc(100% - 3px));
+  pointer-events: none;
 }
 .radar-face {
   position: relative;
@@ -204,10 +216,11 @@ h1, h2, h3, p { margin: 0 }
 .dial-ring {
   position: absolute;
   inset: 2.5%;
-  border: 1px solid var(--line);
+  border: 1px solid #5c483a;
   border-radius: 50%;
-  background: conic-gradient(from -22.5deg, transparent 9deg, var(--orange) 9deg 36deg, transparent 36deg),
-    repeating-conic-gradient(from -22.5deg, #181716 0 2deg, #7d4328 2deg 20deg, #553526 20deg 43deg, #181716 43deg 45deg);
+  background:
+    conic-gradient(from -22.5deg, transparent 8deg, var(--orange) 8deg 37deg, transparent 37deg),
+    repeating-conic-gradient(from -22.5deg, #181716 0 2deg, #70462f 2deg 43deg, #181716 43deg 45deg);
   transform: rotate(var(--dial-turn,0deg));
   transition: transform .32s ease;
   pointer-events: none;
@@ -215,21 +228,21 @@ h1, h2, h3, p { margin: 0 }
 .dial-ring::after {
   content: "";
   position: absolute;
-  inset: 5%;
-  border: 1px solid var(--line);
+  inset: 4.5%;
+  border: 1px solid #5a4436;
   border-radius: 50%;
-  background: #191919;
+  background: #1d1a18;
 }
 .dial-core {
   position: absolute;
-  inset: 12% 29%;
+  inset: 13% 30%;
   pointer-events: none;
 }
 .dial-core::before, .dial-core::after {
   content: "";
   position: absolute;
   inset: 0 0 49%;
-  background: #ad461b;
+  background: #a64b28;
   clip-path: polygon(12% 0,88% 0,100% 22%,50% 100%,0 22%);
 }
 .dial-core::after { inset: 49% 0 0; transform: rotate(180deg) }
@@ -242,8 +255,8 @@ h1, h2, h3, p { margin: 0 }
   overflow: hidden;
   border: 2px solid var(--orange);
   border-radius: 50%;
-  background: #151515;
-  box-shadow: 0 0 0 3px #2d211b;
+  background: #181716;
+  box-shadow: inset 0 0 0 3px #261e19, 0 0 0 3px #2d211b;
 }
 .radar-sector {
   width: 100%;
@@ -268,13 +281,16 @@ h1, h2, h3, p { margin: 0 }
 .sector-icon {
   display: grid;
   place-items: center;
-  width: clamp(32px, 20cqi, 64px);
+  width: clamp(34px, 21cqi, 66px);
   aspect-ratio: 1;
+  border: 1px solid #503a2c;
+  border-radius: 50%;
+  background: #2a211d;
   color: var(--signal);
-  font: 650 clamp(1.35rem, 12cqi, 2.8rem)/1 var(--display);
+  font: 650 clamp(1.2rem, 10cqi, 2.25rem)/1 var(--display);
   font-variant-emoji: text;
 }
-.sector-name { max-width: 91%; font: 730 clamp(.89rem, 7.8cqi, 2rem)/1.05 var(--display); text-wrap: balance; overflow-wrap: anywhere }
+.sector-name { max-width: 91%; font: 730 clamp(.89rem, 7.8cqi, 2rem)/1.08 var(--display); letter-spacing: -.02em; text-wrap: balance; overflow-wrap: anywhere }
 .sector-count { color: var(--muted); font: 600 clamp(.64rem,4.5cqi,.95rem)/1.2 var(--text) }
 .dial-arrow {
   position: absolute;
@@ -285,13 +301,23 @@ h1, h2, h3, p { margin: 0 }
   place-items: center;
   width: clamp(40px,4.5vw,58px);
   aspect-ratio: 1;
-  padding: 0 0 4px;
-  border: 1px solid var(--line);
+  padding: 0;
+  border: 1px solid #59483d;
   border-radius: 50%;
-  background: #202020;
+  background: #231e1a;
   color: var(--bright);
-  font: 760 clamp(1.45rem,3.2vw,2.45rem)/1 var(--display);
 }
+.dial-arrow span { display: grid; place-items: center; font-size: 0 }
+.dial-arrow span::before {
+  content: "";
+  width: clamp(7px, .8vw, 11px);
+  aspect-ratio: 1;
+  border-top: 2px solid;
+  border-right: 2px solid;
+  rotate: var(--arrow-angle);
+}
+.dial-arrow-prev { --arrow-angle: -135deg }
+.dial-arrow-next { --arrow-angle: 45deg }
 .dial-arrow:hover, .dial-arrow:focus-visible { border-color: var(--signal); color: var(--signal) }
 .dial-arrow-prev { left: 12.5% }
 .dial-arrow-next { right: 12.5% }
@@ -301,8 +327,9 @@ h1, h2, h3, p { margin: 0 }
   width: max-content;
   margin-inline: auto;
   padding: .24em .55em;
+  border: 1px solid #49382d;
   border-radius: 99px;
-  background: #191919;
+  background: #211c18;
   pointer-events: none;
   color: var(--muted);
   text-align: center;
