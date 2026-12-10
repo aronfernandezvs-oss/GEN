@@ -6,10 +6,10 @@
 <meta name="theme-color" content="#121212">
 <title>Generación de Oportunidades</title>
 <meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
-<link rel="stylesheet" href="estilos.css?v=radar-coronas">
+<link rel="stylesheet" href="estilos.css?v=radar-diagonal">
 <script defer src="catalogo.js"></script>
-<script defer src="portadas.js?v=logos-oficiales"></script>
-<script defer src="app.js?v=logos-oficiales"></script>
+<script defer src="portadas.js?v=portadas-adaptables"></script>
+<script defer src="app.js?v=portadas-adaptables"></script>
 </head>
 <body>
 <main class="radar-screen" id="radar" aria-labelledby="radar-title">
@@ -21,21 +21,21 @@
     </nav>
   </header>
   <aside class="radar-controls location-options" id="location-controls" aria-label="Ubicación y perfil de postulación">
-    <details class="radar-options filter-left">
+    <details class="radar-options filter-location">
       <summary><span class="filter-dial-icon" aria-hidden="true"><span class="filter-glyph">⌖</span><small>Lugar</small></span><span class="filter-label">Ubicación <small id="ubicacion-activa" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="ubicacion" role="group" aria-label="Elegir ubicación"></div>
     </details>
-    <details class="radar-options filter-top">
+    <details class="radar-options filter-profile">
       <summary><span class="filter-dial-icon" aria-hidden="true"><span class="filter-glyph">♙</span><small>Perfil</small></span><span class="filter-label">Perfil para postular <small id="perfil-activo" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="perfil-postulacion" role="group" aria-label="Elegir perfil para postular"></div>
     </details>
   </aside>
   <aside class="radar-controls sector-options" id="sector-controls" aria-label="Sector y condiciones">
-    <details class="radar-options filter-right">
+    <details class="radar-options filter-sector">
       <summary><span class="filter-dial-icon" aria-hidden="true"><span class="filter-glyph">▦</span><small>Área</small></span><span class="filter-label">Sectorización <small id="tema-activo" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="temas" role="group" aria-label="Elegir uno o varios temas"></div>
     </details>
-    <details class="radar-options filter-bottom">
+    <details class="radar-options filter-modality">
       <summary><span class="filter-dial-icon" aria-hidden="true"><span class="filter-glyph">◐</span><small>Modo</small></span><span class="filter-label">Modalidad <small id="modalidad-activa" class="filter-selection"></small></span></summary>
       <div class="filter-menu option-list" id="modalidad" role="group" aria-label="Elegir una o varias modalidades"></div>
     </details>

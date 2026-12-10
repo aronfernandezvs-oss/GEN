@@ -346,8 +346,11 @@
     const candidates = images.filter((entry,index) => entry?.[1] &&
       ["poster","logo"].includes(entry[0]) &&
       images.findIndex(other => other?.[1] === entry[1]) === index);
-    if (!candidates.length) return null;
     const frame = element("div",null,"opportunity-media");
+    const nameplate = element("span",item.organizacion,"opportunity-media-name");
+    nameplate.setAttribute("aria-hidden","true");
+    frame.append(nameplate);
+    if (!candidates.length) return frame;
     const img = element("img");
     img.alt = "";
     img.loading = "lazy";
@@ -357,12 +360,11 @@
     const tryNext = () => {
       active = candidates.shift();
       if (active) img.src = active[1];
-      else frame.remove();
+      else img.remove();
     };
     img.addEventListener("error",tryNext);
     img.addEventListener("load",() => {
       frame.dataset.image = active[0];
-      frame.classList.toggle("is-wide",active[0] === "poster" && img.naturalWidth / img.naturalHeight >= 2.15);
       frame.classList.toggle("is-light-logo",active[0] === "logo" && /logo-madisa-blanco|logo-bg-light|letra%20blanca/i.test(active[1]));
       frame.classList.toggle("is-small-logo",active[0] === "logo" && img.naturalWidth <= 48);
     });
@@ -435,9 +437,7 @@
     actions.append(save);
     body.append(actions);
     if (savedRecord && onlySaved) body.append(workbench(item,savedRecord));
-    const media = opportunityImage(item);
-    if (media) node.append(media);
-    node.append(cover,body);
+    node.append(opportunityImage(item),cover,body);
     return node;
   }
 

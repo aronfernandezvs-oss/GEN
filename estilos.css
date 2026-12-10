@@ -11,7 +11,7 @@
   --line: #48433f;
   --text: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
   --display: "Bricolage Grotesque", var(--text);
-  --radar-size: min(790px, calc(100vw - 360px), max(320px, calc(100svh - 240px)));
+  --radar-size: min(790px, calc(100vw - 360px), max(320px, calc(100svh - 184px)));
 }
 * { box-sizing: border-box }
 body { margin: 0; background: var(--black); color: var(--bright); font: 1rem/1.5 var(--text) }
@@ -24,10 +24,10 @@ h1, h2, h3, p { margin: 0 }
 .radar-screen {
   min-height: 100svh;
   display: grid;
-  grid-template: "title title title" auto ". filter-top ." auto "filter-left radar filter-right" auto ". filter-bottom ." auto / minmax(0, 1fr) auto minmax(0, 1fr);
+  grid-template: "title title title" auto "filter-location radar filter-profile" auto "filter-modality radar filter-sector" auto / minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   align-content: center;
-  column-gap: clamp(10px, 2vw, 32px);
+  column-gap: clamp(12px, 1.45vw, 22px);
   padding: 24px clamp(14px, 3.6vw, 54px) 14px;
   background: var(--black);
 }
@@ -62,11 +62,13 @@ h1, h2, h3, p { margin: 0 }
 .radar-stage { grid-area: radar; padding: 8px 0; isolation: isolate }
 
 .radar-controls { display: contents }
-.filter-left { grid-area: filter-left; justify-self: end; max-width: 178px }
-.filter-top { grid-area: filter-top; justify-self: center }
-.filter-right { grid-area: filter-right; justify-self: start; max-width: 178px }
-.filter-bottom { grid-area: filter-bottom; justify-self: center }
-.radar-options { position: relative }
+.filter-location { grid-area: filter-location }
+.filter-profile { grid-area: filter-profile }
+.filter-sector { grid-area: filter-sector }
+.filter-modality { grid-area: filter-modality }
+:is(.filter-location,.filter-modality) { justify-self: end; --stem-inset: 30% -5px 30% auto }
+:is(.filter-profile,.filter-sector) { justify-self: start; --stem-inset: 30% auto 30% -5px }
+.radar-options { position: relative; max-width: 182px }
 .radar-options[open] { z-index: 4 }
 .radar-options summary {
   position: relative;
@@ -84,9 +86,9 @@ h1, h2, h3, p { margin: 0 }
   line-height: 1.12;
   cursor: pointer;
 }
-.filter-left summary { flex-direction: row-reverse; text-align: right }
+:is(.filter-location,.filter-modality) summary { flex-direction: row-reverse; text-align: right }
 .filter-dial-icon {
-  --crown-axis: 90deg;
+  --crown-axis: 0deg;
   position: relative;
   isolation: isolate;
   flex: none;
@@ -102,21 +104,15 @@ h1, h2, h3, p { margin: 0 }
   color: var(--bright);
   font: 680 1.12rem/1 var(--display);
 }
-:is(.filter-left,.filter-right) .filter-dial-icon { --crown-axis: 0deg }
 .filter-dial-icon::after {
   content: "";
   position: absolute;
   z-index: -1;
   inset: var(--stem-inset);
+  width: 6px;
   border-radius: 3px;
   background: #5c4c41;
 }
-.filter-left { --stem-inset: 30% -5px 30% auto }
-.filter-right { --stem-inset: 30% auto 30% -5px }
-.filter-top { --stem-inset: auto 32% -5px }
-.filter-bottom { --stem-inset: -5px 32% auto }
-:is(.filter-left,.filter-right) .filter-dial-icon::after { width: 6px }
-:is(.filter-top,.filter-bottom) .filter-dial-icon::after { height: 6px }
 .filter-glyph {
   display: grid;
   place-items: center;
@@ -149,9 +145,8 @@ h1, h2, h3, p { margin: 0 }
   color: var(--bright);
   box-shadow: 0 8px 20px #0006;
 }
-.filter-right .filter-menu { left: auto; right: 0 }
-:is(.filter-top,.filter-bottom) .filter-menu { left: 50%; transform: translateX(-50%) }
-.filter-bottom .filter-menu { top: auto; bottom: calc(100% + 4px) }
+:is(.filter-profile,.filter-sector) .filter-menu { left: auto; right: 0 }
+:is(.filter-modality,.filter-sector) .filter-menu { top: auto; bottom: calc(100% + 4px) }
 .option-list { display: grid; gap: 3px; max-height: min(42svh, 330px); overflow-y: auto }
 .filter-option {
   min-height: 36px;
@@ -195,7 +190,7 @@ h1, h2, h3, p { margin: 0 }
   border: 1px solid var(--line);
   border-radius: 50%;
   background: conic-gradient(from -22.5deg, transparent 9deg, var(--orange) 9deg 36deg, transparent 36deg),
-    repeating-conic-gradient(from -22.5deg, #151515 0 2deg, #3c3936 2deg 43deg, #151515 43deg 45deg);
+    repeating-conic-gradient(from -22.5deg, #181716 0 2deg, #7d4328 2deg 20deg, #553526 20deg 43deg, #181716 43deg 45deg);
   transform: rotate(var(--dial-turn,0deg));
   transition: transform .32s ease;
   pointer-events: none;
@@ -217,13 +212,14 @@ h1, h2, h3, p { margin: 0 }
   content: "";
   position: absolute;
   inset: 0 0 49%;
-  background: #613823;
+  background: #ad461b;
   clip-path: polygon(12% 0,88% 0,100% 22%,50% 100%,0 22%);
 }
 .dial-core::after { inset: 49% 0 0; transform: rotate(180deg) }
 .dial-window {
   position: absolute;
   inset: 19%;
+  container-type: inline-size;
   display: grid;
   place-items: center;
   overflow: hidden;
@@ -238,7 +234,7 @@ h1, h2, h3, p { margin: 0 }
   display: grid;
   justify-items: center;
   align-content: center;
-  gap: clamp(3px, .9vw, 12px);
+  gap: clamp(3px, 2.3cqi, 8px);
   padding: 5px;
   border: 0;
   border-radius: 50%;
@@ -255,14 +251,14 @@ h1, h2, h3, p { margin: 0 }
 .sector-icon {
   display: grid;
   place-items: center;
-  width: clamp(52px, 10vw, 104px);
+  width: clamp(32px, 20cqi, 64px);
   aspect-ratio: 1;
   color: var(--signal);
-  font: 650 clamp(1.8rem, 5vw, 4rem)/1 var(--display);
+  font: 650 clamp(1.35rem, 12cqi, 2.8rem)/1 var(--display);
   font-variant-emoji: text;
 }
-.sector-name { max-width: 91%; font: 730 clamp(1.13rem, 3.6vw, 3rem)/1.05 var(--display); text-wrap: balance; overflow-wrap: anywhere }
-.sector-count { color: var(--muted); font: 600 clamp(.7rem,1.7vw,1.24rem)/1.2 var(--text) }
+.sector-name { max-width: 91%; font: 730 clamp(.89rem, 7.8cqi, 2rem)/1.05 var(--display); text-wrap: balance; overflow-wrap: anywhere }
+.sector-count { color: var(--muted); font: 600 clamp(.64rem,4.5cqi,.95rem)/1.2 var(--text) }
 .dial-arrow {
   position: absolute;
   top: 50%;
@@ -270,14 +266,14 @@ h1, h2, h3, p { margin: 0 }
   z-index: 1;
   display: grid;
   place-items: center;
-  width: clamp(44px,6.5vw,76px);
+  width: clamp(40px,4.5vw,58px);
   aspect-ratio: 1;
   padding: 0 0 4px;
   border: 1px solid var(--line);
   border-radius: 50%;
   background: #202020;
   color: var(--bright);
-  font: 800 clamp(1.7rem,4.3vw,3.3rem)/1 var(--display);
+  font: 760 clamp(1.45rem,3.2vw,2.45rem)/1 var(--display);
 }
 .dial-arrow:hover, .dial-arrow:focus-visible { border-color: var(--signal); color: var(--signal) }
 .dial-arrow-prev { left: 12.5% }
@@ -406,16 +402,31 @@ h1, h2, h3, p { margin: 0 }
   position: relative;
   overflow: hidden;
   width: 100%;
-  height: clamp(128px, 13vw, 172px);
-  background: #f4ebe4;
+  height: clamp(108px, 34cqi, 170px);
+  background: #f7f1eb;
 }
-.opportunity-media img { position: absolute; width: 100%; height: 100%; object-fit: contain; opacity: 0 }
+.opportunity-media img {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+}
 .opportunity-media[data-image] img { opacity: 1 }
-.opportunity-media.is-wide img { object-fit: cover }
 .opportunity-media[data-image="logo"] { background: #fbf8f5 }
 .opportunity-media.is-light-logo[data-image="logo"] { background: #231913 }
-.opportunity-media[data-image="logo"] img { width: 75%; height: 64%; max-width: 190px }
-.opportunity-media.is-small-logo[data-image="logo"] img { width: 52px; height: 52px }
+.opportunity-media[data-image="logo"] img { width: min(82%, 260px); height: 72% }
+.opportunity-media.is-small-logo[data-image="logo"] img { width: 50px; height: 50px }
+.opportunity-media-name {
+  max-width: 90%;
+  padding: 10px 12px;
+  color: #5b3927;
+  font: 700 clamp(.92rem, 2.1cqi, 1.12rem)/1.23 var(--display);
+  text-align: center;
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.opportunity-media[data-image] .opportunity-media-name { display: none }
 .cover-type { font: 700 .9rem/1.2 var(--display) }
 .cover-status { background: #f8ebe2; color: #57301b }
 .opportunity-body { display: flex; flex: 1; min-width: 0; flex-direction: column; padding: clamp(14px, 2.5vw, 22px) }
@@ -488,7 +499,7 @@ h1, h2, h3, p { margin: 0 }
 
 @media (min-width: 681px) and (max-width: 900px) {
   .radar-screen {
-    --radar-size: min(calc(100vw - 276px), max(320px, calc(100svh - 240px)));
+    --radar-size: min(calc(100vw - 276px), max(320px, calc(100svh - 184px)));
     padding-inline: 14px;
     column-gap: 12px;
   }
@@ -498,33 +509,32 @@ h1, h2, h3, p { margin: 0 }
   .radar-screen {
     --side-button: clamp(43px, 10vw, 59px);
     --radar-size: min(100%, 500px);
-    grid-template: "title title title" auto ". filter-top ." auto "filter-left radar filter-right" auto ". filter-bottom ." auto / var(--side-button) minmax(0, 1fr) var(--side-button);
+    grid-template: "title title title" auto "filter-location radar filter-profile" auto "filter-modality radar filter-sector" auto / var(--side-button) minmax(0, 1fr) var(--side-button);
     align-content: safe center;
-    gap: 13px 5px;
+    gap: 8px 5px;
     padding: 18px 10px 14px;
   }
   .radar-title { padding-bottom: 4px }
   .radar-stage { width: 100%; min-width: 0; display: grid; justify-items: center }
-  :is(.filter-left,.filter-right) { width: 100% }
+  .radar-options { width: 100% }
   .radar-options summary { justify-content: center; min-height: 53px; padding-block: 3px }
-  :is(.filter-left,.filter-right) .filter-dial-icon { width: 100%; min-height: 49px; gap: 3px; font-size: 1.05rem }
-  :is(.filter-left,.filter-right) .filter-dial-icon small { display: block; padding: 2px; border-radius: 3px; background: #242220; font: 690 .65rem/1 var(--text) }
-  :is(.filter-left,.filter-right) .filter-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+  .filter-dial-icon { width: 100%; min-height: 49px; gap: 3px; font-size: 1.05rem }
+  .filter-dial-icon small { display: block; padding: 2px; border-radius: 3px; background: #242220; font: 690 .65rem/1 var(--text) }
+  .filter-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
   .filter-menu {
     min-width: min(188px, 68vw);
     max-width: min(250px, 74vw);
   }
-  .filter-left .filter-menu { top: 0; left: calc(100% + 5px) }
-  .filter-right .filter-menu { top: 0; right: calc(100% + 5px) }
+  :is(.filter-location,.filter-modality) .filter-menu { left: calc(100% + 5px) }
+  :is(.filter-profile,.filter-sector) .filter-menu { right: calc(100% + 5px) }
+  :is(.filter-location,.filter-profile) .filter-menu { top: 0 }
+  :is(.filter-modality,.filter-sector) .filter-menu { bottom: 0 }
   .filter-option { min-height: 44px }
   .dial-arrow { width: clamp(36px, 8.4vw, 56px) }
   .dial-arrow-prev { left: 6.5% }
   .dial-arrow-next { right: 6.5% }
   .dial-window { inset: 17.5% }
   .radar-sector { gap: 3px }
-  .sector-icon { width: clamp(44px, 13vw, 93px); font-size: clamp(1.37rem, 5.9vw, 2.8rem) }
-  .sector-name { font-size: clamp(.91rem, 3.5vw, 1.56rem) }
-  .sector-count { font-size: clamp(.65rem, 2.15vw, .92rem) }
 }
 @media (prefers-reduced-motion: reduce) {
   .dial-ring { transition: none }
