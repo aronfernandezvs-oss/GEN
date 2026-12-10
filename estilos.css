@@ -27,6 +27,7 @@ h1, h2, h3, p { margin: 0 }
   grid-template: "title title title" auto "filter-location radar filter-profile" auto "filter-modality radar filter-sector" auto / minmax(0, 1fr) auto minmax(0, 1fr);
   align-items: center;
   align-content: center;
+  --crown-reach: clamp(42px, calc(var(--radar-size) * .128 + 2px), 105px);
   column-gap: clamp(12px, 1.45vw, 22px);
   padding: 24px clamp(14px, 3.6vw, 54px) 14px;
   background: var(--black);
@@ -62,13 +63,21 @@ h1, h2, h3, p { margin: 0 }
 .radar-stage { grid-area: radar; padding: 8px 0; isolation: isolate }
 
 .radar-controls { display: contents }
-.filter-location { grid-area: filter-location }
-.filter-profile { grid-area: filter-profile }
-.filter-sector { grid-area: filter-sector }
-.filter-modality { grid-area: filter-modality }
-:is(.filter-location,.filter-modality) { justify-self: end; --stem-inset: 30% -5px 30% auto }
-:is(.filter-profile,.filter-sector) { justify-self: start; --stem-inset: 30% auto 30% -5px }
-.radar-options { position: relative; max-width: 182px }
+.filter-location { grid-area: filter-location; --crown-angle: 25deg }
+.filter-profile { grid-area: filter-profile; --crown-angle: -25deg }
+.filter-sector { grid-area: filter-sector; --crown-angle: 25deg }
+.filter-modality { grid-area: filter-modality; --crown-angle: -25deg }
+:is(.filter-location,.filter-modality) {
+  justify-self: end;
+  translate: var(--crown-reach);
+  --stem-start: 69%;
+}
+:is(.filter-profile,.filter-sector) {
+  justify-self: start;
+  translate: calc(-1 * var(--crown-reach));
+  --stem-end: 69%;
+}
+.radar-options { position: relative; z-index: 2; max-width: 182px }
 .radar-options[open] { z-index: 4 }
 .radar-options summary {
   position: relative;
@@ -76,59 +85,67 @@ h1, h2, h3, p { margin: 0 }
   list-style: none;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 12px;
   min-height: 50px;
   padding: 2px 0;
   border-radius: 12px;
   color: var(--bright);
-  font-size: .98rem;
-  font-weight: 700;
-  line-height: 1.12;
+  font-size: .91rem;
+  font-weight: 650;
+  line-height: 1.2;
   cursor: pointer;
 }
 :is(.filter-location,.filter-modality) summary { flex-direction: row-reverse; text-align: right }
 .filter-dial-icon {
-  --crown-axis: 0deg;
   position: relative;
   isolation: isolate;
   flex: none;
   display: grid;
   place-items: center;
-  width: clamp(42px, 3.7vw, 52px);
-  min-height: 43px;
-  padding: 4px;
-  border: 1px solid #665b53;
-  border-radius: 12px;
-  background: repeating-linear-gradient(var(--crown-axis), #292725 0 2px, #494440 2px 4px);
-  box-shadow: inset 0 0 0 2px #23211f;
+  width: clamp(44px, 3.7vw, 54px);
+  min-height: 44px;
   color: var(--bright);
-  font: 680 1.12rem/1 var(--display);
+  font: 680 1.08rem/1 var(--display);
 }
+.filter-dial-icon::before,
 .filter-dial-icon::after {
   content: "";
   position: absolute;
+  rotate: var(--crown-angle);
+  pointer-events: none;
+}
+.filter-dial-icon::before {
   z-index: -1;
-  inset: var(--stem-inset);
-  width: 6px;
-  border-radius: 3px;
-  background: #5c4c41;
+  inset: 9% 10%;
+  border: 1px solid #806955;
+  border-radius: 9px;
+  background: repeating-linear-gradient(0deg, #302820 0 2px, #5d4738 2px 4px);
+  box-shadow: inset 0 0 0 2px #28201b;
+}
+.filter-dial-icon::after {
+  z-index: -2;
+  inset: 31% var(--stem-end, -8px) 31% var(--stem-start, -8px);
+  transform-origin: var(--stem-end, 10%) 50%;
+  border: 1px solid #604128;
+  border-radius: 4px;
+  background: #382a21;
 }
 .filter-glyph {
   display: grid;
   place-items: center;
-  width: 27px;
+  width: 25px;
   aspect-ratio: 1;
-  border: 1px solid #74645a;
+  border: 1px solid #8a7060;
   border-radius: 50%;
   background: #242220;
 }
 .filter-dial-icon small { display: none }
 .filter-label { min-width: 0; flex: 1; overflow-wrap: anywhere }
-.filter-selection { display: block; color: var(--muted); font-size: .76rem; font-weight: 550; margin-top: 1px }
+.filter-selection { display: block; color: var(--muted); font-size: .75rem; font-weight: 550; margin-top: 1px }
 .filter-selection:empty { display: none }
 .radar-options summary::-webkit-details-marker { display: none }
-.radar-options summary:is(:hover,:focus-visible) .filter-dial-icon { border-color: var(--muted) }
-.radar-options[open] .filter-dial-icon,
+.radar-options summary:is(:hover,:focus-visible) .filter-dial-icon::before { border-color: var(--muted) }
+.radar-options[open] .filter-dial-icon::before,
 .radar-options summary[data-active] .filter-glyph { border-color: var(--orange) }
 .radar-options[open] .filter-glyph { background: var(--orange); border-color: var(--orange); color: #121212 }
 .filter-menu {
@@ -507,7 +524,8 @@ h1, h2, h3, p { margin: 0 }
 }
 @media (max-width: 680px) {
   .radar-screen {
-    --side-button: clamp(43px, 10vw, 59px);
+    --side-button: clamp(44px, 10vw, 59px);
+    --crown-reach: clamp(17px, calc((100vw - 110px) * .09), 48px);
     --radar-size: min(100%, 500px);
     grid-template: "title title title" auto "filter-location radar filter-profile" auto "filter-modality radar filter-sector" auto / var(--side-button) minmax(0, 1fr) var(--side-button);
     align-content: safe center;
@@ -518,12 +536,12 @@ h1, h2, h3, p { margin: 0 }
   .radar-stage { width: 100%; min-width: 0; display: grid; justify-items: center }
   .radar-options { width: 100% }
   .radar-options summary { justify-content: center; min-height: 53px; padding-block: 3px }
-  .filter-dial-icon { width: 100%; min-height: 49px; gap: 3px; font-size: 1.05rem }
-  .filter-dial-icon small { display: block; padding: 2px; border-radius: 3px; background: #242220; font: 690 .65rem/1 var(--text) }
+  .filter-dial-icon { width: 100%; min-height: 46px; gap: 1px; font-size: .96rem }
+  .filter-dial-icon small { display: block; padding: 2px 3px; border-radius: 4px; background: #242220; font: 700 .65rem/1 var(--text) }
   .filter-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
   .filter-menu {
     min-width: min(188px, 68vw);
-    max-width: min(250px, 74vw);
+    max-width: min(235px, calc(100vw - var(--side-button) - var(--crown-reach) - 20px));
   }
   :is(.filter-location,.filter-modality) .filter-menu { left: calc(100% + 5px) }
   :is(.filter-profile,.filter-sector) .filter-menu { right: calc(100% + 5px) }
