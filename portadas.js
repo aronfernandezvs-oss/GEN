@@ -235,6 +235,7 @@ globalThis.radarImages = {
 
 globalThis.radarInstitutionImages = [
   ["academiabid","https://aulavirtual.iadb.org/pluginfile.php/1/theme_edumy/headerlogo2/1796808604/BIDlogo.png"],
+  ["acierta cainco","https://media.trabajito.com.bo/uploads/0098/98461/2025/08/13/479520788-939998971652134-7544653169227799614-n-600.jpg"],
   ["aduana nacional","https://www.aduana.gob.bo/sites/default/files/2026-03/logo-aduana-nacional-web.png"],
   ["afs bolivia","https://d22dvihj4pfop3.cloudfront.net/wp-content/uploads/sites/91/2017/02/21134036/cropped-1-180x180.png"],
   ["agencia de cooperacion internacional del japon","https://www.jica.go.jp/spanish/assets/img/logo-1-en-sp.svg"],
@@ -250,6 +251,7 @@ globalThis.radarInstitutionImages = [
   ["bancosol","https://cdn.modyo.cloud/uploads/58dd57da-031f-42e8-ba3c-c5d78bffc7fb/original/logo_bancosol.svg"],
   ["bdp","https://www.bdp.com.bo/wp-content/uploads/2022/04/BDP_Logo-SVG.svg"],
   ["bienal del cartel bolivia","https://bicebebolivia.com/wp-content/themes/bicebe2027/assets/img/logos/bicebe.webp"],
+  ["cainco","https://media.trabajito.com.bo/uploads/0098/98461/2025/08/13/479520788-939998971652134-7544653169227799614-n-600.jpg"],
   ["caritas suiza","https://www.caritas.ch/icons/icon-192x192.png?v=7e1a55f17029c25bd0683f15472762bb"],
   ["casa de la mujer","https://casadelamujerbolivia.org/apple-touch-icon.png"],
   ["cebem","https://i0.wp.com/cebem.org/wp-content/uploads/2016/01/cropped-Logo-CEBM-isotipo.jpg?fit=192%2C192&ssl=1"],
@@ -307,6 +309,7 @@ globalThis.radarInstitutionImages = [
   ["sedes la paz","https://www.sedeslapaz.gob.bo/wp-content/uploads/2022/06/cropped-sedes-2-180x180.png"],
   ["soboce","https://soboce.com/wp-content/uploads/2025/02/Logo-Soboce.webp"],
   ["sofia","https://sofia.com.bo/cdn/shop/files/LOGO_sofia_50_anos_ROJO.png?v=1788380597&width=600"],
+  ["totto bolivia","https://media.trabajito.com.bo/uploads/0051/51710/2024/09/05/283734321-5000203636695358-6065589832670064653-n.jpg"],
   ["toyosa","https://www.toyosa.com/favicon.ico"],
   ["uabjb","https://uabjb.edu.bo/image/logo/LOGO26.png"],
   ["uagrm","https://www.uagrm.edu.bo/img/logo-88x707.png"],
@@ -315,6 +318,7 @@ globalThis.radarInstitutionImages = [
   ["uatf","https://uatf.edu.bo/assets/favicon-32x32.0f5bc30b.png"],
   ["umsa","https://www.umsa.bo/image/company_logo?img_id=3107403&t=1795838331829"],
   ["umss","https://www.umss.edu.bo/wp-content/uploads/2021/07/cropped-Logo7.png"],
+  ["un sdg learn","https://www.unsdglearn.org/img/logo_sitegroup_unsdglearn.svg"],
   ["unitar","https://unitar.org/themes/custom/unitar_2018/logo.png"],
   ["unitas","https://redunitas.org/wp-content/uploads/2025/07/Logotipos-Unitas_Principal-sin-descripcion-1024x396.png"],
   ["universidad amazonica de pando","https://uap.edu.bo/favicon.png"],

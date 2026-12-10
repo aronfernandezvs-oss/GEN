@@ -286,13 +286,13 @@ h1, h2, h3, p { margin: 0 }
 .sector-icon {
   display: grid;
   place-items: center;
-  width: clamp(34px, 21cqi, 66px);
+  width: clamp(41px, 25cqi, 82px);
   aspect-ratio: 1;
   border: 1px solid #d3c0af;
   border-radius: 50%;
   background: var(--dial-ivory);
   color: #242224;
-  font: 650 clamp(1.2rem, 10cqi, 2.25rem)/1 var(--display);
+  font: 650 clamp(1.6rem, 14cqi, 3.25rem)/1 var(--display);
   font-variant-emoji: text;
 }
 .sector-name { max-width: 91%; font: 730 clamp(.89rem, 7.8cqi, 2rem)/1.08 var(--display); letter-spacing: -.02em; text-wrap: balance; overflow-wrap: anywhere }
