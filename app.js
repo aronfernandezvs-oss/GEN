@@ -468,8 +468,6 @@
     voluntariado:"Voluntariado", eventos:"Eventos y concursos", fondos:"Financiamiento", intercambios:"Intercambio"
   };
   const locationNames = {todas:"Todas las ubicaciones",bolivia:"Bolivia",...departmentNames,latam:"América Latina y el Caribe"};
-  const landscapes = new Map(Array.from(document.querySelectorAll(".radar-landscape > [data-landscape]"),
-    scene => [scene.dataset.landscape,scene]));
   const locationButtons = new Map();
   const applicantProfiles = {egresado:"Egresado sin título",titulado:"Con título universitario"};
   const applicantMenu = byId("perfil-postulacion");
@@ -477,7 +475,6 @@
   const topicButtons = new Map();
 
   let currentLocation = defaultLocation;
-  let activeLandscape;
   let currentApplicantProfile = "";
   const modalityMenu = byId("modalidad");
   const modalityButtons = new Map();
@@ -567,12 +564,6 @@
 
   function syncFilters() {
     const locationName = locationNames[currentLocation];
-    const landscape = landscapes.get(currentLocation);
-    if (landscape !== activeLandscape) {
-      activeLandscape?.classList.remove("is-active");
-      landscape?.classList.add("is-active");
-      activeLandscape = landscape;
-    }
     byId("ubicacion-activa").textContent = locationName;
     for (const [key,button] of locationButtons) button.setAttribute("aria-pressed",String(key === currentLocation));
     byId("perfil-activo").textContent = applicantProfiles[currentApplicantProfile] || "";
