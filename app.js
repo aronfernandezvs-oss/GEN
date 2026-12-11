@@ -564,6 +564,7 @@
 
   function syncFilters() {
     const locationName = locationNames[currentLocation];
+    byId("radar").dataset.location = currentLocation;
     byId("ubicacion-activa").textContent = locationName;
     for (const [key,button] of locationButtons) button.setAttribute("aria-pressed",String(key === currentLocation));
     byId("perfil-activo").textContent = applicantProfiles[currentApplicantProfile] || "";
