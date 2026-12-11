@@ -6,41 +6,17 @@
 <meta name="theme-color" content="#121212">
 <title>Generación de Oportunidades</title>
 <meta name="description" content="Encuentra trabajo, pasantías, cursos y becas para una trayectoria de servicio público desde Bolivia.">
-<link rel="stylesheet" href="estilos.css?v=panorama-fotos">
+<link rel="stylesheet" href="estilos.css?v=panorama-grabado">
 <script defer src="catalogo.js"></script>
 <script defer src="portadas.js?v=logos-diciembre"></script>
 <script defer src="app.js?v=panorama-fotos"></script>
 </head>
 <body>
 <main class="radar-screen" id="radar" aria-labelledby="radar-title">
-  <div class="radar-panorama" aria-hidden="true">
-    <img class="panorama-pando" src="paisajes/pando.jpg" alt="" decoding="async">
-    <img class="panorama-oruro" src="paisajes/oruro.jpg" alt="" decoding="async">
-    <img class="panorama-beni" src="paisajes/beni.jpg" alt="" decoding="async">
-    <img class="panorama-chuquisaca" src="paisajes/chuquisaca.jpg" alt="" decoding="async">
-    <img class="panorama-santa-cruz" src="paisajes/santa-cruz.jpg" alt="" decoding="async">
-    <img class="panorama-tarija" src="paisajes/tarija.jpg" alt="" decoding="async">
-    <img class="panorama-potosi" src="paisajes/potosi.jpg" alt="" decoding="async">
-    <img class="panorama-la-paz" src="paisajes/la-paz.jpg" alt="" decoding="async">
-    <img class="panorama-cochabamba" src="paisajes/cochabamba.jpg" alt="" decoding="async">
-  </div>
-  <details class="panorama-credits">
-    <summary>Créditos de fotos</summary>
-    <div>
-      <p>Fotografías de Wikimedia Commons. Se muestran recortadas, en blanco y negro y con la luminosidad ajustada.</p>
-      <ul>
-      <li><a href="https://commons.wikimedia.org/wiki/File:La_Paz_Skyline.jpg">La Paz y el Illimani</a> · EEJCC · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Navegaci%C3%B3n_en_el_r%C3%ADo_Mamor%C3%A9.jpg">Río Mamoré</a> · Hmascaya · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:La_Recoleta_Sucre.png">La Recoleta, Sucre</a> · Steven HAuse · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Cristo_de_la_Concordia_Cochabamba_Bolivia.jpg">Cristo de la Concordia</a> · C Maranon · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Nevado_Sajama_volcano_viewed_from_Bolivia.jpg">Nevado Sajama</a> · Thespacechaser · <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:R%C3%ADo_Acre_en_la_frontera_entre_Brasil_y_Bolivia.jpg">Río Acre, Cobija</a> · Carlillasa · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Isla_Incahuasi%2C_Salar_de_Uyuni%2C_Bolivia%2C_2016-02-04%2C_DD_43.jpg">Salar de Uyuni e isla Incahuasi</a> · Diego Delso · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Concepcion_IglesiaAntigua.jpg">Iglesia misional de Concepción</a> · Vivian Ferrufino · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
-      <li><a href="https://commons.wikimedia.org/wiki/File:Valle_de_Concepci%C3%B3n.jpg">Viñedos del valle de Concepción</a> · Franz Tamayo Daza · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
-      </ul>
-    </div>
-  </details>
+  <picture class="radar-panorama" aria-hidden="true">
+    <source media="(max-aspect-ratio: 4/5)" srcset="paisajes/panorama-bolivia-celular.jpg">
+    <img src="paisajes/panorama-bolivia.jpg" alt="" decoding="async">
+  </picture>
   <header class="radar-title">
     <h1 id="radar-title">Generación de Oportunidades</h1>
     <nav class="radar-shortcuts" aria-label="Vistas del radar">
