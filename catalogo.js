@@ -10,6 +10,17 @@ globalThis.radarBase = {
     {id:"winay-voluntariado",titulo:"Voluntariado en desarrollo sostenible",organizacion:"Asociación Centro Wiñay / ONGLink",tipo:"Voluntariado",lugar:"Bolivia",costo:"Por confirmar",estado:"Abierta",afinidad:4,temas:["Desarrollo social","Gestión de proyectos"],razon:"Suma experiencia en proyectos de impacto social con una organización boliviana.",requisito:"Revisa los perfiles y confirma la disponibilidad con la organización.",url:"https://www.onglink.org/oportunidades/voluntariado-centro-winay-bolivia-adfc8"}
   ],
   fuentes: [
+    ["Cámara de Diputados · sesiones","Gobierno","Agenda de sesiones legislativas.","https://diputados.gob.bo/sesiones-ordinarias/"],
+    ["Senado de Bolivia","Gobierno","Sesiones y encuentros legislativos.","https://senado.gob.bo/"],
+    ["Concejo Municipal de La Paz","Gobierno","Audiencias e iniciativas ciudadanas.","https://www.concejomunicipal.bo/participacion-ciudadana-2/"],
+    ["JCI Andina","Liderazgo","Proyectos juveniles en La Paz.","https://www.jciandina.com/contacto"],
+    ["Global Shapers La Paz","Liderazgo","Comprobar la apertura del formulario.","https://linktr.ee/GlobalShaperHubLaPaz"],
+    ["Foro de Jóvenes de las Américas","Liderazgo","Diálogos juveniles hemisféricos.","https://yabt.net/foro/"],
+    ["Red Innovación","Formación","Comunicación política, campañas y partidos.","https://www.redinnovacion.org/aprendizaje"],
+    ["Atlantic Council","Eventos","Debates políticos de América Latina.","https://www.atlanticcouncil.org/events/"],
+    ["Brookings","Eventos","Gobernanza y política internacional.","https://www.brookings.edu/events/"],
+    ["Chatham House","Eventos","Relaciones internacionales y diplomacia.","https://www.chathamhouse.org/events/upcoming"],
+    ["Hertie School","Becas","Gobernanza y asuntos internacionales.","https://www.hertie-school.org/en/study/funding/full-scholarships/"],
     ["Fundación Jubileo","Fundaciones","Liderazgo juvenil y participación ciudadana","https://jubileobolivia.org.bo/"],
     ["Fundación Jubileo en Facebook","Facebook","Publicaciones públicas de la fundación","https://www.facebook.com/fundacionjubileo/"],
     ["Convocatorias de liderazgo en Facebook","Facebook","Búsqueda de publicaciones de liderazgo juvenil en Bolivia","https://www.facebook.com/search/posts/?q=liderazgo%20juvenil%20convocatoria%20Bolivia"],

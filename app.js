@@ -28,8 +28,19 @@
     searchTimer = setTimeout(draw,140);
   });
 
+  function politicalFocus(item) {
+    const subject = fold([item.titulo,...(item.temas || [])].join(" "));
+    if (item.tipo === "Evento" && /negociacion comercial entre/.test(subject)) return "Diplomacia y gobierno";
+    if (/electoral|elecciones|partidos politicos|campanas? politicas?|comunicacion politica|marketing politico|opinion publica/.test(subject)) return "Comunicación y elecciones";
+    if (/oratoria|hablar en publico|debate|argumentacion|negociacion|mediacion de conflictos/.test(subject) && !/ventas|comercial|proveedores/.test(subject)) return "Oratoria y negociación";
+    if (/liderazgo (politico|publico|civico|democratico|comunitario)|ciencias? politicas?|dialogo politico|democraci|parlament|legislativ|politica comparada|cambio politico/.test(subject)) return "Liderazgo y democracia";
+    if (/participacion (ciudadana|politica|civica|juvenil)|incidencia (politica|publica|ciudadana)|accion ciudadana|organizacion comunitaria|activismo civico|gobierno abierto/.test(subject)) return "Participación e incidencia";
+    if (/diplomacia|relaciones internacionales|asuntos internacionales|gobernanza (digital|europea)|politica internacional/.test(subject)) return "Diplomacia y gobierno";
+    return "";
+  }
   function inProfileArea(item) {
     if (/empresa consultora|exclusiva para empresas|solo personas juridicas|consultoria empresarial/.test(fold([item.requisito,item.razon].join(" ")))) return false;
+    if (politicalFocus(item)) return true;
     const description = fold([item.titulo,...(item.temas || []),item.razon,item.requisito].join(" "));
     if (/banca comunal|capacitacion a adultos|capacit[ar]+ a mujeres|educacion financiera comunitaria/.test(description)) return true;
     if (/\b(encuestador\w*|encuestas|incidencia politica|analisis de datos|rendicion de cuentas|asuntos legislativos|investigacion de campo|gestion de proyectos sociales)\b/.test(description)) return true;
@@ -71,7 +82,6 @@
   }
   function profileBonus(item) {
     if (!onlyTop) return 0;
-    if (item.tipo === "Curso" && freeCourse(item) && /meal\b|monitoreo y evaluacion|rendicion de cuentas|gestion por resultados|power bi/.test(fold(item.titulo))) return 30;
     if (!["Empleo","Consultoría","Pasantía"].includes(item.tipo)) return 0;
     const graduate = applicantProfileMatch(item,"egresado");
     const degree = !graduate && (applicantProfileMatch(item,"titulado") ||
@@ -265,6 +275,7 @@
     tecnologia:["Tecnología e informática",/tecnolo|informat|sistemas informaticos|soporte tecnico|programac|software|desarrollador|cibersegur|inteligencia artificial|telecomunicac|transformacion digital/]
   };
   const groupedTopics = {
+    politica:"Liderazgo político y participación",
     derecho:"Gobierno, derecho y participación",
     salud:"Salud",
     medioambiente:"Medio ambiente y territorio",
@@ -302,7 +313,9 @@
   }
 
   function areaGroupsFor(item) {
-    return [...new Set(topicsFor(item).map(groupTopic))];
+    const groups = new Set(topicsFor(item).map(groupTopic));
+    if (politicalFocus(item)) groups.add("politica");
+    return [...groups];
   }
 
   function employerFor(item) {
@@ -424,11 +437,14 @@
       labels.append(element("span","Desde Bolivia","tag nacional"));
     }
     body.append(element("h3",item.titulo),element("p",item.organizacion,"org"));
+    if (politicalFocus(item)) labels.append(element("span",politicalFocus(item),"tag highlight"));
     if (paidWork(item)) labels.append(element("span","Remunerado","tag highlight"));
     if (["Empleo","Pasantía","Consultoría"].includes(item.tipo) && applicantProfileMatch(item,"egresado"))
       labels.append(element("span","Acepta egresados","tag highlight"));
     if (freeCourse(item))
-      labels.append(element("span","Gratuito","tag highlight"));
+      labels.append(element("span",/certificado.*pago/i.test(termsFor(item).fee) ? "Acceso gratuito" : "Gratuito","tag highlight"));
+    if (item.tipo === "Beca" && /^Postulación antes de concluir/.test(item.elegibilidad || ""))
+      labels.append(element("span","Admite último año","tag highlight"));
     if (labels.childElementCount) body.append(labels);
     if (item.razon) body.append(element("p",item.razon,"why"));
     const primaryRequirement = meaningful(item.requisito) ? item.requisito : eligibilityFor(item);
@@ -552,6 +568,8 @@
     const technicalTitle = /\b(?:titulos? (?:de )?tecnicos?|tecnic[oa]s? (?:superior(?:es)?|medio(?:s)?)|titulad[oa]s? (?:a nivel|como) tecnic[oa]s?)\b/;
     const requiresDegree = /\b(?:(?:requisito|indispensable)[: ]+titulo (?:universitario|profesional)|(?:titulo (?:universitario|profesional)|titulacion) (?:obligatori[oa]|indispensable))\b/;
     if (profile === "egresado") {
+      if (/^Postulación antes de concluir el grado/.test(item.elegibilidad || "")) return "Admisión condicionada al título";
+      if (/^(Convocatoria por edad y residencia|Acceso público a la transmisión|Ingreso por edad y compromiso social)/.test(item.elegibilidad || "")) return "Revisar requisitos";
       const rejectsGraduates = /\bno (?:se )?(?:admiten?|aceptan?) egresad[oa]s?\b/;
       if (clauses.some(clause => requiresDegree.test(clause) || rejectsGraduates.test(clause))) return "";
       const acceptsGraduates = clauses.some(clause => /\begresad[oa]s?\b/.test(clause) &&
@@ -783,7 +801,7 @@
         ["Abierta","Permanente"].includes(status(item)) && inProfileArea(item));
       return belongsTo(item,category) && eligible &&
         matches(search,[item.titulo,item.organizacion,item.tipo,item.razon,item.lugar,item.temas?.join(" "),alias,
-          item.requisito,item.elegibilidad,item.modalidad,item.destino,item.duracion,item.inscripcion,
+          item.requisito,item.elegibilidad,item.modalidad,item.destino,item.duracion,item.inscripcion,politicalFocus(item),
           paidWork(item) ? "remunerado remunerada" : "",termsFor(item).fee,
           freeCourse(item) ? "gratis gratuito gratuita" : "",areaGroupsFor(item).map(key => groupedTopics[key]).join(" ")]);
     });
@@ -791,6 +809,24 @@
     filtered.sort((a,b) => {
       const closed = Number(status(a) === "Cerrada") - Number(status(b) === "Cerrada");
       if (closed) return closed;
+      if (onlyTop || ["Curso","Beca","Eventos y concursos"].includes(category)) {
+        const priority = item => {
+          if (!politicalFocus(item) || !["Abierta","Permanente"].includes(status(item))) return 0;
+          if (item.tipo === "Beca" && /^Convocatoria por edad y residencia/.test(item.elegibilidad || "")) return 6;
+          if (item.tipo === "Evento" && item.cierre && item.modalidad === "Virtual") return 5;
+          if (onlyTop && departmentsFor(item).includes("la-paz") && item.tipo === "Voluntariado") return 5;
+          if (onlyTop && applicantProfileMatch(item,"titulado") && !applicantProfileMatch(item,"egresado") && currentApplicantProfile !== "titulado") return 1;
+          if (item.tipo === "Beca" && item.cierre) return 4;
+          if (item.tipo === "Curso" && freeCourse(item)) {
+            if (/oratoria|liderazgo publico|incidencia ciudadana|negociacion y construccion|mediacion/.test(fold(item.titulo))) return 4;
+            return 3;
+          }
+          return 2;
+        };
+        const difference = priority(b) - priority(a);
+        if (difference) return difference;
+        if (a.tipo === "Evento" && b.tipo === "Evento" && priority(a) && deadline(a) !== deadline(b)) return deadline(a)-deadline(b);
+      }
       if (selectedDepartment && !onlyTop && !onlySaved) {
         const localFirst = Number(departmentsFor(b).includes(selectedDepartment)) - Number(departmentsFor(a).includes(selectedDepartment));
         if (localFirst) return localFirst;
@@ -798,6 +834,23 @@
       return score(b)-score(a) || deadline(a)-deadline(b) || a.titulo.localeCompare(b.titulo,"es");
     });
     const results = [];
+    if (category === "Eventos y concursos" && !search && (!selectedTopics.size || selectedTopics.has("politica"))) {
+      const agendas = element("details",null,"civic-agenda");
+      agendas.append(element("summary","Agendas políticas de Bolivia"));
+      const nav = element("nav");
+      nav.setAttribute("aria-label","Agendas institucionales de Bolivia");
+      for (const [name,url] of [
+        ["Diputados · sesiones","https://diputados.gob.bo/sesiones-ordinarias/"],
+        ["Senado","https://senado.gob.bo/"],
+        ["KAS Bolivia","https://www.kas.de/es/web/bolivien/veranstaltungen"],
+        ["FES Bolivia","https://bolivia.fes.de/actividade.html"],
+        ["Fundación Jubileo","https://jubileobolivia.org.bo/"],
+        ["IDEA Internacional","https://www.idea.int/country-info/BO"]
+      ]) nav.append(link(name,url));
+      agendas.append(nav);
+      results.push(agendas);
+      if (!filtered.length) results.push(element("p","Sin eventos para esta selección. Puedes revisar las agendas institucionales.","empty"));
+    }
     if (category === "Trabajo") {
       for (const [label,consultancy] of [["Empleos",false],["Consultorías",true]]) {
         const group = filtered.filter(item => isConsultancy(item) === consultancy);
