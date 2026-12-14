@@ -20,9 +20,19 @@
   let search = "";
   let onlySaved = false;
   let onlyTop = false;
+  const searchBox = byId("buscar");
+  let searchTimer;
+  searchBox.addEventListener("input", () => {
+    clearTimeout(searchTimer);
+    search = searchBox.value.trim();
+    searchTimer = setTimeout(draw,140);
+  });
 
   function inProfileArea(item) {
+    if (/empresa consultora|exclusiva para empresas|solo personas juridicas|consultoria empresarial/.test(fold([item.requisito,item.razon].join(" ")))) return false;
     const description = fold([item.titulo,...(item.temas || []),item.razon,item.requisito].join(" "));
+    if (/banca comunal|capacitacion a adultos|capacit[ar]+ a mujeres|educacion financiera comunitaria/.test(description)) return true;
+    if (/\b(encuestador\w*|encuestas|incidencia politica|analisis de datos|rendicion de cuentas|asuntos legislativos|investigacion de campo|gestion de proyectos sociales)\b/.test(description)) return true;
     return /ciencia[s]? politica[s]?|politicas publicas|gestion publica|administracion publica|servicio publico|asuntos publicos|gestion (?:municipal|legislativa|parlamentaria)|gobernanza|gobierno abierto|gobiernos? (?:subnacionales|locales)|democraci|participacion (?:ciudadana|politica|juvenil|civica)|diplomacia|relaciones internacionales|marketing politico|comunicacion politic|transparencia|derechos humanos|cooperacion (?:internacional|regional|sur sur)|monitoreo|seguimiento y evaluacion|investigacion social|ciencias sociales|liderazgo (?:juvenil|civico|democratico|publico)/.test(description);
   }
 
@@ -53,6 +63,23 @@
     if (item.estado === "Próxima" && item.apertura) return "Abierta";
     return item.estado;
   }
+  function paidWork(item) {
+    if (!["Empleo","Pasantía","Consultoría"].includes(item.tipo)) return false;
+    const pay = fold(termsFor(item).pay);
+    return !/sin (?:salario|pago|sueldo|remuneracion)|no remunerad|ad honorem|no se (?:indica|confirma)|por confirmar/.test(pay) &&
+      /\b(?:(?:bs\.?|usd|eur|chf)\s*\d|remunerad[oa]s?\b|pago por|sueldo base|salario base|estipendio mensual)/.test(pay);
+  }
+  function profileBonus(item) {
+    if (!onlyTop) return 0;
+    if (item.tipo === "Curso" && freeCourse(item) && /meal\b|monitoreo y evaluacion|rendicion de cuentas|gestion por resultados|power bi/.test(fold(item.titulo))) return 30;
+    if (!["Empleo","Consultoría","Pasantía"].includes(item.tipo)) return 0;
+    const graduate = applicantProfileMatch(item,"egresado");
+    const degree = !graduate && (applicantProfileMatch(item,"titulado") ||
+      /\b(?:titulo en|titulad[oa]s? en|maestria en)\b/.test(fold(item.requisito)));
+    if (degree && currentApplicantProfile !== "titulado") return -30;
+    return (graduate ? 25 : 0) + (paidWork(item) ? 45 : 0) + (graduate && departmentsFor(item).includes("la-paz") ? 35 : 0) +
+      (departmentsFor(item).includes("la-paz") || modalityFor(item) === "virtual" ? 10 : 0);
+  }
   function score(item) {
     const days = deadline(item);
     const current = status(item);
@@ -64,7 +91,7 @@
     const laPaz = !Object.hasOwn(departmentNames,currentLocation) && departmentsFor(item).includes("la-paz");
     return (item.afinidad || 0) * 8 + (profileMatch ? 25 : 0) + (publicInterest ? 20 : 0) + (publicInterest && publicEmployer ? 15 : 0) + dateWeight +
       (current === "Abierta" ? 20 : current === "Permanente" ? 13 : current === "Próxima" ? 4 : 0) +
-      (item.tipo === "Curso" && item.costo === "Gratuito" ? 8 : 0) + (laPaz ? 17 : 0);
+      (item.tipo === "Curso" && item.costo === "Gratuito" ? 8 : 0) + (laPaz ? 17 : 0) + profileBonus(item);
   }
 
   function persistTracked() {
@@ -207,6 +234,9 @@
     setTimeout(() => URL.revokeObjectURL(target),1000);
   }
 
+  function freeCourse(item) {
+    return item.tipo === "Curso" && /^(gratuit[ao]|gratis|sin costo)\b/i.test(termsFor(item).fee);
+  }
   function termsFor(item) {
     const labor = ["Empleo","Consultoría","Pasantía","Voluntariado"].includes(item.tipo);
     const legacy = meaningful(item.costo);
@@ -391,9 +421,14 @@
     if (Object.hasOwn(departmentNames,currentLocation) && departmentsFor(item).includes(currentLocation)) {
       labels.append(element("span",departmentNames[currentLocation],"tag local"));
     } else if (isNational(item)) {
-      labels.append(element("span","Nacional","tag nacional"));
+      labels.append(element("span","Desde Bolivia","tag nacional"));
     }
     body.append(element("h3",item.titulo),element("p",item.organizacion,"org"));
+    if (paidWork(item)) labels.append(element("span","Remunerado","tag highlight"));
+    if (["Empleo","Pasantía","Consultoría"].includes(item.tipo) && applicantProfileMatch(item,"egresado"))
+      labels.append(element("span","Acepta egresados","tag highlight"));
+    if (freeCourse(item))
+      labels.append(element("span","Gratuito","tag highlight"));
     if (labels.childElementCount) body.append(labels);
     if (item.razon) body.append(element("p",item.razon,"why"));
     const primaryRequirement = meaningful(item.requisito) ? item.requisito : eligibilityFor(item);
@@ -520,6 +555,7 @@
       const rejectsGraduates = /\bno (?:se )?(?:admiten?|aceptan?) egresad[oa]s?\b/;
       if (clauses.some(clause => requiresDegree.test(clause) || rejectsGraduates.test(clause))) return "";
       const acceptsGraduates = clauses.some(clause => /\begresad[oa]s?\b/.test(clause) &&
+        !/no (?:aclara|indica|especifica|confirma|apta|apto)|por confirmar|confirmar si|prioridad personal|no consta|sin confirmar|verificar si|excluye egresad/.test(clause) &&
         !/\begresad[oa]s? (?:(?:ya |debidamente )?titulad[oa]s?|con (?:un )?titulo|(?:de|en) (?:una? )?(?:maestria|doctorado|posgrado))\b/.test(clause));
       if (acceptsGraduates) return "El aviso acepta egresados";
       const restrictedToStudents = /\b(?:(?:solo|exclusiv[oa](?:mente)?) (?:a |para )?|(?:se requiere|requisito:?)[ ]+ser )(?:estudiantes?|bachiller(?:es)?)\b/;
@@ -746,7 +782,10 @@
       const eligible = onlySaved || matchesFilters(item) && (!onlyTop ||
         ["Abierta","Permanente"].includes(status(item)) && inProfileArea(item));
       return belongsTo(item,category) && eligible &&
-        matches(search,[item.titulo,item.organizacion,item.tipo,item.razon,item.lugar,item.temas?.join(" "),alias]);
+        matches(search,[item.titulo,item.organizacion,item.tipo,item.razon,item.lugar,item.temas?.join(" "),alias,
+          item.requisito,item.elegibilidad,item.modalidad,item.destino,item.duracion,item.inscripcion,
+          paidWork(item) ? "remunerado remunerada" : "",termsFor(item).fee,
+          freeCourse(item) ? "gratis gratuito gratuita" : "",areaGroupsFor(item).map(key => groupedTopics[key]).join(" ")]);
     });
     const selectedDepartment = Object.hasOwn(departmentNames,currentLocation) ? currentLocation : null;
     filtered.sort((a,b) => {
@@ -783,7 +822,7 @@
       [scope,totals,applicantProfiles[currentApplicantProfile],condition,topicNames,showKas && "Ficha de la institución"];
     byId("panel-meta").replaceChildren(...meta.filter(Boolean).map(value => element("span",value,"panel-chip")));
     byId("resultados").replaceChildren(...(results.length ? results :
-      [element("p","No hay oportunidades para esta selección. Puedes cambiar los filtros desde el radar.","empty")]));
+      [element("p",search ? "Sin coincidencias. Prueba otra palabra o borra la búsqueda." : "No hay oportunidades para esta selección. Puedes cambiar los filtros desde el radar.","empty")]));
   }
 
   function renderRoute(shouldFocus = false) {
@@ -812,6 +851,7 @@
     const categoryRoute = route === "trabajos" ? "trabajo" : route;
     category = Object.hasOwn(routes,categoryRoute) ? routes[categoryRoute] : "Todas";
     search = route === "kas" ? "KAS" : "";
+    searchBox.value = search;
     onlySaved = route === "seguimiento";
     onlyTop = route === "top";
     byId("perfil-area").hidden = !onlyTop;

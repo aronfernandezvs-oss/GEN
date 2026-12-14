@@ -414,6 +414,18 @@ h1, h2, h3, p { margin: 0 }
   text-wrap: balance;
 }
 .panel-head h2:focus { outline: none }
+.radar-search {
+  display:flex; align-items:center; gap:10px; max-width:38rem;
+  margin-top:18px; padding:0 14px; border-radius:14px;
+  background:#fff; color:#b34300; border:1px solid #bfaea3;
+}
+.radar-search:focus-within { outline:3px solid #e65100; outline-offset:2px }
+.radar-search input {
+  flex:1; min-width:0; min-height:48px; font:inherit; font-size:1rem;
+  color:#211b17; background:none; border:none; outline:none; padding:0;
+}
+.radar-search input::placeholder { color:#71625b }
+.opportunity-body .badges .tag.highlight { background:#fff0e2; color:#8c3200; border:1px solid #ffbf94 }
 #panel-meta { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 15px }
 .panel-chip {
   display: inline-flex;
