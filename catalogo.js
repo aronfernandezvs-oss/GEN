@@ -809,3 +809,22 @@ radarBase.fuentes.push(
   ["Workana · Proyectos de Bolivia","Freelance","Buscar encuestas, investigación de mercado, Excel y asistencia documental.","https://www.workana.com/es/jobs?country=BO"],
   ["SoyFreelancer · Bolivia","Freelance","Proyectos freelance por país y categoría, incluyendo bases de datos e investigación.","https://www.soyfreelancer.com/trabajos-freelance/bolivia"]
 );
+
+radarBase.fuentes.push(
+  ["Educo Bolivia · Convocatorias","Cooperación","Empleo y consultorías en educación, inclusión y trabajo territorial.","https://bo.educo.org/convocatorias/"],
+  ["HumanitaireJobs · Bolivia","Cooperación","Agregador de empleos humanitarios. Verificar en la organización que contrata.","https://humanitairejobs.org/es/pais/bolivia/"],
+  ["UNjobnet · Bolivia","Cooperación","Buscador de trabajo en organismos internacionales. Confirmar elegibilidad y plazo en el aviso oficial.","https://www.unjobnet.org/countries/bolivia"],
+  ["UNjobs · La Paz","Cooperación","Vacantes de cooperación por sede. Confirmar cada convocatoria en su origen.","https://unjobs.org/duty_stations/lpb/0"],
+  ["Gob.bo · Oferta oficial de becas","Becas","Guía oficial para acceder a las ofertas que tramita la EGPP.","https://www.gob.bo/tramites/oferta-de-becas"],
+  ["UNITAR · Próximos eventos y cursos","Cursos","Formación de Naciones Unidas. Comprobar idioma, costo y requisitos.","https://event.unitar.org/es/by-date/upcoming-events?page=0"],
+  ["Contraloría · CENCAP Políticas Públicas","Gobierno","Formación introductoria sobre diseño e implementación de políticas públicas.","https://cencapweb.contraloria.gob.bo/cursos-virtuales/virtuales-introductorios/politicas-publicas/"],
+  ["GAM Tarija · Agenda de capacitación","Alcaldías","Talleres y capacitaciones de la agenda municipal.","https://tarija.bolivia.bo/eventos/categoria/capacitacion?vista=mes"],
+  ["MDB · Convocatorias de La Paz","Empleo","Agregador laboral paceño. Consultar los enlaces a los empleadores.","https://modelodocumentobolivia.com/trabajos/la-paz/"],
+  ["NEXOS · Buscador de becas","Becas","Orientación y fuentes de becas para personas de Bolivia y la región.","https://nexos.foundation/herramientas/becas"],
+  ["Espacio Europeo de Educación · Erasmus Mundus por área","Becas","Buscador oficial de maestrías conjuntas por área de estudio.","https://education.ec.europa.eu/es/study-in-europe/programmes-and-fields/programmes-by-theme"],
+  ["SICOES Bolivia · Contrataciones estatales","Gobierno","Buscador de contratación pública para consultorías y servicios.","https://www.sicoes.gob.bo/portal/index.php"],
+  ["Freelancer · Proyectos de transcripción","Freelance","Encargos de transcripción y revisión de audio. Verificar idioma y presupuesto.","https://www.freelancer.es/jobs/transcription"],
+  ["CEPAL · Repositorio digital","Investigación social","Informes, estudios regionales y series para investigación aplicada.","https://repositorio.cepal.org/"],
+  ["BID · Datos abiertos","Investigación social","Datos e indicadores regionales para investigación y análisis de políticas.","https://data.iadb.org/"],
+  ["Latinobarómetro · Datos","Investigación social","Series de opinión pública y democracia para estudios comparados.","https://www.latinobarometro.org/"]
+);
