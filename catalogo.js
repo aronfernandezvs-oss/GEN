@@ -787,3 +787,25 @@ radarBase.fuentes.push(
   ["Farmacorp · Trabaja con nosotros","Empleo","Empleos en salud y comercio","https://farmacorp.com/pages/work-with-us"],
   ["Centro de la Revolución Cultural","Fondos","Fomento a la creación artística en Bolivia","https://www.fundacionculturalbcb.gob.bo/cultura/cul-fomento-a-la-productividad.php"]
 );
+
+radarBase.fuentes.push(
+  ["IPDRS · Investigación y articulación social","Investigación social","Convocatorias y proyectos de investigación aplicada sobre territorio y actores rurales.","https://ipdrs.org/"],
+  ["Fundación Aru · Observatorio Democrático Juvenil","Investigación social","Investigación sobre juventudes, participación y democracia en La Paz y El Alto.","https://www.aru.org.bo/observatorio-democratico-juvenil-de-la-paz-y-el-alto/"],
+  ["En Democracia · Observatorio Democrático Juvenil","Participación política","Análisis, actividades y redes juveniles de La Paz y El Alto.","https://www.endemocracia.bo/observatorio-democratico-juvenil/"],
+  ["CEDLA · Estudios laborales y fiscales","Investigación social","Investigación sobre empleo, economía, política fiscal y desigualdad en Bolivia.","https://cedla.org/"],
+  ["ALACIP · Oportunidades","Investigación social","Convocatorias, formación y redes de Ciencia Política en América Latina.","https://alacip.org/oportunidades/"],
+  ["ALACIP · Agenda América Latina","Participación política","Seminarios, congresos y debates de Ciencia Política.","https://alacip.org/agenda-america-latina/"],
+  ["ALACIP Joven","Investigación social","Red para jóvenes que comienzan su trayectoria en Ciencia Política.","https://alacip.org/grupo-de-investigaci/alacip-joven/"],
+  ["ALACIP · Grupo de Estudios Legislativos","Investigación social","Red académica sobre parlamentos y política legislativa regional.","https://alacip.org/grupo-de-investigaci/grupo-de-estudios-legislativos-gel/"],
+  ["LIBERA Bolivia · Incubadora de Líderes Políticos","Participación política","Formación política y novedades de las convocatorias de la incubadora.","https://www.liberabolivia.org/incubadora-de-lideres-politicos"],
+  ["FUNDEP · Noticias y debates","Participación política","Agenda boliviana de conversatorios y formación vinculada con asuntos públicos.","https://fundep.org.bo/notas-de-prensa/"],
+  ["Diálogo Político · DP Campus","Participación política","Cursos de comunicación política, partidos y democracia. Verificar cada cohorte.","https://dpcampus.dialogopolitico.org/"],
+  ["OEP · Observatorio de Democracia Intercultural","Participación política","Estudios electorales y de democracia intercultural en Bolivia.","https://observatoriodemocraciaintercultural.oep.org.bo/nosotros/"],
+  ["Coordinadora de la Mujer · Observatorio de Género","Investigación social","Indicadores y publicaciones para investigación aplicada y políticas públicas.","https://www.coordinadoradelamujer.org.bo/observatorio/index.php/acerca"],
+  ["CLACSO · Convocatorias abiertas de investigación","Investigación social","Concursos de investigación social, becas y requisitos de cada edición.","https://www.clacso.org/becas/concursos/"],
+  ["CALAS · Convocatorias abiertas","Investigación social","Investigación sobre democracia y crisis en América Latina. Comprobar requisitos académicos.","https://calas.center/es/paginas/convocatoria"],
+  ["FLACSO Argentina · Estado y Políticas Públicas","Investigación social","Proyectos, grupos de investigación y publicaciones de gestión pública.","https://politicaspublicas.flacso.org.ar/proyectos-de-investigacion"],
+  ["StandbyRoster · Bolivia","Cooperación","Buscador especializado de puestos de cooperación. Verificar en la institución convocante.","https://standbyroster.org/jobs/bolivia"],
+  ["Workana · Proyectos de Bolivia","Freelance","Buscar encuestas, investigación de mercado, Excel y asistencia documental.","https://www.workana.com/es/jobs?country=BO"],
+  ["SoyFreelancer · Bolivia","Freelance","Proyectos freelance por país y categoría, incluyendo bases de datos e investigación.","https://www.soyfreelancer.com/trabajos-freelance/bolivia"]
+);
