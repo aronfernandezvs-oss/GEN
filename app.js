@@ -13,6 +13,24 @@
   const safeUrl = value => {
     try { const u = new URL(value); return u.protocol === "https:" ? u.href : null; } catch { return null; }
   };
+  const restricted = new Set(`
+    unsdg-ods-accion-gubernamental kas-partidos-conectados-diplomado-2027
+    aecid-ram-salud-humana-2027 filac-beca-diplomado-contaminacion-2027
+    gamlp-talento-joven-practicas gamea-convenios-practicas-2026 gams-usfx-derecho-practicas-2026
+    japon-apc-bolivia ventana-unitas-fpp ned-sociedad-civil-enero-2027 tinker-subvenciones-institucionales-2027
+    iki-fondos-clima-biodiversidad-2027 tinker-gobernanza-educacion-2027 giz-agrobol-mercados-carbono-10071071
+    tarija-ucb-verano agora-33796 agora-42268 agora-39758 fmi-gfsx-2027 unitar-ciudades-resilientes-2026
+    omc-introduccion-comercio-internacional global-citizen-cisco-liderazgo-juvenil-2027
+    hawkwatch-rapaces-2026 salsa-whitten-investigacion-bolivia-2027 ops-fiscalizacion-ensayos-clinicos
+    colgate-educacion-continua-odontologia jci-andina-lapaz global-citizen-cisco-youth-leadership-award-2027
+  `.trim().split(/\s+/));
+  function publicAccess(item) {
+    const url = safeUrl(item.url);
+    const requirements = fold([item.requisito,item.elegibilidad].join(" "));
+    if (!url || /acceso sin verificar|requiere ser miembro|(?:requiere|exige) membresia|solo por invitacion|convenio vigente|aval institucional obligatorio|integrar activamente un partido|exclusiva para empresas/.test(requirements)) return false;
+    if (/(?:acceso|registro) publico verificado\.$/.test(fold(item.requisito).trim())) return true;
+    return !restricted.has(item.id) && globalThis.radarAccesos?.has(url);
+  }
   let tracked = {};
   try { tracked = JSON.parse(localStorage.getItem("rumbo-civico-seguimiento")) || {}; } catch {}
   let items = base.oportunidades;
@@ -474,7 +492,11 @@
     addFact(essentials,item.tipo === "Financiamiento" ? "Financiamiento" : "Cobertura o apoyo",coverage);
     body.append(essentials);
     const actions = element("div",null,"actions");
-    const official = safeUrl(item.url);
+    const official = publicAccess(item) && safeUrl(item.url);
+    if (!official) addFact(essentials,"Acceso","Sin acceso público confirmado");
+    else if (/registro publico verificado|crea(?:r)? una cuenta|requiere cuenta|con (?:una )?cuenta de|con cuenta en/.test(fold(item.requisito))) {
+      addFact(essentials,"Acceso","Registro personal");
+    }
     if (official) {
       const source = link("Ver convocatoria",official);
       source.setAttribute("aria-label","Ver convocatoria de " + item.titulo + " en " + new URL(official).hostname.replace(/^www\./,""));
@@ -594,7 +616,7 @@
   }
 
   function matchesFilters(item) {
-    if (!matchesLocation(item,currentLocation) || (onlySaved ? !tracked[item.id] : status(item) === "Cerrada")) return false;
+    if (!matchesLocation(item,currentLocation) || (onlySaved ? !tracked[item.id] : status(item) === "Cerrada" || !publicAccess(item))) return false;
     return (!currentApplicantProfile || applicantProfileMatch(item,currentApplicantProfile)) &&
       (!selectedModalities.size || selectedModalities.has(modalityFor(item))) &&
       (!selectedTopics.size || areaGroupsFor(item).some(topic => selectedTopics.has(topic)));
@@ -767,7 +789,8 @@
     for (const [name,state,description,links] of base.kas) {
       const node = element("article",null,"card research");
       const actions = element("div",null,"actions");
-      for (const [label,url] of links) actions.append(link(label,url));
+      for (const [label,url] of links) if (globalThis.radarAccesos?.has(safeUrl(url))) actions.append(link(label,url));
+      if (!actions.childElementCount) continue;
       node.append(element("span",state,"tag"),element("h3",name),element("p",description,"why"),actions);
       grid.append(node);
     }
@@ -846,7 +869,7 @@
         ["FES Bolivia","https://bolivia.fes.de/actividade.html"],
         ["Fundación Jubileo","https://jubileobolivia.org.bo/"],
         ["IDEA Internacional","https://www.idea.int/country-info/BO"]
-      ]) nav.append(link(name,url));
+      ]) if (globalThis.radarAccesos?.has(safeUrl(url))) nav.append(link(name,url));
       agendas.append(nav);
       results.push(agendas);
       if (!filtered.length) results.push(element("p","Sin eventos para esta selección. Puedes revisar las agendas institucionales.","empty"));
