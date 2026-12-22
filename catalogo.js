@@ -10,6 +10,10 @@ globalThis.radarBase = {
     {id:"winay-voluntariado",titulo:"Voluntariado en desarrollo sostenible",organizacion:"Asociación Centro Wiñay / ONGLink",tipo:"Voluntariado",lugar:"Bolivia",costo:"Por confirmar",estado:"Abierta",afinidad:4,temas:["Desarrollo social","Gestión de proyectos"],razon:"Suma experiencia en proyectos de impacto social con una organización boliviana.",requisito:"Revisa los perfiles y confirma la disponibilidad con la organización.",url:"https://www.onglink.org/oportunidades/voluntariado-centro-winay-bolivia-adfc8"}
   ],
   fuentes: [
+    ["Hacesfalta · empleo ONG","Cooperación","Portal centrado en España. Verificar residencia y autorización antes de incluir ofertas remotas desde Bolivia.","https://www.hacesfalta.org/oportunidades/remuneradas/"],
+    ["Idealist · oportunidades sociales","Cooperación","Empleo, pasantías y voluntariado. Buscar modalidad remota y admisión desde Bolivia.","https://www.idealist.org/es"],
+    ["Risalat · investigación y políticas","Cooperación","Registro de perfiles para encargos internacionales. Confirmar requisitos e idioma.","https://risalatconsultants.com/es/reach-risalat/careers/"],
+    ["Himalayas · empleo remoto","Tecnología","Bolsa internacional. Verificar país de residencia y requisitos de cada puesto.","https://himalayas.app/"],
     ["Cámara de Diputados · sesiones","Gobierno","Agenda de sesiones legislativas.","https://diputados.gob.bo/sesiones-ordinarias/"],
     ["Senado de Bolivia","Gobierno","Sesiones y encuentros legislativos.","https://senado.gob.bo/"],
     ["Concejo Municipal de La Paz","Gobierno","Audiencias e iniciativas ciudadanas.","https://www.concejomunicipal.bo/participacion-ciudadana-2/"],
