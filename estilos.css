@@ -22,8 +22,8 @@ h1, h2, h3, p { margin: 0 }
 
 
 /* Entrada */
-.portada { display: grid; grid-template-rows: 1fr auto auto; min-height: min(100svh, 860px); background: radial-gradient(60% 75% at 74% 36%, #6d1739, #1b0c14 78%) #1b0c14 }
-.centro { display: grid; justify-items: start; align-content: center; gap: clamp(24px, 4.5vh, 40px); padding: 48px 46vw 48px max(5vw, 16px); background: var(--mapa, none) calc(100% - 7vw) 50% / auto min(100% - 32px, 48vw) no-repeat }
+.portada { display: grid; grid-template-rows: 1fr auto auto; min-height: min(86svh, 660px); background: radial-gradient(60% 75% at 74% 36%, #6d1739, #1b0c14 78%) #1b0c14 }
+.centro { display: grid; justify-items: start; align-content: center; gap: clamp(24px, 4.5vh, 40px); padding: 32px 46vw 32px max(5vw, 16px); background: var(--mapa, none) calc(100% - 7vw) 50% / auto min(100% - 20px, 48vw) no-repeat }
 .portada h1 { font: 760 clamp(2.35rem, 5.3vw, 5rem)/.98 var(--display); letter-spacing: -.045em }
 #abrir-top { display: inline-flex; align-items: center; min-height: 54px; padding: 0 38px; border-radius: 7px; background: var(--orange); color: #fff; font-size: 1.15rem; font-weight: 700; text-decoration: none }
 #abrir-top:hover { background: var(--orange-hover) }
@@ -345,7 +345,9 @@ h1, h2, h3, p { margin: 0 }
   #mejores { grid-template-columns: minmax(0, 1fr) }
   .results-page .panel-head { background-size: 0, auto }
   .portada { background: radial-gradient(90% 45% at 50% 38%, #6d1739, #1b0c14) #1b0c14 }
-  .centro { justify-items: center; align-content: start; gap: 22px; min-height: 580px; padding: 34px 14px; background-position: 50% calc(100% - 16px); background-size: auto 372px; text-align: center }
+  .portada { min-height: 0 }
+  .centro { justify-items: center; gap: 24px; min-height: 340px; padding: 24px 14px; background-position: 50% 50%; background-size: auto 324px; text-align: center }
+  .portada h1 { text-shadow: 0 0 6px #3a0f24, 0 0 14px #3a0f24, 0 0 26px #3a0f24 }
 }
 @media (max-width: 560px) {
   .radar-options summary { min-height: 62px; padding: 8px 30px 8px 16px }

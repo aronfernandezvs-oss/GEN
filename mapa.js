@@ -13,21 +13,24 @@ globalThis.radarMapa = counts => {
   };
   const cities = {beni:[[394,445],[302,130]],chuquisaca:[[365,792]],cochabamba:[[294,656]],"la-paz":[[138,583]],oruro:[[220,704]],pando:[[89,132]],potosi:[[327,836],[242,909]],"santa-cruz":[[529,688]],tarija:[[407,997]]};
   const pen = document.createElement("canvas").getContext("2d");
-  let seed = 7, base = "", bright = "";
+  let seed = 7, base = "", soft = "", bright = "";
   const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
   const places = Object.entries(shapes).map(([key,d]) => [key,new Path2D(d),[]]);
   for (let row = 0; row < 104; row++) for (let x = 13 + row % 2 * 6; x < 1000; x += 12) {
     const y = 14 + row * 11;
     places.find(([,path]) => pen.isPointInPath(path,x,y))?.[2].push([x,y]);
   }
-  // Un punto encendido por cada oportunidad del departamento, alrededor de sus ciudades.
+  // Blanco: lo que hay en el departamento. Rosado: lo virtual, nacional e internacional que se puede hacer desde ahí.
   for (const [key,,points] of places) {
+    const [local,all] = counts[key];
+    const share = (all - local) / 3 / Math.max(1,points.length - local);
     const near = ([x,y]) => Math.min(...cities[key].map(([cx,cy]) => Math.hypot(cx - x,cy - y))) * (.55 + random());
     points.map(point => [near(point),point]).sort((a,b) => a[0] - b[0]).forEach(([,[x,y]],i) => {
-      if (i < counts[key]) bright += "M" + x + " " + y + "h0";
+      if (i < local) bright += "M" + x + " " + y + "h0";
+      else if (random() < share) soft += "M" + x + " " + y + "h0";
       else base += "M" + x + " " + y + "h0";
     });
   }
-  const image = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1140" fill="none" stroke-linecap="round"><path d="' + base + '" stroke="#b8477a" stroke-width="5"/><path d="' + bright + '" stroke="#fff" stroke-width="9"/></svg>';
+  const image = '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1140" fill="none" stroke-linecap="round"><path d="' + base + '" stroke="#a83a6c" stroke-width="4.6"/><path d="' + soft + '" stroke="#ff9cc2" stroke-width="8"/><path d="' + bright + '" stroke="#fff" stroke-width="9.5"/></svg>';
   document.documentElement.style.setProperty("--mapa",'url("data:image/svg+xml,' + encodeURIComponent(image) + '")');
 };
