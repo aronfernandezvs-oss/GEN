@@ -92,6 +92,10 @@
     if (item.estado === "Próxima" && item.apertura) return "Abierta";
     return item.estado;
   }
+  // Solo se muestra lo que ya recibe postulaciones; lo próximo aparece solo cuando abre.
+  function isOpen(item) {
+    return ["Abierta","Permanente"].includes(status(item));
+  }
   function paidWork(item) {
     if (!["Empleo","Pasantía","Consultoría"].includes(item.tipo)) return false;
     const pay = fold(termsFor(item).pay);
@@ -498,9 +502,16 @@
       addFact(essentials,"Acceso","Registro personal");
     }
     if (official) {
-      const source = link("Ver convocatoria",official);
+      const source = link(item.enlaceNoticia ? "Ver la noticia" : item.enlaceGeneral ? "Ir al sitio oficial" : "Ver convocatoria",official);
       source.setAttribute("aria-label","Ver convocatoria de " + item.titulo + " en " + new URL(official).hostname.replace(/^www\./,""));
       actions.append(source);
+    }
+    if (official) for (const [label,value] of [["Ver bases",item.bases],["Postular",item.postular]]) {
+      const target = safeUrl(value);
+      if (!target || target === official) continue;
+      const extra = link(label,target);
+      extra.setAttribute("aria-label",label + ": " + item.titulo);
+      actions.append(extra);
     }
     const save = element("button",savedRecord ? "Quitar" : "Guardar");
     save.type = "button";
@@ -616,7 +627,7 @@
   }
 
   function matchesFilters(item) {
-    if (!matchesLocation(item,currentLocation) || (onlySaved ? !tracked[item.id] : status(item) === "Cerrada" || !publicAccess(item))) return false;
+    if (!matchesLocation(item,currentLocation) || (onlySaved ? !tracked[item.id] : !isOpen(item) || !publicAccess(item))) return false;
     return (!currentApplicantProfile || applicantProfileMatch(item,currentApplicantProfile)) &&
       (!selectedModalities.size || selectedModalities.has(modalityFor(item))) &&
       (!selectedTopics.size || areaGroupsFor(item).some(topic => selectedTopics.has(topic)));
