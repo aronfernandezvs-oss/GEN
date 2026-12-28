@@ -747,8 +747,12 @@
       button.querySelector(".sector-count").textContent = items.length ? String(count) : "–";
       button.toggleAttribute("data-vacio",!count);
     }
+    // Primero lo que cierra antes, solo entre lo que va con su perfil o su área.
+    const suits = item => (workTypes.includes(item.tipo) ? (item.areas || []).includes("gobierno") : politicalFocus(item) && inProfileArea(item)) && !(applicantProfileMatch(item,"titulado") && !applicantProfileMatch(item,"egresado") && currentApplicantProfile !== "titulado");
+    const candidates = available.filter(suits);
+    const closing = candidates.filter(item => item.cierre).sort((a,b) => deadlineOrder(a) - deadlineOrder(b) || score(b) - score(a));
     onlyTop = true;
-    const best = recommended(available.filter(item => inProfileArea(item))).slice(0,8);
+    const best = (closing.length ? closing : recommended(candidates)).slice(0,8);
     onlyTop = false;
     byId("mejores").replaceChildren(...(best.length ? best.map(bestRow) : items.length ?
       [element("p","No hay opciones con estos filtros. Prueba cambiando alguno.","empty")] : []));
@@ -772,7 +776,7 @@
     text.append(element("strong",item.titulo),element("small",item.organizacion),element("small",item.destino || item.lugar));
     text.append(ribbon);
     node.append(when,text);
-    node.onclick = () => { openCard = "oportunidad-" + item.id; location.hash = routeWithLocation("top"); };
+    node.onclick = () => { openCard = "oportunidad-" + item.id; location.hash = routeWithLocation(Object.keys(routes).find(key => routes[key] === sectorOf(item)) || "top"); };
     return node;
   }
 

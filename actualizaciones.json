@@ -21078,6 +21078,214 @@
    "afinidad": 5,
    "alta": "2026-12-28T07:41:14.000Z",
    "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T05:25:56.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-465-2026-12",
+   "titulo": "Auxiliar de correspondencia",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Gestión pública",
+    "Correspondencia"
+   ],
+   "razon": "Entrada directa a un ministerio, con ítem permanente y sin pedir experiencia.",
+   "requisito": "No exige título ni experiencia. Se postula gratis en línea con CV en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/465",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/465/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/465/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T05:25:56.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-417-2026-12",
+   "titulo": "Auxiliar en archivo de personal",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Gestión pública",
+    "Recursos humanos"
+   ],
+   "razon": "Ítem permanente en Recursos Humanos de un ministerio, sin pedir experiencia.",
+   "requisito": "No exige título ni experiencia. Se postula gratis en línea con CV en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/417",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/417/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/417/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T05:25:56.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-468-2026-12",
+   "titulo": "Auxiliar en activos fijos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Gestión pública",
+    "Inventarios"
+   ],
+   "razon": "Ítem permanente en el área administrativa de un ministerio.",
+   "requisito": "No exige título ni experiencia. Se postula gratis en línea con CV en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/468",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/468/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/468/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T05:25:56.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-561-2026-12",
+   "titulo": "Auxiliar verificador en puesto de control",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Control público",
+    "Hoja de coca"
+   ],
+   "razon": "Hay 3 vacancias con ítem permanente para el control de la hoja de coca.",
+   "requisito": "No exige título ni experiencia. Se postula gratis en línea con CV en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/561",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/561/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/561/postular"
+  },
+  {
+   "id": "mpsmaya-421-2026-12",
+   "titulo": "Técnico en Transparencia y Lucha Contra la Corrupción",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-27T01:40:23.000Z",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Transparencia",
+    "Control público"
+   ],
+   "razon": "Denuncias, acceso a la información y rendición de cuentas en un ministerio.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Conviene conocer las leyes 974, 004 y 1178. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/421",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/421/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/421/postular"
+  },
+  {
+   "id": "mpsmaya-419-2026-12",
+   "titulo": "Técnico de relacionamiento institucional",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-27T01:40:23.000Z",
+   "areas": [
+    "gobierno",
+    "comunicacion"
+   ],
+   "temas": [
+    "Relaciones institucionales",
+    "Diálogo social"
+   ],
+   "razon": "Reuniones con sectores sociales, actas y seguimiento de acuerdos.",
+   "requisito": "Técnico superior o egresado de Comunicación, Administración o carreras afines, con 2 años de experiencia general y 1 específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/419",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/419/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/419/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T02:25:00.000Z",
+   "verificado": "2026-12-26T02:25:00.000Z",
+   "afinidad": 5,
+   "id": "recp-antioquia-dossier-elecciones-2026",
+   "titulo": "Artículos sobre las elecciones de América Latina 2025-2026",
+   "organizacion": "Revista de Estudiantes de Ciencia Política · Universidad de Antioquia",
+   "tipo": "Concurso",
+   "lugar": "Virtual",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "areas": [
+    "gobierno",
+    "comunicacion"
+   ],
+   "temas": [
+    "Elecciones",
+    "Publicación"
+   ],
+   "razon": "Revista hecha por estudiantes de Ciencia Política. Sirve un trabajo sobre las elecciones bolivianas.",
+   "requisito": "Textos de estudiantes de pregrado y posgrado. Revisar normas de formato.",
+   "url": "https://revistas.udea.edu.co/index.php/recp"
   }
  ]
 }
