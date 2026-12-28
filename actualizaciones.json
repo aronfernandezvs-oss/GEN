@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-28T07:41:14.000Z",
+ "revisado": "2026-12-28T19:34:29.000Z",
  "oportunidades": [
   {
    "id": "posterity-intern-investigacion-america-sur",
@@ -372,7 +372,7 @@
     "la-paz"
    ],
    "alta": "2026-12-17T23:58:42.379Z",
-   "verificado": "2026-12-17T23:58:42.379Z"
+   "verificado": "2026-12-28T09:55:41.000Z"
   },
   {
    "id": "boltrade-tecnico-campo-valle-alto-dic26",
@@ -381,7 +381,7 @@
    "tipo": "Empleo",
    "lugar": "Valle Alto de Cochabamba",
    "costo": "No aplica",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Puesto de planta para asistencia técnica y acompañamiento a familias productoras agrícolas. No es prioridad personal porque exige formación agronómica, experiencia y dominio de quechua.",
    "requisito": "Formación profesional en Ingeniería Agronómica o técnica superior en Agronomía o ramas afines; experiencia en asistencia técnica a familias productoras; dominio de quechua; disponibilidad de desplazamiento y licencia de conducir motocicleta o vehículo. Acceso público verificado.",
    "url": "https://cebem.org/boletin/2026/BOLTRADE_SRL_1/boletin.html",
@@ -948,7 +948,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Extraer datos de varios PDF y entregarlos ordenados y revisados en una hoja de cálculo.",
    "requisito": "Se valora experiencia con datos o tareas administrativas. Confirma cuántos documentos y registros hay antes de cotizar.",
    "url": "https://www.workana.com/es/job/especialista-en-conversion-de-datos-desde-documentos-pdf-hacia-hojas-de-calculo-de-excel",
@@ -993,7 +993,7 @@
     "sociales"
    ],
    "alta": "2026-12-16T18:01:24.226Z",
-   "verificado": "2026-12-16T18:01:24.226Z",
+   "verificado": "2026-12-26T02:34:00.000Z",
    "cierreExacto": null
   },
   {
@@ -1334,7 +1334,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Actualizar planillas y registros, organizar documentación y elaborar reportes operativos.",
    "requisito": "Incluye atención a clientes por WhatsApp y correo. La ficha no especifica un grado ni nivel de inglés.",
    "url": "https://www.workana.com/es/job/asistente-administrativo-virtual-para-soporte-y-gestion-de-datos",
@@ -1612,7 +1612,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Investigar en línea, reunir información, preparar informes breves y ordenar archivos.",
    "requisito": "Ofimática, comunicación escrita, autonomía y organización. El aviso no especifica título universitario ni inglés.",
    "url": "https://www.workana.com/es/job/buscamos-asistente-virtual-para-tareas-administrativas-y-de-gestion-1",
@@ -1687,7 +1687,9 @@
     "sociales"
    ],
    "alta": "2026-12-15T18:25:40.902Z",
-   "verificado": "2026-12-17T12:05:58.354Z"
+   "verificado": "2026-12-17T12:05:58.354Z",
+   "bases": "https://dpcampus.dialogopolitico.org/partidos-conectados/brochure2027.pdf",
+   "postular": "https://dpcampus.dialogopolitico.org/login"
   },
   {
    "id": "workana-organizacion-planillas-dic26",
@@ -1696,7 +1698,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Transferir y actualizar registros desde documentos y fuentes web, y revisar errores.",
    "requisito": "Manejo de hojas de cálculo y atención al detalle. La ficha no especifica título ni inglés.",
    "url": "https://www.workana.com/es/job/especialista-en-entrada-y-organizacion-de-datos-en-planillas",
@@ -1721,7 +1723,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Pasar información desde una fuente indicada a una hoja de cálculo en línea y comprobar que esté ordenada.",
    "requisito": "Cuidado al copiar y organizar datos. La ficha no especifica título ni inglés.",
    "url": "https://www.workana.com/es/job/asistente-para-tareas-de-recopilacion-y-entrada-de-datos-en-hoja-de-calculo",
@@ -1745,7 +1747,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Organizar tareas administrativas y coordinar comunicaciones con clientes y equipo.",
    "requisito": "Ofimática, comunicación profesional y disponibilidad de 9:00 a 17:00 EST. Confirma idioma de atención antes de cotizar.",
    "url": "https://www.workana.com/es/job/asistente-virtual-administrativo-para-bufete-de-abogados-10",
@@ -1773,7 +1775,7 @@
    "tipo": "Empleo",
    "lugar": "En línea",
    "costo": "No publicado",
-   "estado": "Abierta",
+   "estado": "Por confirmar",
    "razon": "Investigar temas, elaborar estructuras y borradores, hacer entrevistas breves y aplicar correcciones.",
    "requisito": "Experiencia editorial demostrable y excelente español. Incluye acuerdo de confidencialidad y cesión de derechos.",
    "url": "https://www.workana.com/es/job/redactor-a-fantasma-ghostwriter-para-creacion-de-contenido-editorial",
@@ -1896,7 +1898,7 @@
    "tipo": "Pasantía",
    "lugar": "El Alto, La Paz",
    "costo": "No aplica",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Pasantía de entrada para egresados o estudiantes de último semestre de Agronomía, Agropecuaria, Ambiental o áreas afines; no exige experiencia previa.",
    "requisito": "Egresado, técnico o estudiante de último semestre de Ingeniería Agronómica, Agropecuaria, Ingeniería Ambiental o rama afín; disponibilidad de tiempo completo, Office básico, responsabilidad y trabajo en equipo.",
    "url": "https://www.trabajopolis.bo/trabajo/1240841/pasantia-area-de-produccion-organica",
@@ -2913,7 +2915,7 @@
    "tipo": "Pasantía",
    "lugar": "Ginebra, Suiza",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Analizar datos y mantener herramientas de gestión del conocimiento para programas humanitarios en Ginebra.",
    "requisito": "Título universitario en Ciencias Sociales, Relaciones Internacionales, Comunicación, Salud Pública o afines e inglés avanzado. Máximo dos años de experiencia, con hasta uno a tiempo completo remunerado tras graduarse en un puesto relacionado.",
    "url": "https://careers.icrc.org/job/Geneva-%28GVA%29-Associate-in-the-Economic-Security-Unit-34133/1459460633/",
@@ -3221,7 +3223,7 @@
     "la-paz"
    ],
    "alta": "2026-12-14T19:00:22.659Z",
-   "verificado": "2026-12-14T19:00:22.659Z",
+   "verificado": "2026-12-28T01:55:42.000Z",
    "cierreExacto": null,
    "postular": "https://www.trabajopolis.bo/front/application/apply/job/1241393"
   },
@@ -3289,7 +3291,7 @@
    "tipo": "Empleo",
    "lugar": "La Paz",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Seguimiento operativo de rutas comerciales y atención a la cartera de clientes.",
    "requisito": "Formación en Comunicación Social o Corporativa, Administración, Ingeniería Industrial, Comercial o afines. Experiencia comercial o en atención, Office intermedio y vehículo propio indispensable.",
    "url": "https://www.trabajopolis.bo/trabajo/1241051/auxiliar-de-monitoreo-customer-experience",
@@ -3460,7 +3462,7 @@
    "tipo": "Empleo",
    "lugar": "La Paz",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Conciliar cuentas, registrar facturas y preparar reportes y trámites.",
    "requisito": "Formación en Contabilidad, tres años verificables, Excel y sistemas contables.",
    "url": "https://www.trabajopolis.bo/trabajo/1240979/auxiliar-contable",
@@ -3606,7 +3608,7 @@
    "tipo": "Pasantía",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo en registro y manejo de información comercial.",
    "requisito": "Estudiantes o egresados de Comercial, Administración, Industrial o Mecánica Automotriz. Facilidad de digitación.",
    "url": "https://www.trabajopolis.bo/trabajo/1241020/pasante-de-gestion-comercial",
@@ -3781,7 +3783,7 @@
    "tipo": "Empleo",
    "lugar": "Trinidad",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Actualizar inventarios, consultar códigos y cotizar repuestos automotrices en Trinidad.",
    "requisito": "Excel, herramientas informáticas y conocimientos básicos de almacenes e inventarios.",
    "url": "https://www.trabajopolis.bo/trabajo/1240978/auxiliar-de-inventario-y-control-de-repuestos-automotrices",
@@ -3810,7 +3812,7 @@
    "tipo": "Empleo",
    "lugar": "Trinidad",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Dirigir el seguimiento comercial, revisar inventarios y gestionar clientes y rutas de venta.",
    "requisito": "Título universitario en Administración, Ingeniería Industrial, Comercial o afines. Dos años en puestos similares.",
    "url": "https://www.trabajopolis.bo/trabajo/1240950/supervisor-de-ventas",
@@ -4952,7 +4954,7 @@
    "tipo": "Voluntariado",
    "lugar": "En línea",
    "costo": "Gratuito",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Voluntariado en línea para crear piezas gráficas, plantillas y materiales institucionales para Facebook, Instagram y LinkedIn; la ficha indica cero años de experiencia mínima.",
    "requisito": "Educación secundaria con orientación en diseño gráfico; manejo de Canva, Adobe Illustrator, Photoshop o herramientas similares; conocimientos de formatos para redes sociales y comunicación visual.",
    "url": "https://app.unv.org/opportunities/1784888021274696",
@@ -5167,7 +5169,7 @@
    "tipo": "Pasantía",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "No indicado",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Práctica en el área contable que admite postulantes sin experiencia previa.",
    "requisito": "Estudiante de últimos semestres o egresado de Contaduría, Auditoría o carreras afines.",
    "url": "https://www.trabajopolis.bo/trabajo/1240873/pasante-de-contabilidad",
@@ -5251,7 +5253,7 @@
     "la-paz"
    ],
    "alta": "2026-12-10T21:09:09.297Z",
-   "verificado": "2026-12-10T21:09:09.297Z",
+   "verificado": "2026-12-26T02:34:00.000Z",
    "cierreExacto": null
   },
   {
@@ -6738,7 +6740,7 @@
     "la-paz"
    ],
    "alta": "2026-12-10T19:02:19.412Z",
-   "verificado": "2026-12-10T19:02:19.412Z"
+   "verificado": "2026-12-26T02:34:00.000Z"
   },
   {
    "id": "bid-diseno-gobierno-digital",
@@ -7304,7 +7306,7 @@
    "empleador": "cooperacion",
    "nacional": true,
    "alta": "2026-12-10T19:02:19.412Z",
-   "verificado": "2026-12-10T19:02:19.412Z"
+   "verificado": "2026-12-28T09:55:41.000Z"
   },
   {
    "id": "unv-bolivia-narrativas-visibilidad-voluntariado-2026",
@@ -7313,7 +7315,7 @@
    "tipo": "Voluntariado",
    "lugar": "Bolivia · en línea",
    "costo": "Gratuito",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Prioridad personal: voluntariado remoto de comunicación institucional y desarrollo social con experiencia mínima requerida de cero años; no exige título universitario y permite construir experiencia con Naciones Unidas.",
    "requisito": "Español fluido; formación o experiencia en comunicación, periodismo, audiovisual, marketing, diseño, producción de contenidos o áreas relacionadas. Requiere redacción y edición para medios digitales, entrevistas, organización y manejo de Canva, Adobe u otras herramientas similares.",
    "url": "https://app.unv.org/opportunities/1784888021274697",
@@ -8036,7 +8038,7 @@
    "tipo": "Empleo",
    "lugar": "La Paz",
    "costo": "No aplica",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Puesto nacional de gestión administrativa, financiera, monitoreo y conocimiento para subvenciones comunitarias. No es prioridad personal: exige al menos seis años de experiencia con bachillerato o tres con licenciatura.",
    "requisito": "Bachillerato con seis años de experiencia en administración de proyectos o programas, o licenciatura con tres años; experiencia territorial con comunidades, pueblos indígenas y ONG. Español fluido; otros idiomas ONU son deseables. Registro público verificado.",
    "url": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38507",
@@ -8146,7 +8148,7 @@
    "tipo": "Beca",
    "lugar": "Internacional · movilidad presencial",
    "costo": "Becas disponibles",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Programa internacional muy afín a migración y relaciones interculturales, pero no es prioridad personal porque la admisión exige un título universitario y dominio de inglés.",
    "requisito": "Título universitario afín, dominio del inglés y documentación de la convocatoria. Revisar equivalencias en el portal.",
    "url": "https://www.emmir.org/application-procedures",
@@ -8824,7 +8826,7 @@
     "la-paz"
    ],
    "alta": "2026-12-08T12:06:30.393Z",
-   "verificado": "2026-12-19T19:58:30.029Z"
+   "verificado": "2026-12-28T01:55:42.000Z"
   },
   {
    "id": "soboce-practicas-gestion-humana-el-alto-dic-2026",
@@ -9108,7 +9110,7 @@
    "tipo": "Empleo",
    "lugar": "La Paz",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Atiende clientes y apoya la venta y promoción de juguetes, flores y regalos.",
    "requisito": "Estudiante o egresado de Administración, Marketing, Ingeniería Comercial o afines. Un año en ventas, atención al cliente o redes sociales.",
    "url": "https://www.trabajopolis.bo/trabajo/1241084/asesora-de-ventas-juguetes-flores-y-regalos",
@@ -9192,7 +9194,7 @@
    "tipo": "Empleo",
    "lugar": "La Paz",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Promueve y orienta a clientes sobre el uso de servicios digitales del banco.",
    "requisito": "Egresado o titulado en áreas afines a administración y negocios. Mínimo seis meses en ventas, promoción o atención al cliente.",
    "url": "https://bancoeconomico.evaluar.com/trabajo/ejecutivo-de-activaciones-y-soporte-digital-zas-la-paz/",
@@ -9465,7 +9467,7 @@
    "tipo": "Empleo",
    "lugar": "La Paz",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoya la ejecución de proyectos y el seguimiento de indicadores, riesgos y planes de acción en el banco.",
    "requisito": "Licenciatura en un campo indicado en la ficha y al menos dos años de experiencia afín en entidades financieras.",
    "url": "https://bcpbolivia.evaluarjobs.com/trabajo/analista-de-planificacion-seguimiento-riesgos/",
@@ -9534,7 +9536,7 @@
     "la-paz"
    ],
    "alta": "2026-12-07T17:11:45.141Z",
-   "verificado": "2026-12-07T17:11:45.141Z"
+   "verificado": "2026-12-27T09:55:19.000Z"
   },
   {
    "id": "grenfin-erasmus-energia-finanzas-2027",
@@ -9961,7 +9963,7 @@
    "tipo": "Consultoría",
    "lugar": "Campus Las Palmas, Cobija",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Licitación para supervisar el bloque de aulas de posgrado de la UAP. Referencia oficial CUCE 26-0148-00-1721600-1-1.",
    "requisito": "Revisar el Documento Base de Contratación en SICOES y enviar la propuesta mediante RUPE.",
    "url": "https://infosiscon.com/supervision-tecnica-const-bloque-de-aulas-posgrado-campus-las-palmas-uap-cobija-lct827124.html",
@@ -10108,7 +10110,7 @@
    "tipo": "Empleo",
    "lugar": "Cochabamba",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo a las actividades administrativas de una facultad universitaria.",
    "requisito": "Formación de Técnico Medio o Superior en Secretariado o ramas afines.",
    "url": "https://unifranz.evaluar.com/trabajo/asistente-de-facultad-cbba-dic-2026/",
@@ -10168,7 +10170,7 @@
    "tipo": "Empleo",
    "lugar": "El Alto, La Paz",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Vacante de asistencia para el laboratorio de la sede El Alto.",
    "requisito": "Consultar la formación y experiencia solicitadas en el aviso.",
    "url": "https://unifranz.evaluar.com/trabajo/asistente-de-laboratorio-sede-eat-dic-2026/",
@@ -11067,7 +11069,7 @@
    "tipo": "Consultoría",
    "lugar": "Bolivia",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Contratación para desarrollar una hoja de ruta que permita la participación del sector agropecuario boliviano en mercados de carbono de alta integridad.",
    "requisito": "Convocatoria exclusiva para empresas jurídicas legalmente establecidas en Bolivia o la región. Deben presentar ofertas técnica y económica documentadas, firmadas y selladas según las condiciones de la licitación.",
    "url": "https://cebem.org/boletin/2026/GIZ_59/boletin.html",
@@ -11191,7 +11193,7 @@
    "tipo": "Financiamiento",
    "lugar": "Tierras bajas de Sudamérica, incluida Bolivia",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Fondo para investigación sobre las tierras bajas de Sudamérica, con temas como conocimiento indígena, género, salud y artes.",
    "requisito": "Revisar los requisitos académicos. Se solicitan propuesta, presupuesto y carta de recomendación. Hay formulario en español.",
    "url": "https://salsa-tipiti.org/awards-and-funding/whitten-research-fund/norm-and-sibby-whitten-research-fund-2026-2027/",
@@ -12247,7 +12249,7 @@
    "tipo": "Pasantía",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo a los proyectos y las actividades del área de infraestructura.",
    "requisito": "Formación en Ingeniería Civil. Revisar los requisitos para la postulación en Evaluar.",
    "url": "https://nexocorp.evaluar.com/trabajo/pasante-de-infraestructura-3/",
@@ -12306,7 +12308,7 @@
    "tipo": "Pasantía",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo a procesos operativos, seguimiento de reportes y control de datos.",
    "requisito": "Formación en Administración, Ingeniería Comercial o afines y manejo de Excel a nivel básico o intermedio.",
    "url": "https://nexocorp.evaluar.com/trabajo/pasante-operaciones-amarket-2/",
@@ -12366,7 +12368,7 @@
    "tipo": "Intercambio",
    "lugar": "En línea",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Residencia virtual para desarrollar una obra o proyecto sobre la sostenibilidad de los océanos. Culmina con una exposición virtual.",
    "requisito": "Presentar un proyecto y revisar las condiciones de participación en R.I.O.",
    "url": "https://www.mangoartresidency.com/rio",
@@ -12396,7 +12398,7 @@
    "tipo": "Curso",
    "lugar": "En línea",
    "costo": "Gratuito",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Introducción al uso de BIM y Lean Construction en proyectos de infraestructura. El aula del BID muestra el plazo de registro.",
    "requisito": "Dirigido a especialistas, profesionales de ingeniería y personas vinculadas a proyectos de infraestructura.",
    "url": "https://aulavirtual.iadb.org/course/view.php?id=3876",
@@ -12425,7 +12427,7 @@
    "tipo": "Empleo",
    "lugar": "Sucre",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Atención y desarrollo de una cartera de micro y pequeñas empresas en Sucre.",
    "requisito": "Revisar la formación indicada en el aviso. La experiencia comercial específica de dos años en entidades financieras puede compensar la formación.",
    "url": "https://postulate.evaluar.com/trabajo/asesor-comercial-mpe-sucre-5/",
@@ -13016,7 +13018,7 @@
    ],
    "nacional": true,
    "alta": "2026-12-04T19:58:50.940Z",
-   "verificado": "2026-12-04T19:58:50.940Z"
+   "verificado": "2026-12-28T09:55:41.000Z"
   },
   {
    "id": "mas-prodena-voluntariado",
@@ -13173,7 +13175,7 @@
    "tipo": "Empleo",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Puesto de análisis financiero en la sede de Santa Cruz.",
    "requisito": "Revisa la formación y experiencia requeridas en el aviso y aplica mediante la plataforma del empleador.",
    "url": "https://unifranz.evaluarjobs.com/trabajo/analista-de-gestion-financiera-sede-scz-11nov2026/",
@@ -13692,7 +13694,7 @@
    "tipo": "Empleo",
    "lugar": "Sucre",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Atención al cliente, ventas y apoyo a campañas comerciales en tienda.",
    "requisito": "Estudiantes o egresados de Ingeniería Comercial, Administración o áreas afines. Se prefiere un año de experiencia en ventas o atención al cliente.",
    "url": "https://www.trabajopolis.bo/trabajo/1241074/asesor-de-venta",
@@ -13811,7 +13813,7 @@
    "tipo": "Beca",
    "lugar": "Ginebra, Suiza · postulación inicial desde Bolivia",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Posgrado en gobernanza, diplomacia e instituciones internacionales, con apoyo sujeto a selección y situación económica.",
    "requisito": "Título universitario y documentación oficial. Presenta el formulario de ayuda junto a la solicitud y revisa los respaldos económicos.",
    "url": "https://www.meig.ch/admissions/application/",
@@ -14497,7 +14499,7 @@
    "tipo": "Pasantía",
    "lugar": "Tarija",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo a la coordinación y tareas de Talento Humano.",
    "requisito": "Últimos semestres de Comercial, Administración, Marketing o afines. Excel intermedio o avanzado, carta universitaria, kardex y CI.",
    "url": "https://www.trabajopolis.bo/trabajo/1241079/pasante-area-talento-humano",
@@ -14525,7 +14527,7 @@
    "tipo": "Pasantía",
    "lugar": "Tarija",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo en tareas del área contable.",
    "requisito": "El aviso pide últimos semestres de Comercial, Administración, Marketing o afines, Excel intermedio o avanzado, carta universitaria, kardex y CI.",
    "url": "https://www.trabajopolis.bo/trabajo/1241078/pasante-area-contable",
@@ -14589,7 +14591,7 @@
    "tipo": "Pasantía",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo al equipo de operaciones de AMARKET.",
    "requisito": "Disponibilidad para realizar la pasantía en Santa Cruz. Consultar el perfil académico y postular en Evaluar.",
    "url": "https://nexocorp.evaluarjobs.com/trabajo/pasante-operaciones-amarket-2/",
@@ -14796,9 +14798,11 @@
     "Cooperación"
    ],
    "cierre": "2027-01-17",
-   "cierreExacto": "2027-01-17T23:59:00-04:00",
+   "cierreExacto": null,
    "nacional": true,
-   "alta": "2026-12-04T15:39:36.201Z"
+   "alta": "2026-12-04T15:39:36.201Z",
+   "verificado": "2026-12-27T02:06:17.000Z",
+   "bases": "https://www.bolivie.campusfrance.org/system/files/medias/documents/2026-10/Convocatoria%20de%20Becas%20France%20Excellence%20Bolivia%202027.pdf"
   },
   {
    "id": "china-csc-embajada-bolivia-2027",
@@ -14842,7 +14846,8 @@
     "salud",
     "medioambiente"
    ],
-   "verificado": "2026-12-19T19:58:30.029Z"
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "bases": "https://bo.china-embassy.gov.cn/esp/tzggg/202610/W020261029831295496125.pdf"
   },
   {
    "id": "clacso-esp-metodos-2027",
@@ -15311,7 +15316,7 @@
    "tipo": "Pasantía",
    "lugar": "Santa Cruz de la Sierra",
    "costo": "Por confirmar",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Apoyo en capacitaciones internas y seguimiento de evaluaciones de desempeño. Ofrece certificado al finalizar.",
    "requisito": "Estudiantes de Psicología, Administración o afines. Excel intermedio y conocimientos básicos de Office. Registro público verificado.",
    "url": "https://nexocorp.evaluar.com/trabajo/pasante-de-capacitacion-y-desarrollo-humano/",
@@ -15769,7 +15774,7 @@
    "tipo": "Curso",
    "lugar": "Virtual · accesible desde Bolivia",
    "costo": "Gratuito",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Curso autoformativo de medición y gestión del impacto. El aula lista el curso en inglés y fija el 31 de diciembre como fin de la edición.",
    "requisito": "Crear una cuenta en AcademiaBID y completar la inscripción antes del cierre.",
    "url": "https://aulavirtual.iadb.org/course/view.php?id=3890",
@@ -16075,7 +16080,7 @@
    "tipo": "Beca",
    "lugar": "Virtual, convocatoria global accesible desde Bolivia",
    "costo": "Gratuito",
-   "estado": "Abierta",
+   "estado": "Cerrada",
    "razon": "Ofrece financiamiento, mentoría y formación en liderazgo a proyectos juveniles que ya generan impacto social o ambiental medible.",
    "requisito": "La persona fundadora o líder principal debe tener entre 18 y 30 años, autoridad de decisión y dirigir un proyecto o startup juvenil con impacto social o ambiental comprobable. La postulación se presenta en inglés.",
    "url": "https://www.socialshifters.co/allianz-movenow-social-innovation-challenge/",
@@ -16227,7 +16232,8 @@
     "medioambiente"
    ],
    "nacional": true,
-   "alta": "2026-12-03T19:59:23.674Z"
+   "alta": "2026-12-03T19:59:23.674Z",
+   "enlaceGeneral": true
   },
   {
    "id": "egpp-politicas-publicas-v34",
@@ -16351,14 +16357,14 @@
    "modalidad": "Híbrida",
    "cobertura": "Beca que cubre los gastos de participación, sujeta a asistencia y participación activa.",
    "plazoDetalle": "24 de enero a las 18:59 en Bolivia.",
-   "cierreExacto": "2027-01-24T23:59:00+01:00",
+   "cierreExacto": "2027-01-24T22:59:00.000Z",
    "areas": [
     "derecho",
     "sociales",
     "humanidades"
    ],
    "nacional": true,
-   "verificado": "2026-12-14T19:17:24.749Z",
+   "verificado": "2026-12-28T05:45:10.000Z",
    "elegibilidad": "Convocatoria por edad y residencia. No se indica título obligatorio.",
    "postular": "https://forms.cloud.microsoft/pages/responsepage.aspx?id=RCDnxlDvVUG4M1R-c13Lgiye6YewZ9NFqqap3xQXeLhUMVVUNURMRzNaT0wxQ0s2UTZLRzRNV1dEVS4u&origin=lprLink&route=shorturl"
   },
@@ -16494,7 +16500,9 @@
     "Economía"
    ],
    "cierre": null,
-   "alta": "2026-12-02T20:01:49.770Z"
+   "alta": "2026-12-02T20:01:49.770Z",
+   "verificado": "2026-12-28T09:55:41.000Z",
+   "postular": "https://www.bcb.gob.bo/?q=formulario_postulacion_pasantia"
   },
   {
    "id": "bid-ia-funcion-publica-2026",
@@ -16503,7 +16511,7 @@
    "tipo": "Curso",
    "lugar": "Virtual",
    "costo": "Gratuito",
-   "estado": "Por confirmar",
+   "estado": "Próxima",
    "razon": "La página oficial mantiene una lista de espera abierta, pero ya no muestra inscripción directa ni una fecha vigente de disponibilidad.",
    "requisito": "Curso inicial en español de 10 horas. Audiencia sugerida: funcionarios públicos.",
    "url": "https://knowledge.iadb.org/es/cursos/inteligencia-artificial-generativa-introduccion-para-la-funcion-publica",
@@ -16512,8 +16520,10 @@
     "Gestión pública",
     "Transformación digital"
    ],
-   "cierre": null,
-   "alta": "2026-12-02T19:35:31.659Z"
+   "cierre": "2027-04-16",
+   "alta": "2026-12-02T19:35:31.659Z",
+   "apertura": "2027-02-15",
+   "verificado": "2026-12-25T11:57:00.000Z"
   },
   {
    "id": "theirworld-gya",
@@ -16833,7 +16843,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T00:55:00.000Z"
   },
   {
    "id": "ventana-erasmus-seguridad-derecho",
@@ -16968,7 +16978,8 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T13:01:00.000Z",
+   "postular": "https://thepollinationproject.smapply.us/prog/daily_grants_program"
   },
   {
    "id": "hubspot-marketing-contenidos-es",
@@ -17049,7 +17060,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "egpp-oferta-cursos-2027",
@@ -17076,7 +17087,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "mercosur-plataforma-formacion",
@@ -17103,7 +17114,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "iin-oea-pasantia-2027-p1",
@@ -17131,7 +17142,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:34:00.000Z"
   },
   {
    "id": "hansen-leadership-institute-2027",
@@ -17158,7 +17169,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "learning-planet-youth-design-2027",
@@ -17185,7 +17196,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "global-democracy-fellowship-2027",
@@ -17212,7 +17223,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "daad-helmut-schmidt-2028",
@@ -17240,7 +17251,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "sbw-berlin-beca",
@@ -17267,7 +17278,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "ilpes-campus-autogestionados",
@@ -17294,7 +17305,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "ue-academia-asociaciones-internacionales",
@@ -17321,7 +17332,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "edx-democracia",
@@ -17348,7 +17359,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "clacso-diplomas-seminarios-2027",
@@ -17375,7 +17386,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "utn-gobierno-abierto-2027",
@@ -17402,7 +17413,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "revista-espacio-sociologico-13",
@@ -17430,7 +17441,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T15:52:52.000Z"
   },
   {
    "id": "rucp-crisis-socioambiental-2027",
@@ -17457,7 +17468,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T01:20:00.000Z"
   },
   {
    "id": "sinfronteras-auxiliar-administrativo-1241845",
@@ -17485,7 +17496,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T19:33:02.000Z"
   },
   {
    "id": "bmsc-atencion-cliente-lp-2026-12",
@@ -17512,7 +17523,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "trabajito-asistente-administrativa-57vf",
@@ -17539,7 +17550,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:11:00.000Z"
   },
   {
    "id": "embajada-eeuu-guardias-lp-2027-02",
@@ -17566,7 +17577,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:11:00.000Z"
   },
   {
    "id": "escuela-politica-publica-liderazgo-vicepresidencia-2027",
@@ -17596,7 +17607,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:11:00.000Z"
   },
   {
    "id": "stipendium-hungaricum-bolivia-2027",
@@ -17623,7 +17634,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:11:00.000Z"
   },
   {
    "id": "xternus-atencion-cliente-remoto-2026-12",
@@ -17650,7 +17661,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:53:49.000Z"
   },
   {
    "id": "virtual-talent-asistente-virtual-2026-12",
@@ -17677,7 +17688,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T01:55:42.000Z"
   },
   {
    "id": "virtustant-call-center-2026-12",
@@ -17703,7 +17714,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "virtustant-administrativo-medio-tiempo-2026-12",
@@ -17729,7 +17740,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "trabajopolis-servicio-cliente-1241834",
@@ -17755,7 +17766,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "aspire-leaders-2027-enero",
@@ -17781,7 +17792,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "itu-consejo-juvenil-2027",
@@ -17809,7 +17820,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "taiwanicdf-becas-2027",
@@ -17835,7 +17846,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "revista-ciencia-politica-unal-permanente",
@@ -17863,7 +17874,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "flar-ensayos-2027",
@@ -17892,7 +17903,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "bid-gestion-proyectos-desarrollo-30h",
@@ -17918,7 +17929,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:25:00.000Z"
   },
   {
    "id": "unifranz-base-talento-administrativo-2027",
@@ -17945,7 +17956,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T01:55:42.000Z"
   },
   {
    "id": "unifranz-cajero-lp-2026-12",
@@ -17971,7 +17982,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:28:00.000Z"
   },
   {
    "id": "aldeas-sos-voluntariado",
@@ -17999,7 +18010,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-26T02:28:00.000Z"
   },
   {
    "id": "bet-family-atencion-cliente-remoto-2026-12",
@@ -18026,7 +18037,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T09:55:41.000Z"
   },
   {
    "id": "merapa-atencion-cliente-lp-74340",
@@ -18053,7 +18064,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T07:09:00.000Z"
   },
   {
    "id": "ventas-cajas-ea-74856",
@@ -18080,7 +18091,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "circus-pizzeria-cocina-lp-74845",
@@ -18106,7 +18117,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "ifea-beca-andina-tesis-2027",
@@ -18135,7 +18146,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T15:52:52.000Z"
   },
   {
    "id": "colmex-maestria-ciencia-politica-2027",
@@ -18163,7 +18174,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "redes-curso-incidencia-politica-2026",
@@ -18191,7 +18202,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "asuntos-del-sur-ia-sector-publico",
@@ -18218,7 +18229,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "asuntos-del-sur-innovacion-publica",
@@ -18244,7 +18255,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "asuntos-del-sur-datos-organizaciones",
@@ -18271,7 +18282,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "asuntos-del-sur-escenarios-prospectivos",
@@ -18298,7 +18309,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "asuntos-del-sur-participacion-democratica-local",
@@ -18326,7 +18337,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "recp-antioquia-permanente",
@@ -18354,7 +18365,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "encuentros-latinoamericanos-uy",
@@ -18382,7 +18393,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:30:46.000Z"
   },
   {
    "id": "dinatex-asistente-ventas-lp-74855",
@@ -18410,7 +18421,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T01:55:25.000Z"
   },
   {
    "id": "operador-multiple-ea-74521",
@@ -18436,7 +18447,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "virtustant-asistente-virtual-medio-tiempo-2026-12",
@@ -18464,7 +18475,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T02:06:17.000Z"
   },
   {
    "id": "quaker-onu-escuela-verano-2027",
@@ -18493,7 +18504,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T02:06:17.000Z"
   },
   {
    "id": "tec-monterrey-politicas-publicas-2027",
@@ -18522,7 +18533,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T02:06:17.000Z"
   },
   {
    "id": "yenching-global-symposium-2027",
@@ -18551,7 +18562,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-27T09:55:19.000Z"
   },
   {
    "id": "crecer-asesor-credito-educacion-obrajes-2026-12",
@@ -18578,7 +18589,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "crecer-asesor-credito-educacion-coroico-2026-12",
@@ -18604,7 +18615,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "crecer-cajero-tipuani-2026-12",
@@ -18631,7 +18642,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "grupo-lucky-promotor-billetera-lp-2026-12",
@@ -18659,7 +18670,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "farmacorp-picking-ea-2026-12",
@@ -18686,7 +18697,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "bpo-reponedor-supermercado-lp-2026-12",
@@ -18713,7 +18724,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "ez-link-cobranza-remoto-2026-12",
@@ -18739,7 +18750,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "unifranz-cultura-deportes-lp-2026-12",
@@ -18766,7 +18777,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "bnb-cartera-cajeros-lp-ea-2027",
@@ -18792,7 +18803,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:23:14.000Z"
   },
   {
    "id": "banco-union-asistente-cultura-376-2026",
@@ -18820,7 +18831,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:58:00.000Z"
   },
   {
    "id": "banco-union-analista-comunicacion-377-2026",
@@ -18847,7 +18858,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:58:00.000Z"
   },
   {
    "id": "bago-bolsa-trabajo-2027",
@@ -18873,7 +18884,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:58:00.000Z"
   },
   {
    "id": "diaconia-asesor-banca-comunal-lp",
@@ -18899,7 +18910,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:58:00.000Z"
   },
   {
    "id": "diaconia-asesor-credito-individual-lp",
@@ -18925,7 +18936,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:58:00.000Z"
   },
   {
    "id": "papelera-mendoza-reponedor-lp-1240938",
@@ -18951,7 +18962,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T05:58:00.000Z"
   },
   {
    "id": "caminos-libertad-ensayo-2027",
@@ -18980,7 +18991,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "flacso-ecuador-ciencias-politicas-2027",
@@ -19008,7 +19019,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "uasb-ecuador-estudios-latinoamericanos-2027",
@@ -19037,7 +19048,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "unam-posgrados-ingreso-agosto-2027",
@@ -19067,7 +19078,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "coursera-uab-democracia-decisiones-publicas",
@@ -19094,7 +19105,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "edx-ipsa-investigacion-comparativa",
@@ -19121,7 +19132,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "unc-campus-verano-2027",
@@ -19149,7 +19160,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "um-mendoza-cursos-verano-2027",
@@ -19177,7 +19188,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "clacso-tesis-ia-2027",
@@ -19204,7 +19215,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "uam-politica-cultura-planificacion-2027",
@@ -19231,7 +19242,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "georgetown-gcl-2028",
@@ -19259,7 +19270,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:06:26.000Z"
   },
   {
    "id": "ica-2027-medellin-ponencias",
@@ -19288,7 +19299,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T06:40:00.000Z",
-   "verificado": "2026-12-28T06:40:00.000Z"
+   "verificado": "2026-12-28T06:10:48.000Z"
   },
   {
    "id": "axs-ejecutivo-comercial-ene-2027",
@@ -19701,7 +19712,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-28T07:11:55.000Z",
-   "verificado": "2026-12-28T07:11:55.000Z"
+   "verificado": "2026-12-28T15:52:52.000Z"
   },
   {
    "id": "dei-advocates-fellowship-2027",
@@ -21085,7 +21096,7 @@
    "nacional": true,
    "desde": "Bolivia",
    "alta": "2026-12-27T01:30:46.000Z",
-   "verificado": "2026-12-28T05:25:56.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
    "afinidad": 5,
    "estado": "Abierta",
    "id": "mpsmaya-465-2026-12",
@@ -21115,7 +21126,7 @@
    "nacional": true,
    "desde": "Bolivia",
    "alta": "2026-12-27T01:30:46.000Z",
-   "verificado": "2026-12-28T05:25:56.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
    "afinidad": 5,
    "estado": "Abierta",
    "id": "mpsmaya-417-2026-12",
@@ -21145,7 +21156,7 @@
    "nacional": true,
    "desde": "Bolivia",
    "alta": "2026-12-27T01:30:46.000Z",
-   "verificado": "2026-12-28T05:25:56.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
    "afinidad": 5,
    "estado": "Abierta",
    "id": "mpsmaya-468-2026-12",
@@ -21175,7 +21186,7 @@
    "nacional": true,
    "desde": "Bolivia",
    "alta": "2026-12-27T01:30:46.000Z",
-   "verificado": "2026-12-28T05:25:56.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
    "afinidad": 5,
    "estado": "Abierta",
    "id": "mpsmaya-561-2026-12",
@@ -21214,7 +21225,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-27T01:40:23.000Z",
-   "verificado": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
    "areas": [
     "gobierno",
     "derecho"
@@ -21244,7 +21255,7 @@
    "desde": "Bolivia",
    "afinidad": 5,
    "alta": "2026-12-27T01:40:23.000Z",
-   "verificado": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
    "areas": [
     "gobierno",
     "comunicacion"
@@ -21286,6 +21297,2155 @@
    "razon": "Revista hecha por estudiantes de Ciencia Política. Sirve un trabajo sobre las elecciones bolivianas.",
    "requisito": "Textos de estudiantes de pregrado y posgrado. Revisar normas de formato.",
    "url": "https://revistas.udea.edu.co/index.php/recp"
+  },
+  {
+   "id": "unssc-juventud-paz-seguridad-2026",
+   "titulo": "Manual básico sobre la Juventud, la Paz y la Seguridad",
+   "razon": "Curso de siete horas para diseñar y apoyar iniciativas que incorporan a jóvenes en la construcción de paz.",
+   "url": "https://www.unssc.org/courses/manual-basico-sobre-la-juventud-la-paz-y-la-seguridad-2",
+   "temas": [
+    "Participación juvenil",
+    "Construcción de paz"
+   ],
+   "organizacion": "Escuela Superior del Personal de las Naciones Unidas",
+   "tipo": "Curso",
+   "lugar": "Virtual",
+   "alcance": "nacional",
+   "cierre": "2026-12-30",
+   "costo": "Gratuito",
+   "afinidad": 5,
+   "requisito": "Curso en español y en línea, abierto al público. Inscripción en la ficha oficial.",
+   "estado": "Abierta",
+   "alta": "2026-12-03",
+   "modalidad": "Virtual",
+   "duracion": "7 horas",
+   "inscripcion": "Gratuito",
+   "areas": [
+    "liderazgo"
+   ],
+   "verificado": "2026-12-26T09:55:13.000Z"
+  },
+  {
+   "estado": "Abierta",
+   "afinidad": 4,
+   "alta": "2026-12-03",
+   "id": "unitar-estrategias-locales-resiliencia-2026",
+   "titulo": "Estrategias locales para reducir el riesgo de desastres",
+   "organizacion": "UNITAR · UNDRR",
+   "tipo": "Curso",
+   "lugar": "Virtual",
+   "modalidad": "Virtual",
+   "alcance": "nacional",
+   "cierre": "2026-12-31",
+   "duracion": "5 horas, a tu ritmo",
+   "inscripcion": "Gratuito",
+   "razon": "Formación para diseñar evaluaciones de riesgo y planes de resiliencia con participación comunitaria.",
+   "requisito": "Curso en español con inscripción abierta. Orientado a autoridades, equipos locales y personas que trabajan en gestión de riesgos.",
+   "url": "https://event.unitar.org/es/full-catalog/desarrollando-estrategias-nivel-local-para-la-reduccion-del-riesgo-de-desastres-traves",
+   "temas": [
+    "Gestión pública",
+    "Gestión de riesgos"
+   ],
+   "areas": [
+    "gobierno"
+   ]
+  },
+  {
+   "id": "jjwbgsp-2027-ventana-1",
+   "titulo": "Becas de posgrado Japón–Banco Mundial · Primera ventana",
+   "organizacion": "Banco Mundial",
+   "tipo": "Beca",
+   "lugar": "Internacional",
+   "costo": "Beca",
+   "cierre": "2027-02-26",
+   "estado": "Próxima",
+   "afinidad": 4,
+   "temas": [
+    "Posgrado",
+    "Desarrollo",
+    "Políticas públicas"
+   ],
+   "razon": "Becas para maestrías vinculadas al desarrollo. Bolivia figura en la lista de países elegibles para 2027.",
+   "requisito": "Licenciatura obtenida hace al menos 3 años, 3 años de trabajo pagado en desarrollo después del título, empleo actual a tiempo completo y admisión a una maestría participante.",
+   "url": "https://www.worldbank.org/en/programs/scholarships/jj-wbgsp",
+   "alta": "2026-12-02",
+   "nacional": true,
+   "areas": [
+    "gobierno"
+   ],
+   "verificado": "2026-12-28T01:16:00.000Z",
+   "apertura": "2027-01-18",
+   "bases": "https://thedocs.worldbank.org/en/doc/fb18adc82a2cc6746503a520fe18a3f9-0050052026/original/2027-Application-Guidelines-for-DevelopingCountryNationals-W1.pdf"
+  },
+  {
+   "id": "unssc-seguridad-humana-2026",
+   "titulo": "El enfoque de la seguridad humana",
+   "razon": "Curso a ritmo propio sobre el diseño de políticas y programas centrados en las personas ante desafíos sociales complejos.",
+   "url": "https://www.unssc.org/courses/human-security-principles-practice-spanish-version",
+   "temas": [
+    "Políticas públicas",
+    "Desarrollo social"
+   ],
+   "organizacion": "Escuela Superior del Personal de las Naciones Unidas",
+   "tipo": "Curso",
+   "lugar": "Virtual",
+   "alcance": "nacional",
+   "cierre": "2026-12-30",
+   "costo": "Gratuito",
+   "afinidad": 5,
+   "requisito": "Curso en español y en línea, abierto al público. Inscripción en la ficha oficial.",
+   "estado": "Abierta",
+   "alta": "2026-12-03",
+   "modalidad": "Virtual",
+   "duracion": "A tu propio ritmo",
+   "inscripcion": "Gratuito",
+   "areas": [
+    "internacional"
+   ],
+   "verificado": "2026-12-26T17:54:46.000Z"
+  },
+  {
+   "id": "unssc-participacion-segura-2026",
+   "titulo": "Participación Segura en la ONU",
+   "razon": "Curso de dos horas y media sobre participación juvenil, prevención de discriminación y mecanismos de reporte en espacios de la ONU.",
+   "url": "https://www.unssc.org/courses/participacion-segura-en-la-onu-0",
+   "temas": [
+    "Participación juvenil",
+    "Derechos"
+   ],
+   "organizacion": "Escuela Superior del Personal de las Naciones Unidas",
+   "tipo": "Curso",
+   "lugar": "Virtual",
+   "alcance": "nacional",
+   "cierre": "2026-12-30",
+   "costo": "Gratuito",
+   "afinidad": 5,
+   "requisito": "Curso en español y en línea, abierto al público. Inscripción en la ficha oficial.",
+   "estado": "Abierta",
+   "alta": "2026-12-03",
+   "modalidad": "Virtual",
+   "duracion": "2 horas y 30 minutos",
+   "inscripcion": "Gratuito",
+   "areas": [
+    "internacional"
+   ]
+  },
+  {
+   "costo": "No informado",
+   "cierre": "2026-12-28",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T01:20:00.000Z",
+   "verificado": "2026-12-26T01:20:00.000Z",
+   "afinidad": 5,
+   "id": "cruz-roja-tecnico-dref-lapaz-2026-12",
+   "titulo": "Técnico de Proyecto DREF",
+   "organizacion": "Cruz Roja Boliviana",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "areas": [
+    "proyectos"
+   ],
+   "temas": [
+    "Monitoreo",
+    "Acción humanitaria"
+   ],
+   "razon": "Plazo ampliado hasta el 28 de diciembre a las 23:59. Apoyo a respuesta humanitaria, monitoreo y levantamiento de datos en comunidades. Contrato hasta el 31 de marzo de 2027.",
+   "requisito": "Técnico superior, egresado o licenciado en gestión de riesgos, agronomía, ambiente, desarrollo rural, ingeniería o afines, con 2 años de experiencia general. Carta de una página con pretensión salarial y 3 referencias, CV de hasta 3 páginas, certificado de egreso y certificados de trabajo. Enviar a rr.hh@cruzroja.bo.",
+   "url": "https://drive.google.com/file/d/106uZ2xdCWi1WYn7IJgVcPYsPrc-hRhkt/view"
+  },
+  {
+   "costo": "No informado",
+   "cierre": "2026-12-29",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T01:20:00.000Z",
+   "verificado": "2026-12-27T17:55:49.000Z",
+   "afinidad": 5,
+   "id": "bnb-atencion-cliente-lp-ea-2026",
+   "titulo": "Atención al cliente en La Paz y El Alto",
+   "organizacion": "Banco Nacional de Bolivia",
+   "tipo": "Empleo",
+   "lugar": "La Paz y El Alto",
+   "estado": "Abierta",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Atención al público"
+   ],
+   "razon": "Cartera de talento: guardan tu perfil para vacantes en agencias.",
+   "requisito": "Titulado en carreras administrativas, financieras, económicas o comerciales, con experiencia en atención al cliente.",
+   "url": "https://e-talent.jobs/trabajo/cartera-atencion-al-cliente-la-paz-y-el-alto-2026/"
+  },
+  {
+   "costo": "No informado",
+   "cierre": "2026-12-29",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T01:20:00.000Z",
+   "verificado": "2026-12-26T01:20:00.000Z",
+   "afinidad": 5,
+   "id": "cepal-pasantia-politica-productiva-2026-12",
+   "titulo": "Pasantía en comercio y política de desarrollo productivo",
+   "organizacion": "CEPAL",
+   "tipo": "Pasantía",
+   "lugar": "Santiago, Chile",
+   "estado": "Abierta",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Políticas públicas",
+    "Desarrollo"
+   ],
+   "razon": "Análisis de políticas en la sede de la CEPAL.",
+   "requisito": "El anuncio está en inglés. Revisar carrera, idioma y condiciones en la ficha.",
+   "url": "https://www.cepal.org/es/oportunidades-empleo",
+   "postular": "https://www.linkedin.com/feed/update/urn:li:activity:7538969106067312640",
+   "enlaceGeneral": true
+  },
+  {
+   "costo": "No informado",
+   "cierre": "2026-12-28",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T02:11:00.000Z",
+   "verificado": "2026-12-28T05:23:14.000Z",
+   "afinidad": 5,
+   "id": "bnb-operador-contact-center-lp-2026-12",
+   "titulo": "Operador de contact center",
+   "organizacion": "Banco Nacional de Bolivia",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Atención al público"
+   ],
+   "razon": "Acepta egresados de carreras humanísticas y la experiencia no es obligatoria.",
+   "requisito": "Egresado o licenciado en carreras administrativas, comerciales, financieras o humanísticas. Turnos rotativos. Piden dos garantes: uno con boleta de pago y otro con inmueble.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/atencion-al-cliente/operador-contact-center-74798",
+   "postular": "https://bit.ly/4g618PJ"
+  },
+  {
+   "costo": "No informado",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T02:11:00.000Z",
+   "verificado": "2026-12-26T02:11:00.000Z",
+   "afinidad": 5,
+   "id": "banco-economico-plataforma-ea-lp-2026-12",
+   "titulo": "Oficial de plataforma de servicios",
+   "organizacion": "Banco Económico",
+   "tipo": "Empleo",
+   "lugar": "La Paz y El Alto",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Atención al público"
+   ],
+   "razon": "La postulación también deja tu perfil en su base para otras vacantes.",
+   "requisito": "Formación financiera o comercial y un año de experiencia en banca, ambas marcadas como deseables.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/administracion-y-oficina/oficial-de-plataforma-de-servicios-74366"
+  },
+  {
+   "costo": "Gratuito",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T02:25:00.000Z",
+   "verificado": "2026-12-26T02:25:00.000Z",
+   "afinidad": 5,
+   "id": "caf-gestion-proyectos-fgv",
+   "titulo": "Gestión de proyectos para el sector público y privado",
+   "organizacion": "CAF · Fundación Getulio Vargas",
+   "tipo": "Curso",
+   "lugar": "Virtual",
+   "modalidad": "Virtual",
+   "duracion": "30 horas",
+   "estado": "Abierta",
+   "areas": [
+    "proyectos",
+    "gobierno"
+   ],
+   "temas": [
+    "Gestión de proyectos"
+   ],
+   "razon": "Certificado digital en español.",
+   "requisito": "Inscribirse antes del 31 de diciembre.",
+   "url": "https://www.caf.com/es/capacitaciones/gestion-de-proyectos-aplicada-al-sector-publico-y-privado-de-america-latina/"
+  },
+  {
+   "costo": "No informado",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T09:55:13.000Z",
+   "verificado": "2026-12-27T17:55:49.000Z",
+   "afinidad": 5,
+   "tipo": "Empleo",
+   "estado": "Abierta",
+   "areas": [
+    "puente"
+   ],
+   "modalidad": "Presencial",
+   "id": "kusillos-personal-restaurante-lp-2026-12",
+   "titulo": "Mesero o ayudante de cocina",
+   "organizacion": "Kusillo's",
+   "lugar": "La Paz",
+   "cierre": "2026-12-30",
+   "temas": [
+    "Atención al público"
+   ],
+   "razon": "Trabajo sencillo con turnos de mañana o tarde para meseros.",
+   "requisito": "El aviso no detalla requisitos para mesero ni ayudante. La postulación es por la publicación original, por teléfono o entregando el CV.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/atencion-al-cliente/requerimiento-de-personal-74813",
+   "postular": "https://www.facebook.com/permalink.php?story_fbid=pfbid0JpuntKpTmLBSgGJaH1DRBeu1NDfHsLJRtv2rQU1QMxMhmv9spUSZzcsE1KBTJVuHl&id=61550062239143"
+  },
+  {
+   "costo": "No informado",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T17:54:46.000Z",
+   "verificado": "2026-12-26T17:54:46.000Z",
+   "afinidad": 5,
+   "tipo": "Empleo",
+   "estado": "Abierta",
+   "areas": [
+    "puente"
+   ],
+   "modalidad": "Presencial",
+   "id": "cajera-sucursales-lp-ea-74782",
+   "titulo": "Cajera o cajero en sucursales de La Paz y El Alto",
+   "organizacion": "Empresa confidencial · Trabajando.com.bo",
+   "lugar": "La Paz y El Alto",
+   "cierre": "2026-12-29",
+   "temas": [
+    "Atención al público",
+    "Caja"
+   ],
+   "razon": "Tiene sucursales en El Alto, pero el aviso busca solo cajeras.",
+   "requisito": "El aviso pide mujeres de 20 a 30 años con disponibilidad inmediata. La experiencia en caja y atención al cliente es deseable. Jornada completa.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/atencion-al-cliente/cajera-74782"
+  },
+  {
+   "costo": "No informado",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-26T17:54:46.000Z",
+   "verificado": "2026-12-28T01:55:42.000Z",
+   "afinidad": 5,
+   "tipo": "Empleo",
+   "estado": "Abierta",
+   "areas": [
+    "puente"
+   ],
+   "modalidad": "Presencial",
+   "id": "itbf-secretaria-ejecutiva-lp-2026-12",
+   "titulo": "Secretaría ejecutiva",
+   "organizacion": "Tecnológico Benjamín Franklin",
+   "lugar": "La Paz",
+   "cierre": "2026-12-31",
+   "temas": [
+    "Apoyo administrativo",
+    "Atención al público"
+   ],
+   "razon": "Trabajo de oficina en un instituto educativo de La Paz.",
+   "requisito": "Por confirmar: el aviso no detalla formación, experiencia ni horario. Se postula por el código QR, la web del instituto o la publicación original.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/atencion-al-cliente/secretaria-ejecutiva-74735",
+   "postular": "https://www.itbf.edu.bo/trabajaconnosotros"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-476-2026-12",
+   "titulo": "Técnico de apoyo al Centro de Investigaciones Sociocomunitarias",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Investigación social",
+    "Gestión pública"
+   ],
+   "razon": "Valora estudios universitarios concluidos en el área social.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/476",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/476/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/476/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-471-2026-12",
+   "titulo": "Profesional de análisis jurídico",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "derecho",
+    "gobierno"
+   ],
+   "temas": [
+    "Normativa",
+    "Análisis jurídico"
+   ],
+   "razon": "Redacción de resoluciones, reglamentos y convenios. Hay 2 vacancias.",
+   "requisito": "Técnico superior o egresado de Derecho o carreras afines, 2 años de experiencia general y 1 específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/471",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/471/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/471/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-433-2026-12",
+   "titulo": "Asistente administrativo en Comunicación Institucional",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "comunicacion"
+   ],
+   "temas": [
+    "Contrataciones públicas",
+    "Comunicación"
+   ],
+   "razon": "Apoyo a contrataciones públicas dentro de la unidad de comunicación.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Suma saber fotografía. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/433",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/433/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/433/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-563-2026-12",
+   "titulo": "Asistente administrativo en Gestión Integral de Suelos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Apoyo administrativo",
+    "Gestión pública"
+   ],
+   "razon": "Correspondencia, archivo, trámites y redacción de informes en una dirección general.",
+   "requisito": "No exige título. Pide 1 año de experiencia general, 6 meses específica y manejo de Office. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/563",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/563/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/563/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-420-2026-12",
+   "titulo": "Técnico en la Unidad de Auditoría Interna",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Control público",
+    "Auditoría"
+   ],
+   "razon": "Es control interno del Estado; ciencias jurídicas suma como formación.",
+   "requisito": "No exige título. Suman auditoría, ciencias jurídicas o afines. Pide 1 año de experiencia general y 6 meses específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/420",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/420/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/420/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-467-2026-12",
+   "titulo": "Técnico de activos fijos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Gestión pública",
+    "Inventarios"
+   ],
+   "razon": "Ítem permanente en el área administrativa de un ministerio.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/467",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/467/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/467/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "mpsmaya-portal-119-cargos",
+   "titulo": "Portal con 65 convocatorias abiertas",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Gestión pública",
+    "Portal de empleo"
+   ],
+   "razon": "Publica cargos nuevos cada 25 de mes. Esta página muestra solo una parte: revisa el resto con el botón «Ver más convocatorias».",
+   "requisito": "Cambian por cargo. Puedes postular a varios, con un formulario por cada uno. Filtra por La Paz, sin experiencia o sin título. No hace falta crear cuenta.",
+   "url": "https://trabajo.produccion.gob.bo/",
+   "enlaceGeneral": true
+  },
+  {
+   "costo": "No informado",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "bcb-tecnico-archivo-certificaciones-2026-12",
+   "titulo": "Técnico en archivo y certificaciones",
+   "organizacion": "Banco Central de Bolivia",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-28",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Archivo",
+    "Sector público"
+   ],
+   "razon": "Acepta estudios universitarios en Derecho y no pide experiencia específica. Cierra a las 23:59.",
+   "requisito": "Técnico medio o estudios universitarios en Derecho, Historia, Administración o afines; 1 año de experiencia general con certificado de trabajo; certificado de idioma nativo en PDF, indispensable; libreta militar para varones; carnet.",
+   "url": "https://registros.bcb.gob.bo/postulantes/convocatoria/23",
+   "postular": "https://registros.bcb.gob.bo/postulantes/login?redirect=/postulantes/perfil%3Fpuesto%3D23"
+  },
+  {
+   "costo": "No informado",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:30:46.000Z",
+   "verificado": "2026-12-28T05:23:14.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "id": "dona-milanesa-ayudante-cocina-ea-74762",
+   "titulo": "Ayudante de cocina",
+   "organizacion": "Doña Milanesa",
+   "tipo": "Empleo",
+   "lugar": "El Alto y Zona Sur",
+   "modalidad": "Presencial",
+   "cierre": "2026-12-28",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Gastronomía"
+   ],
+   "razon": "Trabajo sencillo con vacantes en El Alto, sin pedir experiencia.",
+   "requisito": "Responsabilidad, puntualidad, trabajo en equipo y disponibilidad. Se postula por WhatsApp o por la publicación original.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/gastronomia-y-turismo/ayudantes-de-cocina-74762"
+  },
+  {
+   "id": "mpsmaya-475-2026-12",
+   "titulo": "Técnico de recursos jerárquicos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "derecho",
+    "gobierno"
+   ],
+   "temas": [
+    "Derecho administrativo"
+   ],
+   "razon": "Trabajo jurídico en un ministerio que acepta egresados.",
+   "requisito": "Técnico superior o egresado de Derecho o carreras afines, con 2 años de experiencia general y 1 específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/475",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/475/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/475/postular"
+  },
+  {
+   "id": "mpsmaya-474-2026-12",
+   "titulo": "Profesional de recursos jerárquicos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "derecho",
+    "gobierno"
+   ],
+   "temas": [
+    "Derecho administrativo"
+   ],
+   "razon": "Trabajo jurídico en un ministerio que acepta egresados.",
+   "requisito": "Técnico superior o egresado de Ciencias Jurídicas o carreras afines, con 2 años de experiencia general y 1 específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/474",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/474/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/474/postular"
+  },
+  {
+   "id": "mpsmaya-415-2026-12",
+   "titulo": "Profesional de relacionamiento institucional",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T01:40:23.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "comunicacion"
+   ],
+   "temas": [
+    "Relaciones institucionales"
+   ],
+   "razon": "Nombra Ciencias Políticas entre las carreras admitidas.",
+   "requisito": "Licenciatura en Ciencias Políticas, Sociología, Comunicación o afines, con 3 años de experiencia general y 18 meses específica. Se postula gratis en línea con CV, certificados de trabajo en PDF y un correo propio.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/415",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/415/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/415/postular"
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:55:25.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "tipo": "Empleo",
+   "estado": "Abierta",
+   "modalidad": "Presencial",
+   "lugar": "La Paz",
+   "id": "mpsmaya-469-2026-12",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "cierre": "2026-12-31",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/469",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/469/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/469/postular",
+   "titulo": "Técnico en Gestión Documental",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Archivo",
+    "Gestión pública"
+   ],
+   "razon": "Archivo, préstamo de documentos y copias legalizadas en un ministerio, sin exigir título.",
+   "requisito": "No exige título; prefieren formación en Bibliotecología o afines. Pide 1 año de experiencia general y 6 meses específica, leyes 1178 y 2027 e idioma nativo. Se postula gratis en línea con CV y respaldos en PDF."
+  },
+  {
+   "costo": "Gratuito",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T01:55:25.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "afinidad": 5,
+   "tipo": "Empleo",
+   "estado": "Abierta",
+   "modalidad": "Presencial",
+   "lugar": "La Paz",
+   "id": "mpsmaya-502-2026-12",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "cierre": "2026-12-31",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/502",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/502/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/502/postular",
+   "titulo": "Administrativo en Sistemas y Estadísticas",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Estadística",
+    "Gestión pública"
+   ],
+   "razon": "Cargo administrativo en un ministerio que no exige título.",
+   "requisito": "No exige título; prefieren formación técnica en Sistemas, Electrónica o Informática. Pide 1 año de experiencia general y 6 meses específica, leyes 1178 y 2027 e idioma nativo. Se postula gratis en línea con CV y respaldos en PDF."
+  },
+  {
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T02:06:17.000Z",
+   "verificado": "2026-12-27T02:06:17.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "modalidad": "Presencial",
+   "tipo": "Empleo",
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "lugar": "La Paz",
+   "id": "minoil-mercaderista-lp-74652",
+   "titulo": "Mercaderista de supermercados",
+   "organizacion": "Minoil S.A.",
+   "cierre": "2026-12-30",
+   "temas": [
+    "Atención al público",
+    "Inventarios"
+   ],
+   "razon": "Trabajo sencillo que acepta bachilleres.",
+   "requisito": "Bachiller o estudiante de carreras comerciales, no excluyente. Un año en cargos similares, con manejo de inventarios y exhibición. CV con pretensión salarial.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/administracion-y-oficina/mercaderista-canal-moderno-74652",
+   "postular": "https://lnkd.in/p/dxMBMwFu"
+  },
+  {
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "alta": "2026-12-27T02:06:17.000Z",
+   "verificado": "2026-12-27T02:06:17.000Z",
+   "afinidad": 5,
+   "estado": "Abierta",
+   "modalidad": "Presencial",
+   "tipo": "Empleo",
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "lugar": "La Paz",
+   "id": "textil-almacenero-lp-74564",
+   "titulo": "Almacenero",
+   "organizacion": "Empresa del rubro textil",
+   "cierre": "2026-12-29",
+   "temas": [
+    "Almacén",
+    "Inventarios"
+   ],
+   "razon": "No pide título ni años mínimos de experiencia.",
+   "requisito": "Experiencia en almacenes, buen manejo de Excel y poder levantar peso. Kárdex e inventarios suman puntos. Jornada completa.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/logistica-y-almacen/almacenero-74564"
+  },
+  {
+   "id": "mpsmaya-489-2026-12",
+   "titulo": "Técnico de Gestión Jurídica",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derecho",
+    "Gestión pública"
+   ],
+   "razon": "Ordena documentos jurídicos, contratos y procesos, y apoya en notas legales. Va con Derecho.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Suman estudios técnicos o licenciatura en Derecho. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/489",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/489/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/489/postular"
+  },
+  {
+   "id": "mpsmaya-493-2026-12",
+   "titulo": "Profesional en asesoramiento y aplicación de normas",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derecho",
+    "Proyectos normativos"
+   ],
+   "razon": "Elabora proyectos normativos y criterios jurídicos sobre defensa del consumidor.",
+   "requisito": "Técnico superior o egresado de Derecho o carreras afines. Pide 2 años de experiencia general y 1 año específica. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/493",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/493/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/493/postular"
+  },
+  {
+   "id": "mpsmaya-492-2026-12",
+   "titulo": "Encargado de atención al consumidor, región Oriente",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Defensa del consumidor",
+    "Atención al público"
+   ],
+   "razon": "Dirige la recepción y el seguimiento de reclamos de usuarios y consumidores.",
+   "requisito": "Técnico superior o egresado en Derecho, Ciencias Económicas o afines. Pide 2 años de experiencia general y 1 año específica. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/492",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/492/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/492/postular"
+  },
+  {
+   "id": "mpsmaya-428-2026-12",
+   "titulo": "Técnico de base de datos de fideicomisos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Seguimiento",
+    "Datos"
+   ],
+   "razon": "Recopila información, actualiza registros y prepara reportes: se parece al monitoreo de proyectos.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Suman estudios en áreas económicas, jurídicas o afines. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/428",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/428/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/428/postular"
+  },
+  {
+   "id": "mpsmaya-506-2026-12",
+   "titulo": "Técnico en materias primas e insumos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Micro y pequeñas empresas",
+    "Gestión pública"
+   ],
+   "razon": "Apoya a micro y pequeñas empresas con registros de proveedores y acuerdos.",
+   "requisito": "No exige título. Pide 1 año de experiencia general y 6 meses específica. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/506",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/506/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/506/postular"
+  },
+  {
+   "id": "mpsmaya-512-2026-12",
+   "titulo": "Profesional en respuestas a la Asamblea Legislativa",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Gestión parlamentaria",
+    "Derecho"
+   ],
+   "razon": "Responde minutas, declaraciones y resoluciones de las cámaras.",
+   "requisito": "Título en Derecho, 3 años de experiencia general y 18 meses específica. Suman diplomados en gestión pública y parlamentaria. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/512",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/512/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/512/postular"
+  },
+  {
+   "id": "mpsmaya-495-2026-12",
+   "titulo": "Profesional en Filosofía e Historia",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Investigación",
+    "Ciencia política"
+   ],
+   "razon": "Nombra Ciencias Políticas entre las carreras y trabaja en investigación y publicaciones.",
+   "requisito": "Licenciatura en Ciencias Políticas, Filosofía, Historia, Derecho o afines, 2 años de experiencia general y 1 año específica. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/495",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/495/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/495/postular"
+  },
+  {
+   "id": "mpsmaya-484-2026-12",
+   "titulo": "Profesional en Gestión Editorial",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno",
+    "comunicacion",
+    "derecho"
+   ],
+   "temas": [
+    "Publicaciones",
+    "Investigación"
+   ],
+   "razon": "Acepta ciencias jurídicas, políticas y sociales para gestionar publicaciones.",
+   "requisito": "Licenciatura en Derecho, ciencias jurídicas, políticas y sociales o afines, 2 años de experiencia general y 1 año específica. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/484",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/484/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/484/postular"
+  },
+  {
+   "id": "mpsmaya-422-2026-12",
+   "titulo": "Profesional de Desarrollo Organizacional",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T03:03:45.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Planificación",
+    "Gestión pública"
+   ],
+   "razon": "Elabora reglamentos, manuales e informes; acepta ciencias sociales.",
+   "requisito": "Licenciatura en ciencias sociales, administrativas, económicas o afines, 2 años de experiencia general y 1 año específica. Se postula gratis en línea con CV y respaldos en PDF.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/422",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/422/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/422/postular"
+  },
+  {
+   "estado": "Abierta",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T09:55:19.000Z",
+   "verificado": "2026-12-27T09:55:19.000Z",
+   "modalidad": "Presencial",
+   "id": "personal-seguridad-lp-ea-74783",
+   "titulo": "Personal de seguridad en sucursales",
+   "organizacion": "Empresa confidencial",
+   "tipo": "Empleo",
+   "lugar": "La Paz y El Alto",
+   "cierre": "2026-12-29",
+   "costo": "Gratuito",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Seguridad",
+    "Trabajo inmediato"
+   ],
+   "razon": "Tiene sucursales en El Alto, no pide estudios y busca gente para empezar ya.",
+   "requisito": "Tener entre 20 y 32 años, documentos y antecedentes policiales al día, e inicio inmediato. Haber trabajado en vigilancia suma, pero no es obligatorio.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/seguridad/personal-de-seguridad-74783"
+  },
+  {
+   "estado": "Abierta",
+   "cierreExacto": null,
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T09:55:19.000Z",
+   "verificado": "2026-12-27T09:55:19.000Z",
+   "modalidad": "Presencial",
+   "id": "minoil-estibador-ea-74685",
+   "titulo": "Estibador",
+   "organizacion": "Minoil S.A.",
+   "tipo": "Empleo",
+   "lugar": "El Alto",
+   "cierre": "2026-12-31",
+   "costo": "Gratuito",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Almacén",
+    "Distribución"
+   ],
+   "razon": "Queda en El Alto y el estudio pedido es bachillerato.",
+   "requisito": "Bachiller, no excluyente. Experiencia en empresas de consumo masivo y licencia de conducir A, B o C. CV con pretensión salarial.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/logistica-y-almacen/estibador-74685",
+   "postular": "https://lnkd.in/p/dyg4vNy4"
+  },
+  {
+   "id": "asistente-operativo-zona-franca-ea-74237",
+   "titulo": "Asistente operativo en Zona Franca El Alto",
+   "organizacion": "Empresa confidencial · Trabajando.com.bo",
+   "tipo": "Empleo",
+   "lugar": "El Alto",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-01",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Compras y trámites",
+    "Apoyo administrativo"
+   ],
+   "razon": "Queda en El Alto, acepta egresados y consiste en apoyo en compras y trámites.",
+   "requisito": "Egresado de Administración o carreras afines; experiencia en compras y trámites; Excel y Word intermedio; conocimiento de inventarios; licencia de conducir categoría A, obligatoria. Se envía el CV por WhatsApp al 69462125.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/administracion-y-oficina/asistente-operativo-74237",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-27T17:55:49.000Z",
+   "verificado": "2026-12-27T17:55:49.000Z"
+  },
+  {
+   "id": "grupo-lucky-activador-cuentas-lp-2026-12",
+   "titulo": "Activador de cuentas de ahorro",
+   "organizacion": "Grupo Lucky Bolivia",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Trabajo de campo",
+    "Banca"
+   ],
+   "razon": "No pide experiencia y el horario es flexible.",
+   "requisito": "Buena comunicación y disponibilidad para trabajo de campo. No pide estudios. Se manda el CV al 76042451.",
+   "url": "https://www.trabajito.com.bo/trabajo/la-paz/activador-de-cuentas-de-ahorro-la-paz-grupo-lucky-SCVB",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T05:45:10.000Z",
+   "verificado": "2026-12-28T05:45:10.000Z",
+   "remuneracion": "Hasta más de Bs 4.500, por comisiones"
+  },
+  {
+   "id": "sinapsis-asesor-marketing-ventas-dic-2026",
+   "titulo": "Asesor de marketing y ventas",
+   "organizacion": "Sinapsis",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Ventas",
+    "Sin experiencia"
+   ],
+   "razon": "No exige experiencia y acepta estudiantes, egresados y profesionales.",
+   "requisito": "Administración, Ingeniería Comercial, Marketing, Comunicación o afines. No informa sueldo: pregúntalo antes de aceptar.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/atencion-al-cliente/asesora-de-ventas-74242",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T06:42:54.000Z",
+   "verificado": "2026-12-28T06:42:54.000Z"
+  },
+  {
+   "id": "diaconia-cajero-la-paz-dic-2026",
+   "titulo": "Cajero",
+   "organizacion": "Diaconía IFD",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-30",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Banca",
+    "Caja"
+   ],
+   "razon": "Acepta egresados.",
+   "requisito": "Área económica, financiera o afín, 2 años de experiencia general y 1 en cajas.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/contabilidad-y-finanzas/cajero-74841",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T06:42:54.000Z",
+   "verificado": "2026-12-28T06:42:54.000Z"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T09:55:41.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-463-2026-12",
+   "titulo": "Analista en Tesorería",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "cierre": "2026-12-31",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Finanzas públicas",
+    "Gestión pública"
+   ],
+   "razon": "Es un cargo público que acepta egresados y da experiencia en finanzas del Estado.",
+   "requisito": "Técnico superior o egresado en Contaduría, Economía, Administración o ramas afines; 2 años de experiencia general y 1 año específica. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/463",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/463/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/463/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T09:55:41.000Z",
+   "verificado": "2026-12-28T09:55:41.000Z",
+   "id": "human-value-agente-seguridad-lp-1241985",
+   "titulo": "Agente de seguridad y monitoreo de cámaras",
+   "organizacion": "Human Value S.R.L.",
+   "cierre": "2027-01-22",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Seguridad",
+    "Monitoreo de cámaras"
+   ],
+   "razon": "Acepta egresados y estudiantes de últimos semestres de Derecho.",
+   "requisito": "Técnico superior, egresado o estudiante de últimos semestres de Derecho, Administración, Ingeniería Industrial o afines; 1 año en monitoreo de cámaras o seguridad; licencia individual específica de la AETN, obligatoria.",
+   "url": "https://www.trabajopolis.bo/trabajo/1241985/agente-de-seguridad",
+   "postular": "https://www.trabajopolis.bo/front/application/apply/job/1241985"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T09:55:41.000Z",
+   "verificado": "2026-12-28T09:55:41.000Z",
+   "id": "schmidts-pharma-auxiliar-almacen-lp-74774",
+   "titulo": "Auxiliar de almacén y distribución",
+   "organizacion": "Schmidts Pharma SRL",
+   "cierre": "2026-12-30",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Almacén",
+    "Distribución"
+   ],
+   "razon": "Acepta bachilleres y es para empezar de inmediato.",
+   "requisito": "Bachiller; licencia de conducir, obligatoria; 1 año en almacén y distribución; conocer rutas de La Paz y El Alto; referencias y garantías reales.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/logistica-y-almacen/auxiliar-de-almacen-y-distribucion-74774"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-601-2026-12",
+   "titulo": "Auxiliar en emisión de hojas de ruta",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Atención al público",
+    "Archivo"
+   ],
+   "razon": "Trabajo de oficina: registrar, archivar y atender al público.",
+   "requisito": "No exige título ni experiencia. Basta el CV; los respaldos son opcionales. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/601",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/601/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/601/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-535-2026-12",
+   "titulo": "Auxiliar en desarrollo de los Yungas",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Trabajo de campo",
+    "Yungas"
+   ],
+   "razon": "Es una entrada al sector público sin experiencia previa.",
+   "requisito": "No exige título ni experiencia. Es deseable conocer de catastro y equipos GPS. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/535",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/535/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/535/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-530-2026-12",
+   "titulo": "Técnico de control social comunitario",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Apoyo administrativo",
+    "Mensajería"
+   ],
+   "razon": "Apoyo de oficina y mensajería en una dirección del Ministerio.",
+   "requisito": "No exige título. 6 meses de experiencia general, con certificado de trabajo. Suman estudios administrativos. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/530",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/530/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/530/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-592-2026-12",
+   "titulo": "Portero",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Control de ingreso"
+   ],
+   "razon": "Trabajo sencillo dentro de un ministerio.",
+   "requisito": "No exige título. 6 meses de experiencia general, con certificado de trabajo. Suma ser bachiller. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/592",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/592/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/592/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-524-2026-12",
+   "titulo": "Técnico de apoyo en ganado y avicultura",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Proyectos",
+    "Sector agropecuario"
+   ],
+   "razon": "Apoya programas y proyectos y pide poca experiencia.",
+   "requisito": "No exige título. 6 meses de experiencia general, con certificado de trabajo. Suman estudios administrativos o agronómicos. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/524",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/524/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/524/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-505-2026-12",
+   "titulo": "Técnico de análisis jurídico X",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Análisis legal",
+    "Informes"
+   ],
+   "razon": "Consiste en preparar análisis y respuestas legales.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman estudios en Derecho. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/505",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/505/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/505/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-586-2026-12",
+   "titulo": "Técnico de análisis jurídico VIII",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Análisis legal",
+    "Informes"
+   ],
+   "razon": "Acepta estudiantes de Derecho y da experiencia legal en el Estado.",
+   "requisito": "Bachiller y certificado de tercer año de Derecho o afines, o técnico medio; 1 año de experiencia general y 6 meses específica, con certificados. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/586",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/586/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/586/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-446-2026-12",
+   "titulo": "Técnico de organización y métodos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Planificación",
+    "Normativa"
+   ],
+   "razon": "Apoya la elaboración y el seguimiento de normas internas: es gestión pública.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman ciencias sociales, SPO y SOA. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/446",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/446/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/446/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-568-2026-12",
+   "titulo": "Secretaría de la Dirección de Planificación",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Planificación",
+    "Apoyo administrativo"
+   ],
+   "razon": "Trabajo de oficina junto a la dirección que planifica el Ministerio.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman estudios sociales o jurídicos. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/568",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/568/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/568/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-569-2026-12",
+   "titulo": "Técnico de programas y proyectos de industria",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Monitoreo",
+    "Archivo"
+   ],
+   "razon": "Organiza la documentación de la unidad que monitorea proyectos.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman estudios económicos o afines. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/569",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/569/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/569/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-573-2026-12",
+   "titulo": "Técnico analista de indicadores",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Marco lógico",
+    "Indicadores"
+   ],
+   "razon": "Trabaja con marco lógico y reportes, cercano al monitoreo de proyectos.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman cursos de proyectos, estadística o Excel. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/573",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/573/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/573/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-575-2026-12",
+   "titulo": "Técnico de evaluación de proyectos",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Evaluación de proyectos"
+   ],
+   "razon": "Da experiencia evaluando proyectos públicos.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/575",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/575/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/575/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-580-2026-12",
+   "titulo": "Técnico de atención al consumidor, provincias I",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derechos del consumidor",
+    "Atención al público"
+   ],
+   "razon": "Atiende reclamos y orienta sobre derechos del consumidor.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suma ser estudiante o egresado de Derecho. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/580",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/580/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/580/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-588-2026-12",
+   "titulo": "Técnico de atención al consumidor, provincias II",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derechos del consumidor",
+    "Atención al público"
+   ],
+   "razon": "Atiende reclamos y orienta sobre derechos del consumidor.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suma ser estudiante o egresado de Derecho. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/588",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/588/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/588/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-581-2026-12",
+   "titulo": "Técnico de atención al consumidor, provincias III",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derechos del consumidor",
+    "Atención al público"
+   ],
+   "razon": "Atiende reclamos y orienta sobre derechos del consumidor.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suma ser estudiante o egresado de Derecho. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/581",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/581/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/581/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-584-2026-12",
+   "titulo": "Técnico de atención al consumidor, III",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derechos del consumidor",
+    "Atención al público"
+   ],
+   "razon": "Atiende reclamos y orienta sobre derechos del consumidor.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suma ser estudiante o egresado de Derecho. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/584",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/584/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/584/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-582-2026-12",
+   "titulo": "Encargado de atención al consumidor, región Occidente",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Derechos del consumidor",
+    "Coordinación"
+   ],
+   "razon": "Coordina los centros de La Paz, El Alto, Oruro y Potosí.",
+   "requisito": "Técnico superior o egresado en Derecho, ciencias económicas o afines; 2 años de experiencia general y 1 específica, con certificados. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/582",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/582/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/582/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-576-2026-12",
+   "titulo": "Técnico de seguimiento de proyectos de agua I",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Seguimiento",
+    "Agua"
+   ],
+   "razon": "Hace seguimiento y monitoreo de proyectos públicos.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Prefieren ingeniería civil o ambiental. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/576",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/576/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/576/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-577-2026-12",
+   "titulo": "Técnico de seguimiento de proyectos de agua II",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Seguimiento",
+    "Agua"
+   ],
+   "razon": "Hace seguimiento y monitoreo de proyectos públicos.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Prefieren ingeniería civil o ambiental. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/577",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/577/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/577/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-570-2026-12",
+   "titulo": "Técnico de gestión de financiamiento",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno",
+    "proyectos",
+    "internacional"
+   ],
+   "temas": [
+    "Financiamiento externo",
+    "Proyectos"
+   ],
+   "razon": "Apoya la búsqueda de fondos ante organismos multilaterales.",
+   "requisito": "No exige título. Suman cursos de formulación y evaluación de proyectos. Revisa en la ficha la experiencia pedida. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/570",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/570/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/570/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-571-2026-12",
+   "titulo": "Técnico en activos fijos VI",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Control de bienes"
+   ],
+   "razon": "Controla y registra los bienes del Ministerio.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman Administración, Contaduría o Economía. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/571",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/571/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/571/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "mpsmaya-556-2026-12",
+   "titulo": "Técnico de apoyo al control y fiscalización",
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Fiscalización",
+    "Hoja de coca"
+   ],
+   "razon": "Apoya el control de la comercialización de la hoja de coca.",
+   "requisito": "No exige título. 1 año de experiencia general y 6 meses específica, con certificados de trabajo. Suman estudios administrativos o contables. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/556",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/556/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/556/postular"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz y El Alto",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "vision-mundial-youth-ready-lp-2026-12",
+   "titulo": "Técnico gestor de empleo para jóvenes",
+   "organizacion": "Visión Mundial Bolivia",
+   "areas": [
+    "proyectos",
+    "liderazgo"
+   ],
+   "temas": [
+    "Juventud",
+    "Proyectos sociales"
+   ],
+   "razon": "Es un proyecto social con jóvenes en La Paz y El Alto.",
+   "requisito": "De preferencia licenciatura en Derecho, Trabajo Social, Administración o afines; 4 años de experiencia general y 3 en proyectos sociales o empleo; Excel; certificados de antecedentes y de no violencia.",
+   "url": "https://wvibolivia.evaluar.com/trabajo/tecnico-gestor-de-oportunidades-laborales-para-jovenes-youth-ready/"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "No informado",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "bdp-auxiliar-asistente-operador-2027",
+   "titulo": "Auxiliar, asistente u operador 2027",
+   "organizacion": "Banco de Desarrollo Productivo",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Banca pública",
+    "Apoyo administrativo"
+   ],
+   "razon": "Acepta egresados y da experiencia en un banco del Estado.",
+   "requisito": "Técnico superior, egresado o licenciado en ramas afines al puesto; 1 año de experiencia general y 6 meses específica; Office y normas del sistema financiero.",
+   "url": "https://bdp.evaluar.com/trabajo/auxiliar-asistente-operador-2027/"
+  },
+  {
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-06",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T15:52:52.000Z",
+   "verificado": "2026-12-28T15:52:52.000Z",
+   "id": "bcp-banco-talento-promotores-lp-ene-2027",
+   "titulo": "Banco de talento para cajeros y ejecutivos",
+   "organizacion": "BCP Bolivia",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Banca",
+    "Atención al cliente"
+   ],
+   "razon": "La experiencia en atención o ventas es deseable, no obligatoria, para el puesto de caja.",
+   "requisito": "Formación en Administración, Economía, Finanzas, Ingeniería Comercial o afines; Office y Excel; completar todas las evaluaciones en línea.",
+   "url": "https://bcpbolivia.evaluarjobs.com/trabajo/banco-de-talento-de-promotores-y-ejecutivos/"
+  },
+  {
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T19:33:02.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
+   "id": "mpsmaya-604-2026-12",
+   "titulo": "Auxiliar en almacenes",
+   "areas": [
+    "gobierno",
+    "puente"
+   ],
+   "temas": [
+    "Almacenes",
+    "Inventarios"
+   ],
+   "razon": "Puesto permanente para entrar al sector público sin experiencia previa.",
+   "requisito": "No exige título ni experiencia. Basta el CV en PDF y un correo propio; los respaldos son opcionales. Se postula en línea.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/604",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/604/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/604/postular"
+  },
+  {
+   "organizacion": "Ministerio de Producción Sostenible, Medio Ambiente y Agua",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratuito",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T19:33:02.000Z",
+   "verificado": "2026-12-28T19:33:02.000Z",
+   "id": "mpsmaya-603-2026-12",
+   "titulo": "Profesional de contrataciones V",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Contrataciones públicas",
+    "Gestión pública"
+   ],
+   "razon": "Une derecho y gestión pública: llevar procesos de contratación del Estado.",
+   "requisito": "Bachiller y técnico superior o egreso en Ciencias Jurídicas, Económicas o afines; 2 años de experiencia general y 1 específica. CV y respaldos en PDF. La licenciatura en Derecho es deseable.",
+   "url": "https://trabajo.produccion.gob.bo/convocatorias/603",
+   "bases": "https://trabajo.produccion.gob.bo/convocatorias/603/bases",
+   "postular": "https://trabajo.produccion.gob.bo/convocatorias/603/postular"
   }
  ]
 }
