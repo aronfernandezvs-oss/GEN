@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-28T06:42:55.000Z",
+ "revisado": "2026-12-28T07:20:29.000Z",
  "oportunidades": [
   {
    "id": "posterity-intern-investigacion-america-sur",
@@ -19588,6 +19588,700 @@
    "afinidad": 5,
    "alta": "2026-12-28T06:42:54.000Z",
    "verificado": "2026-12-28T06:42:54.000Z"
+  },
+  {
+   "id": "catedra-pasantia-derecho-lapaz",
+   "titulo": "Pasantía en derecho y justicia",
+   "organizacion": "Fundación Cátedra",
+   "tipo": "Pasantía",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "derecho",
+    "gobierno"
+   ],
+   "temas": [
+    "Derecho",
+    "Conciliación",
+    "Investigación"
+   ],
+   "razon": "Acepta estudiantes y egresados. Puedes elegir conciliación, derechos humanos, investigación jurídica o comunicación.",
+   "requisito": "Llenar el formulario con un resumen de estudios y experiencia. La página no indica horario, duración ni pago.",
+   "url": "https://www.fundacioncatedra.org/participa/pasantias",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z"
+  },
+  {
+   "id": "extern-natgeo-tnc-conservacion-2027",
+   "titulo": "Pasantía remota en conservación marina y comunidades",
+   "organizacion": "National Geographic Society y The Nature Conservancy",
+   "tipo": "Pasantía",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-24",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "proyectos",
+    "internacional"
+   ],
+   "temas": [
+    "Medio ambiente",
+    "Comunidades"
+   ],
+   "razon": "Es remota, dura 8 semanas con unas 10 horas por semana y paga 500 dólares al terminar.",
+   "requisito": "Tener de 18 a 25 años. No pide experiencia. Empieza el 8 de febrero.",
+   "url": "https://apply.extern.com/520",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z",
+   "remuneracion": "500 dólares al terminar"
+  },
+  {
+   "id": "lounge-vip-multitareas-ene-2027",
+   "titulo": "Personal multitareas en sala VIP",
+   "organizacion": "The Lounge VIP",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-16",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Atención al cliente",
+    "Turismo"
+   ],
+   "razon": "Publica el sueldo y no pide título.",
+   "requisito": "Experiencia en atención, turismo u hotelería y horarios rotativos, también de noche. Inglés medio deseable.",
+   "url": "https://www.trabajopolis.bo/trabajo/1240686/personal-multitareas-turismo",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z",
+   "remuneracion": "Bs 3.300 al mes"
+  },
+  {
+   "id": "icma-beca-mercados-financieros-2027",
+   "titulo": "Beca para estudiar mercados financieros",
+   "organizacion": "ICMA, asociación internacional de mercados de capitales",
+   "tipo": "Beca",
+   "lugar": "América Latina",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-15",
+   "cierreExacto": null,
+   "costo": "Cubre el curso y el examen",
+   "areas": [
+    "puente",
+    "internacional"
+   ],
+   "temas": [
+    "Finanzas",
+    "Banca"
+   ],
+   "razon": "No exige título y dura 12 meses en línea. Da base en finanzas para trabajar en bancos.",
+   "requisito": "Tener de 19 a 30 años y dominar el inglés. Formulario, carta de 500 palabras, CV, notas y dos cartas de recomendación.",
+   "url": "https://www.icmagroup.org/executive-education/2027-scholarship-programme/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z"
+  },
+  {
+   "id": "dei-advocates-fellowship-2027",
+   "titulo": "Formación en inclusión y equidad: DEI Advocates 2027",
+   "organizacion": "Teach For All",
+   "tipo": "Curso",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-12",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "liderazgo",
+    "internacional"
+   ],
+   "temas": [
+    "Inclusión",
+    "Liderazgo"
+   ],
+   "razon": "Son unas 31 horas por Zoom con personas de varios países, del 23 de marzo al 29 de junio.",
+   "requisito": "Experiencia previa en temas de inclusión o equidad. Las sesiones son en inglés; al postular puedes pedir interpretación al español.",
+   "url": "https://www.tfaforms.com/5238543",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z"
+  },
+  {
+   "id": "amnistia-espacio-civico-protesta-latam",
+   "titulo": "Amenazas al espacio cívico y al derecho a la protesta en América Latina",
+   "organizacion": "Amnistía Internacional",
+   "tipo": "Curso",
+   "lugar": "América Latina",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "liderazgo"
+   ],
+   "temas": [
+    "Participación ciudadana",
+    "Derechos humanos"
+   ],
+   "razon": "Trata política actual de la región, dura 3 horas y permite obtener certificado.",
+   "requisito": "Crear una cuenta. Está abierto a cualquier persona.",
+   "url": "https://academy.amnesty.org/learn/courses/454/amenazas-al-espacio-civico-y-el-derecho-a-la-protesta-en-america-latina",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z"
+  },
+  {
+   "id": "enap-politicas-publicas-gobierno-local",
+   "titulo": "Políticas públicas y gobierno local",
+   "organizacion": "Escuela Virtual de Gobierno de Brasil, Enap",
+   "tipo": "Curso",
+   "lugar": "Brasil",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Municipios",
+    "Políticas públicas"
+   ],
+   "razon": "Enseña cómo se planifica y participa en un municipio. Son 40 horas con certificado.",
+   "requisito": "Está en portugués. Confirma al crear la cuenta si aceptan un documento extranjero.",
+   "url": "https://www.escolavirtual.gov.br/curso/124",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:11:55.000Z",
+   "verificado": "2026-12-28T07:11:55.000Z"
+  },
+  {
+   "id": "corte-ecuador-precedente",
+   "titulo": "El precedente: cómo leer sentencias constitucionales",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Derecho constitucional",
+    "Sentencias"
+   ],
+   "razon": "Enseña a leer una sentencia e identificar qué regla deja para otros casos. Certificado de 30 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=49",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-libertad-expresion",
+   "titulo": "Libertad de pensamiento y expresión",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "comunicacion"
+   ],
+   "temas": [
+    "Libertad de expresión",
+    "Derechos humanos"
+   ],
+   "razon": "Explica los límites y la protección de la expresión en una democracia. Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=47",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-derechos-naturaleza",
+   "titulo": "Derechos de la naturaleza en la justicia constitucional",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Medio ambiente",
+    "Derecho constitucional"
+   ],
+   "razon": "Muestra cómo los tribunales protegen ríos, bosques y territorios. Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=58",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-movilidad-humana",
+   "titulo": "Derechos de las personas migrantes: herramientas y estándares",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "internacional"
+   ],
+   "temas": [
+    "Migración",
+    "Derechos humanos"
+   ],
+   "razon": "Reúne criterios para defender derechos de migrantes y refugiados. Certificado de 30 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=3",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-expulsiones-colectivas",
+   "titulo": "Prohibición de expulsar migrantes de forma colectiva",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "internacional"
+   ],
+   "temas": [
+    "Migración",
+    "Debido proceso"
+   ],
+   "razon": "Estudia un caso concreto de migración y debido proceso. Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=22",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-habeas-corpus",
+   "titulo": "Hábeas corpus en casos de movilidad humana",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Garantías constitucionales",
+    "Migración"
+   ],
+   "razon": "Explica cómo se usa esta garantía para proteger la libertad. Certificado de 30 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=34",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-justicia-juvenil",
+   "titulo": "Justicia juvenil: criterios de la Corte Constitucional",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Justicia juvenil",
+    "Derechos humanos"
+   ],
+   "razon": "Resume cómo debe tratar la justicia a adolescentes. Certificado de 30 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=13",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-libertad-religion",
+   "titulo": "Libertad de religión y culto",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Libertades",
+    "Derecho constitucional"
+   ],
+   "razon": "Revisa sentencias sobre creencias, Estado laico y no discriminación. Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=52",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-habeas-data",
+   "titulo": "Hábeas data: proteger la intimidad en internet",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Protección de datos",
+    "Garantías constitucionales"
+   ],
+   "razon": "Enseña la acción que frena la difusión de imágenes íntimas. Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=19",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "corte-ecuador-interes-superior-ninez",
+   "titulo": "Interés superior de niñas, niños y adolescentes",
+   "organizacion": "Corte Constitucional del Ecuador",
+   "tipo": "Curso",
+   "lugar": "Ecuador",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Niñez",
+    "Derechos humanos"
+   ],
+   "razon": "Explica cómo aplicar este principio en decisiones públicas y judiciales. Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en el campus. La página no aclara si aceptan personas de otros países: confírmalo al registrarte.",
+   "url": "https://campus.corteconstitucional.gob.ec/moodle/course/view.php?id=35",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "cepal-gobernanza-anticipatoria-legislativa",
+   "titulo": "Gobernanza anticipatoria y prospectiva legislativa",
+   "organizacion": "CEPAL",
+   "tipo": "Curso",
+   "lugar": "América Latina",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno",
+    "liderazgo"
+   ],
+   "temas": [
+    "Parlamento",
+    "Prospectiva",
+    "Leyes"
+   ],
+   "razon": "Pensado para parlamentos y abierto a cualquier persona. Dura unas tres semanas a ritmo propio.",
+   "requisito": "Crear una cuenta en la plataforma AGORA. No indica si entregan certificado.",
+   "url": "https://agora.cepal.org/course/view.php?id=12",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "tepjf-maestria-derechos-politicos-2027",
+   "titulo": "Maestría gratuita en Derechos Humanos y derechos político-electorales",
+   "organizacion": "Escuela Judicial Electoral de México",
+   "tipo": "Admisión",
+   "lugar": "México",
+   "modalidad": "Virtual",
+   "estado": "Próxima",
+   "cierre": "2027-01-22",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "gobierno"
+   ],
+   "temas": [
+    "Maestría",
+    "Elecciones",
+    "Derechos humanos"
+   ],
+   "razon": "Es a distancia y tiene 500 cupos.",
+   "requisito": "El registro abre el 20 de enero y cierra el 22 de enero de 2027 al mediodía. Revisa en la convocatoria si exigen título y si aceptan extranjeros.",
+   "url": "https://x.com/TEPJF_EJE",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z",
+   "apertura": "2027-01-20"
+  },
+  {
+   "id": "unam-conversaciones-democracias-2027",
+   "titulo": "Diálogos sobre la segunda vuelta y la democracia en América Latina",
+   "organizacion": "Instituto de Investigaciones Jurídicas, UNAM",
+   "tipo": "Evento",
+   "lugar": "México",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-03-10",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Elecciones",
+    "Democracia",
+    "Sistemas políticos"
+   ],
+   "razon": "Especialistas comparan cómo funciona la segunda vuelta en la región. Quedan sesiones el 17 de febrero y el 10 de marzo.",
+   "requisito": "Registrarse en la página. Se transmite por Zoom y YouTube, de 10:00 a 12:00 de Ciudad de México. No indica si dan constancia.",
+   "url": "https://www.juridicas.unam.mx/actividades-academicas/4388-seminario-permanente-estado-de-derecho-democracias-y-derechos-humanos",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "celarg-impensar-derechos-humanos-2027",
+   "titulo": "Seminario Impensar los derechos humanos",
+   "organizacion": "CELARG",
+   "tipo": "Evento",
+   "lugar": "Venezuela",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-18",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "internacional"
+   ],
+   "temas": [
+    "Derechos humanos",
+    "Pensamiento latinoamericano"
+   ],
+   "razon": "Mirada crítica a los derechos humanos desde América Latina. Quedan sesiones el 11 y el 18 de enero.",
+   "requisito": "Inscribirse con el código QR del afiche. La opción virtual es para quienes viven fuera de Caracas.",
+   "url": "https://www.clacso.org/actividad/seminario-impensar-los-derechos-humanos/2027-01-11/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "frigorifico-dc-secretario-ene-2027",
+   "titulo": "Secretario o secretaria",
+   "organizacion": "Frigorífico DC",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-11",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Administración",
+    "Atención al cliente"
+   ],
+   "razon": "Pide un año de experiencia y manejo de computadora. El sueldo se conversa.",
+   "requisito": "Un año de experiencia, ventas y atención al cliente, y estudios en Administración, Marketing o Contabilidad.",
+   "url": "https://www.trabajopolis.bo/trabajo/1241463/secretario",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "bm-outsourcing-recepcionista-ene-2027",
+   "titulo": "Recepcionista",
+   "organizacion": "BM Outsourcing",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-14",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Administración",
+    "Atención al cliente"
+   ],
+   "razon": "Es un puesto de oficina en La Paz.",
+   "requisito": "Técnico superior en secretariado o afín, tres años de experiencia, Office e inglés intermedio.",
+   "url": "https://www.trabajopolis.bo/trabajo/1241745/recepcionista",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "mayoreo-pasante-rrhh-ene-2027",
+   "titulo": "Pasante de Administración y Recursos Humanos",
+   "organizacion": "Mayoreo y Distribución",
+   "tipo": "Pasantía",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-16",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Recursos humanos",
+    "Administración"
+   ],
+   "razon": "Práctica de oficina para estudiantes.",
+   "requisito": "Estudiar Administración, Ingeniería Comercial o afín y llevar carta de la universidad. No es pagada.",
+   "url": "https://www.trabajopolis.bo/trabajo/1241825/pasante-de-administracion-y-recursos-humanos",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "promotora-eventos-cajero-el-alto-ene-2027",
+   "titulo": "Cajero o cajera",
+   "organizacion": "Promotora de Eventos",
+   "tipo": "Empleo",
+   "lugar": "El Alto, La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-03",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Caja",
+    "Atención al cliente"
+   ],
+   "razon": "Queda en El Alto, de 14:00 a 22:00.",
+   "requisito": "Formación en Administración o Contaduría y un año de experiencia en caja.",
+   "url": "https://www.trabajopolis.bo/trabajo/1241351/cajero",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:20:29.000Z",
+   "verificado": "2026-12-28T07:20:29.000Z"
   }
  ]
 }

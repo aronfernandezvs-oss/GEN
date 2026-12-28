@@ -444,6 +444,7 @@
     node.dataset.type = isConsultancy(item) ? "Consultoría" : item.tipo;
     const cover = element("header",null,"opportunity-cover");
     const coverTitle = element("span",node.dataset.type,"cover-type");
+    coverTitle.dataset.seccion = sectorOf(item);
     const body = element("div",null,"opportunity-body");
     const labels = element("div",null,"badges");
     const days = deadline(item);
@@ -527,7 +528,7 @@
 
   const sectorButtons = [...document.querySelectorAll("[data-sector]")];
   const panel = byId("panel");
-  const radarParts = ["radar-stage","location-controls","sector-controls"].map(byId);
+  const radarParts = [byId("inicio")];
   const locationMenu = byId("ubicacion");
   const topicMenu = byId("temas");
   const departmentNames = {
@@ -579,7 +580,12 @@
     if (selection === "todas") return true;
     const departments = departmentsFor(item);
     if (Object.hasOwn(departmentNames,selection)) {
-      return departments.includes(selection) || isNational(item);
+      // Entra lo del departamento y todo lo que se puede hacer desde ahí: virtual, nacional o internacional.
+      if (departments.includes(selection)) return true;
+      const virtual = ["virtual","hibrida"].includes(modalityFor(item)) || /\b(?:en linea|virtual|remot[oa])\b/.test(fold(item.lugar));
+      if (departments.length) return virtual;
+      if (!["Empleo","Consultoría","Pasantía"].includes(item.tipo)) return true;
+      return virtual || /\bbolivia\b/.test(fold(item.lugar));
     }
     const place = fold(item.lugar);
     const inBolivia = isNational(item) || item.alcance === "bolivia" ||
@@ -653,7 +659,8 @@
     const locationName = locationNames[currentLocation];
     byId("ubicacion-activa").textContent = locationName;
     for (const [key,button] of locationButtons) button.setAttribute("aria-pressed",String(key === currentLocation));
-    byId("perfil-activo").textContent = applicantProfiles[currentApplicantProfile] || "";
+    byId("perfil-activo").textContent = applicantProfiles[currentApplicantProfile] || "Cualquiera";
+    byId("ubicacion-activa").closest("summary").toggleAttribute("data-active",currentLocation !== defaultLocation);
     for (const [key,button] of applicantButtons) button.setAttribute("aria-pressed",String(key === currentApplicantProfile));
     applicantMenu.closest("details").querySelector("summary").toggleAttribute("data-active",Boolean(currentApplicantProfile));
     byId("abrir-top").href = routeWithLocation("top");
@@ -665,7 +672,7 @@
     for (const [key,button] of buttons) {
       button.setAttribute("aria-pressed",String(key ? selected.has(key) : !selected.size));
     }
-    const caption = selected.size > 1 ? selected.size + " " + plural : names[[...selected][0]] || "";
+    const caption = selected.size > 1 ? selected.size + " " + plural : names[[...selected][0]] || (plural === "temas" ? "Todas" : "Cualquiera");
     byId(captionId).textContent = caption;
     menu.closest("details").querySelector("summary").toggleAttribute("data-active",selected.size > 0);
   }
@@ -724,55 +731,6 @@
     active.querySelector("summary").focus();
   });
 
-  const dial = byId("dial-selector");
-  let dialIndex = 0;
-  let dialTurn = 0;
-  let swipeStart;
-  let lastSwipe = -Infinity;
-  function moveDial(step) {
-    const previous = sectorButtons[dialIndex];
-    const hadFocus = document.activeElement === previous;
-    dialIndex = (dialIndex + step + sectorButtons.length) % sectorButtons.length;
-    dialTurn += step * 360 / sectorButtons.length;
-    dial.style.setProperty("--dial-turn",dialTurn + "deg");
-    dial.dataset.direction = step > 0 ? "next" : "prev";
-    previous.hidden = true;
-    const current = sectorButtons[dialIndex];
-    current.hidden = false;
-    byId("dial-position").textContent = (dialIndex + 1) + " / " + sectorButtons.length;
-    if (hadFocus) current.focus({preventScroll:true});
-    else byId("dial-announcement").textContent = current.querySelector(".sector-name").textContent + ". " + (current.getAttribute("aria-description") || "");
-  }
-
-  byId("dial-prev").onclick = () => moveDial(-1);
-  byId("dial-next").onclick = () => moveDial(1);
-  dial.addEventListener("keydown",event => {
-    if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
-    event.preventDefault();
-    moveDial(event.key === "ArrowRight" ? 1 : -1);
-  });
-  dial.addEventListener("pointerdown",event => {
-    if (!event.isPrimary || event.button !== 0 || event.target.closest(".dial-arrow")) return;
-    swipeStart = {id:event.pointerId,x:event.clientX,y:event.clientY};
-  });
-  window.addEventListener("pointercancel",event => {
-    if (swipeStart?.id === event.pointerId) swipeStart = null;
-  });
-  window.addEventListener("pointerup",event => {
-    if (swipeStart?.id !== event.pointerId) return;
-    const x = event.clientX - swipeStart.x;
-    const y = event.clientY - swipeStart.y;
-    swipeStart = null;
-    if (Math.abs(x) < 34 || Math.abs(x) < 1.25 * Math.abs(y)) return;
-    lastSwipe = performance.now();
-    moveDial(x < 0 ? 1 : -1);
-  });
-  dial.addEventListener("click",event => {
-    if (!event.detail || performance.now() - lastSwipe > 400) return;
-    event.preventDefault();
-    event.stopPropagation();
-  },true);
-
   for (const button of sectorButtons) {
     const type = button.dataset.sector;
     const route = Object.keys(routes).find(key => routes[key] === type);
@@ -782,12 +740,37 @@
   function drawSectors() {
     const available = items.filter(matchesFilters);
     for (const button of sectorButtons) {
-      const type = button.dataset.sector;
-      const count = available.filter(item => belongsTo(item,type)).length;
-      const label = count + (count === 1 ? " oportunidad" : " oportunidades");
-      button.querySelector(".sector-count").textContent = label;
-      button.setAttribute("aria-description",label);
+      const count = available.filter(item => belongsTo(item,button.dataset.sector)).length;
+      button.querySelector(".sector-count").textContent = items.length ? String(count) : "–";
+      button.toggleAttribute("data-vacio",!count);
     }
+    onlyTop = true;
+    const best = recommended(available.filter(item => inProfileArea(item))).slice(0,8);
+    onlyTop = false;
+    byId("mejores").replaceChildren(...(best.length ? best.map(bestRow) : items.length ?
+      [element("p","No hay opciones con estos filtros. Prueba cambiando alguno.","empty")] : []));
+  }
+
+  const monthName = new Intl.DateTimeFormat("es-BO",{month:"short",timeZone:"America/La_Paz"});
+  let openCard = "";
+  const sectorOf = item => sectorButtons.map(button => button.dataset.sector).find(type => belongsTo(item,type)) || "";
+  function bestRow(item) {
+    const node = element("button",null,"fila");
+    node.type = "button";
+    const days = deadline(item);
+    const urgent = status(item) === "Abierta" && days >= 0 && days <= 7 && !item.fechaTipo;
+    const when = element("span",null,"fecha" + (urgent ? " ya" : ""));
+    if (item.cierre) when.append(element("b",String(Number(item.cierre.slice(8)))),document.createTextNode(
+      !urgent ? monthName.format(new Date(item.cierre + "T12:00:00-04:00")).replace(".","") : days === 0 ? "hoy" : days === 1 ? "mañana" : "en " + days + " días"));
+    else when.textContent = status(item) === "Permanente" ? "Siempre abierta" : "Sin fecha";
+    const text = element("span");
+    const ribbon = element("small",isConsultancy(item) ? "Consultoría" : item.tipo,"cinta");
+    ribbon.dataset.seccion = sectorOf(item);
+    text.append(element("strong",item.titulo),element("small",item.organizacion),element("small",item.destino || item.lugar));
+    text.append(ribbon);
+    node.append(when,text);
+    node.onclick = () => { openCard = "oportunidad-" + item.id; location.hash = routeWithLocation("top"); };
+    return node;
   }
 
   let kasOpen = false;
@@ -809,38 +792,9 @@
     return details;
   }
 
-  function draw() {
-    const savedCount = Object.keys(tracked).length;
-    const savedLink = byId("abrir-guardadas");
-    savedLink.hidden = !savedCount;
-    if (savedCount) savedLink.textContent = "Convocatorias guardadas (" + savedCount + ")";
-    if (onlySaved && !savedCount) {
-      location.replace(routeWithLocation("radar"));
-      return;
-    }
-    if (panel.hidden) {
-      drawSectors();
-      return;
-    }
-    const button = sectorButtons.find(button => button.dataset.sector === category);
-    const categoryLabel = button?.querySelector(".sector-name").textContent;
-    byId("panel-titulo").textContent = onlySaved ? "Convocatorias guardadas" : onlyTop ? "Para ti" : categoryLabel || "Oportunidades";
-
-    const candidates = onlySaved
-      ? Object.entries(tracked).map(([id,record]) => items.find(item => item.id === id) || record.item).filter(Boolean)
-      : items;
-    const filtered = candidates.filter(item => {
-      const alias = /konrad.adenauer/i.test(item.organizacion) ? "KAS" : "";
-      const eligible = onlySaved || matchesFilters(item) && (!onlyTop ||
-        ["Abierta","Permanente"].includes(status(item)) && inProfileArea(item));
-      return belongsTo(item,category) && eligible &&
-        matches(search,[item.titulo,item.organizacion,item.tipo,item.razon,item.lugar,item.temas?.join(" "),alias,
-          item.requisito,item.elegibilidad,item.modalidad,item.destino,item.duracion,item.inscripcion,politicalFocus(item),
-          paidWork(item) ? "remunerado remunerada" : "",termsFor(item).fee,
-          freeCourse(item) ? "gratis gratuito gratuita" : "",areaGroupsFor(item).map(key => groupedTopics[key]).join(" ")]);
-    });
+  function recommended(list) {
     const selectedDepartment = Object.hasOwn(departmentNames,currentLocation) ? currentLocation : null;
-    filtered.sort((a,b) => {
+    return list.sort((a,b) => {
       const closed = Number(status(a) === "Cerrada") - Number(status(b) === "Cerrada");
       if (closed) return closed;
       if (onlyTop || ["Curso","Beca","Eventos y concursos"].includes(category)) {
@@ -867,6 +821,35 @@
       }
       return score(b)-score(a) || deadline(a)-deadline(b) || a.titulo.localeCompare(b.titulo,"es");
     });
+  }
+
+  function draw() {
+    const savedCount = Object.keys(tracked).length;
+    const savedLink = byId("abrir-guardadas");
+    savedLink.textContent = "Convocatorias guardadas (" + savedCount + ")";
+    if (panel.hidden) {
+      drawSectors();
+      return;
+    }
+    const button = sectorButtons.find(button => button.dataset.sector === category);
+    const categoryLabel = button?.querySelector(".sector-name").textContent;
+    byId("panel-titulo").textContent = onlySaved ? "Convocatorias guardadas" : onlyTop ? "Para ti" : categoryLabel || "Oportunidades";
+
+    const candidates = onlySaved
+      ? Object.entries(tracked).map(([id,record]) => items.find(item => item.id === id) || record.item).filter(Boolean)
+      : items;
+    const filtered = candidates.filter(item => {
+      const alias = /konrad.adenauer/i.test(item.organizacion) ? "KAS" : "";
+      const eligible = onlySaved || matchesFilters(item) && (!onlyTop ||
+        ["Abierta","Permanente"].includes(status(item)) && inProfileArea(item));
+      return belongsTo(item,category) && eligible &&
+        matches(search,[item.titulo,item.organizacion,item.tipo,item.razon,item.lugar,item.temas?.join(" "),alias,
+          item.requisito,item.elegibilidad,item.modalidad,item.destino,item.duracion,item.inscripcion,politicalFocus(item),
+          paidWork(item) ? "remunerado remunerada" : "",termsFor(item).fee,
+          freeCourse(item) ? "gratis gratuito gratuita" : "",areaGroupsFor(item).map(key => groupedTopics[key]).join(" ")]);
+    });
+    const selectedDepartment = Object.hasOwn(departmentNames,currentLocation) ? currentLocation : null;
+    recommended(filtered);
     const results = [];
     if (category === "Eventos y concursos" && !search && (!selectedTopics.size || selectedTopics.has("politica"))) {
       const agendas = element("details",null,"civic-agenda");
@@ -897,11 +880,7 @@
     const showKas = !onlySaved && (category === "Todas" || category === "Pasantía") &&
       /\bkas\b|konrad|adenauer/.test(fold(search));
     if (showKas) results.push(kasCard());
-    const region = currentLocation;
-    const localCount = Object.hasOwn(departmentNames,region) ? filtered.filter(item => departmentsFor(item).includes(region)).length : null;
-    const totals = localCount === null ? (filtered.length === 1 ? "1 oportunidad" : filtered.length + " oportunidades") :
-      localCount + (localCount === 1 ? " local" : " locales") + " · " +
-      (filtered.length - localCount) + (filtered.length - localCount === 1 ? " nacional" : " nacionales");
+    const totals = filtered.length === 1 ? "1 oportunidad" : filtered.length + " oportunidades";
     const scope = locationNames[currentLocation];
     const condition = [...selectedModalities].map(modality => modalityNames[modality]).join(", ");
     const topicNames = [...selectedTopics].map(topic => groupedTopics[topic]).join(", ");
@@ -909,7 +888,7 @@
       [scope,totals,applicantProfiles[currentApplicantProfile],condition,topicNames,showKas && "Ficha de la institución"];
     byId("panel-meta").replaceChildren(...meta.filter(Boolean).map(value => element("span",value,"panel-chip")));
     byId("resultados").replaceChildren(...(results.length ? results :
-      [element("p",search ? "Sin coincidencias. Prueba otra palabra o borra la búsqueda." : "No hay oportunidades para esta selección. Puedes cambiar los filtros desde el radar.","empty")]));
+      [element("p",onlySaved && !savedCount ? "Todavía no guardaste ninguna convocatoria." : search ? "Sin coincidencias. Prueba otra palabra o borra la búsqueda." : "No hay oportunidades para esta selección. Puedes cambiar los filtros desde el inicio.","empty")]));
   }
 
   function renderRoute(shouldFocus = false) {
@@ -945,9 +924,11 @@
     if (route === "kas") kasOpen = true;
     panel.hidden = category === "Todas" && !search && !onlySaved && !onlyTop;
     for (const part of radarParts) part.hidden = !panel.hidden;
+    byId("nombre").hidden = panel.hidden;
+    panel.querySelector(".panel-head").dataset.seccion = category;
     for (const picker of pickers) picker.open = false;
     byId("volver-radar").href = routeWithLocation("radar");
-    byId("abrir-guardadas").href = routeWithLocation("seguimiento");
+      byId("abrir-guardadas").href = routeWithLocation("seguimiento");
     byId("abrir-top").setAttribute("aria-current",onlyTop ? "page" : "false");
     byId("abrir-guardadas").setAttribute("aria-current",onlySaved ? "page" : "false");
     draw();
@@ -955,6 +936,9 @@
     if (shouldFocus) {
       window.scrollTo(0,0);
       (panel.hidden ? locationMenu.closest("details").querySelector("summary") : byId("panel-titulo")).focus({preventScroll:true});
+      const target = openCard && byId(openCard);
+      openCard = "";
+      if (target) target.scrollIntoView({block:"start"});
     }
   }
   async function update() {
