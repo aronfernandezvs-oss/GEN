@@ -738,6 +738,9 @@
   }
 
   function drawSectors() {
+    const open = items.filter(item => isOpen(item) && publicAccess(item));
+    globalThis.radarMapa?.(Object.fromEntries(Object.keys(departmentNames).map(key =>
+      [key,open.filter(item => departmentsFor(item).includes(key)).length])));
     const available = items.filter(matchesFilters);
     for (const button of sectorButtons) {
       const count = available.filter(item => belongsTo(item,button.dataset.sector)).length;

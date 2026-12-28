@@ -22,11 +22,9 @@ h1, h2, h3, p { margin: 0 }
 
 
 /* Entrada */
-.portada { position: relative; isolation: isolate; display: grid; grid-template-rows: 1fr auto auto; min-height: min(100svh, 820px); background: #1b0c14 }
-.portada picture { display: contents }
-.paisaje { grid-area: 1 / 1; z-index: -1; display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: 50% 0; contain: size }
-.centro { grid-area: 1 / 1; display: grid; justify-items: center; align-content: center; gap: clamp(22px, 4vh, 36px); padding: 72px 16px 96px; text-align: center }
-.portada h1 { max-width: 11em; font: 760 clamp(2.4rem, 6.2vw, 4.75rem)/1 var(--display); letter-spacing: -.04em; text-shadow: 0 2px 18px #000000b3 }
+.portada { display: grid; grid-template-rows: 1fr auto auto; min-height: min(100svh, 860px); background: radial-gradient(60% 75% at 74% 36%, #6d1739, #1b0c14 78%) #1b0c14 }
+.centro { display: grid; justify-items: start; align-content: center; gap: clamp(24px, 4.5vh, 40px); padding: 48px 46vw 48px max(5vw, 16px); background: var(--mapa, none) calc(100% - 7vw) 50% / auto min(100% - 32px, 48vw) no-repeat }
+.portada h1 { font: 760 clamp(2.35rem, 5.3vw, 5rem)/.98 var(--display); letter-spacing: -.045em }
 #abrir-top { display: inline-flex; align-items: center; min-height: 54px; padding: 0 38px; border-radius: 7px; background: var(--orange); color: #fff; font-size: 1.15rem; font-weight: 700; text-decoration: none }
 #abrir-top:hover { background: var(--orange-hover) }
 .filtros { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); background: #fff; color: #1b1b1d; text-align: left }
@@ -345,9 +343,11 @@ h1, h2, h3, p { margin: 0 }
   .radar-options:nth-child(even) .filter-menu { left: auto; right: 0 }
   .categorias { grid-template-columns: repeat(4, minmax(0, 1fr)) }
   #mejores { grid-template-columns: minmax(0, 1fr) }
+  .results-page .panel-head { background-size: 0, auto }
+  .portada { background: radial-gradient(90% 45% at 50% 38%, #6d1739, #1b0c14) #1b0c14 }
+  .centro { justify-items: center; align-content: start; gap: 22px; min-height: 580px; padding: 34px 14px; background-position: 50% calc(100% - 16px); background-size: auto 372px; text-align: center }
 }
 @media (max-width: 560px) {
-  .centro { padding: 72px 14px 88px }
   .radar-options summary { min-height: 62px; padding: 8px 30px 8px 16px }
   .radar-options summary::after { right: 14px }
   .filter-label { font-size: .82rem }
@@ -357,9 +357,9 @@ h1, h2, h3, p { margin: 0 }
 }
 
 /* Ambiente de adentro */
-.radar-screen:has(.results-page:not([hidden])) { background: linear-gradient(#1b0c14d9, #1b0c14 620px), url("paisajes/panorama-bolivia.jpg") 50% 0 / max(100%, 900px) auto no-repeat #1b0c14 }
+.radar-screen:has(.results-page:not([hidden])) { background: linear-gradient(#5e1330, #1b0c14 300px) #1b0c14 }
 .results-page { border: 0; background: #f7eff3 }
-.panel-head { position: relative; border: 0; background: linear-gradient(115deg, var(--cat, #961f56) 35%, color-mix(in srgb, var(--cat, #961f56), #1b0c14 55%)) }
+.panel-head { position: relative; border: 0; background: var(--mapa, none) calc(100% - 4vw) 50% / auto 128% no-repeat, linear-gradient(115deg, var(--cat, #961f56) 35%, color-mix(in srgb, var(--cat, #961f56), #1b0c14 55%)) }
 .panel-chip { border: 0; background: #ffffff26; color: #fff }
 .results-group { border-color: #dcb9c9; color: #45102b }
 .card { border-color: #ead5de; box-shadow: 0 1px 2px #45102b14, 0 6px 18px #45102b12 }

@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-28T07:20:29.000Z",
+ "revisado": "2026-12-28T07:41:14.000Z",
  "oportunidades": [
   {
    "id": "posterity-intern-investigacion-america-sur",
@@ -20282,6 +20282,802 @@
    "afinidad": 5,
    "alta": "2026-12-28T07:20:29.000Z",
    "verificado": "2026-12-28T07:20:29.000Z"
+  },
+  {
+   "id": "laccei-pasantias-virtuales-2027",
+   "titulo": "Pasantías virtuales internacionales LACCEI 2027",
+   "organizacion": "LACCEI",
+   "tipo": "Pasantía",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-02-12",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "proyectos",
+    "internacional"
+   ],
+   "temas": [
+    "Investigación",
+    "Experiencia internacional"
+   ],
+   "razon": "Son 10 horas por semana durante 3 o 4 meses desde el 8 de marzo. Hay proyectos en español. No es pagada.",
+   "requisito": "Ser estudiante matriculado y presentar una nota de la universidad y un mentor.",
+   "url": "https://laccei.org/internships/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "mercatus-don-lavoie-2027",
+   "titulo": "Beca Don Lavoie de economía política",
+   "organizacion": "Mercatus Center",
+   "tipo": "Beca",
+   "lugar": "Estados Unidos",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-03-31",
+   "cierreExacto": null,
+   "costo": "Pagan hasta 1.250 USD",
+   "areas": [
+    "gobierno",
+    "liderazgo"
+   ],
+   "temas": [
+    "Economía política",
+    "Lectura y debate"
+   ],
+   "razon": "Es un grupo de lectura en línea para estudiantes de cualquier universidad y país.",
+   "requisito": "Se hace en inglés. Revisa en la página qué nivel de estudios piden.",
+   "url": "https://www.mercatus.org/students/don-lavoie-fellowship",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "oea-udd-dlab-innovacion-2027",
+   "titulo": "Beca OEA y UDD en innovación",
+   "organizacion": "OEA · Universidad del Desarrollo",
+   "tipo": "Beca",
+   "lugar": "Chile",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-31",
+   "cierreExacto": null,
+   "costo": "Pagas 400 USD de 3.800 USD",
+   "areas": [
+    "proyectos",
+    "internacional"
+   ],
+   "temas": [
+    "Innovación",
+    "Emprendimiento"
+   ],
+   "razon": "La beca cubre 3.400 USD del programa virtual.",
+   "requisito": "El programa es en inglés. Lee en la convocatoria la lista completa de requisitos.",
+   "url": "https://www.oas.org/en/scholarships/PAEC/2026/2026-2027%20OAS%20-%20The%20UDD%20Scholarship%20Program%20Announcement.pdf",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "clacso-cambio-estructural-2027",
+   "titulo": "Fondo para investigar el cambio estructural",
+   "organizacion": "CLACSO",
+   "tipo": "Financiamiento",
+   "lugar": "América Latina",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-29",
+   "cierreExacto": null,
+   "costo": "Financia 5.000 USD",
+   "areas": [
+    "proyectos",
+    "gobierno"
+   ],
+   "temas": [
+    "Investigación social",
+    "Políticas públicas"
+   ],
+   "razon": "Elige tres proyectos de equipos de 3 a 5 personas.",
+   "requisito": "El equipo necesita paridad, alguien con maestría o doctorado y un vínculo con un centro CLACSO. Los investigadores en formación deben tener título o cursar posgrado.",
+   "url": "https://www.clacso.org/que-cambio-estructural/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "clacso-libertad-academica-2027",
+   "titulo": "Fondo para investigar la libertad académica",
+   "organizacion": "CLACSO",
+   "tipo": "Financiamiento",
+   "lugar": "América Latina",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-02-01",
+   "cierreExacto": null,
+   "costo": "Financia 8.500 USD",
+   "areas": [
+    "proyectos",
+    "derecho"
+   ],
+   "temas": [
+    "Investigación comparada",
+    "Universidad"
+   ],
+   "razon": "Apoya hasta ocho equipos de 3 a 6 personas.",
+   "requisito": "Equipo con paridad. Los investigadores en formación deben tener título de grado.",
+   "url": "https://www.clacso.org/fortalecimiento-de-la-investigacion-comparada-2-cohorte/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "revista-juridica-jalisciense-2027",
+   "titulo": "Convocatoria de artículos: Revista Jurídica Jalisciense",
+   "organizacion": "Universidad de Guadalajara",
+   "tipo": "Evento",
+   "lugar": "México",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-29",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Publicar",
+    "Derecho"
+   ],
+   "razon": "Sirve para publicar un artículo académico de derecho.",
+   "requisito": "Enviar un trabajo original con las normas de la revista.",
+   "url": "https://revistajuridicajalisciense.cucsh.udg.mx/index.php/RJJ/announcement/view/3",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "ekeko-desafio-artistico-2027",
+   "titulo": "Desafío artístico nacional del Ekeko 2027",
+   "organizacion": "Estamos Vivos",
+   "tipo": "Concurso",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-12",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "comunicacion"
+   ],
+   "temas": [
+    "Arte",
+    "Cultura boliviana"
+   ],
+   "razon": "Los premios son de Bs 12.000, 6.000 y 3.000.",
+   "requisito": "Tener 18 años o más y llenar el formulario de la convocatoria.",
+   "url": "https://estamosvivos.com.bo/el-ekeko-inspira-un-nuevo-desafio-artistico-nacional/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "sony-world-photography-2027",
+   "titulo": "Sony World Photography Awards 2027",
+   "organizacion": "World Photography Organisation",
+   "tipo": "Concurso",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-12",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "comunicacion"
+   ],
+   "temas": [
+    "Fotografía",
+    "Comunicación visual"
+   ],
+   "razon": "Acepta fotos de personas de cualquier país.",
+   "requisito": "Una foto suelta se envía hasta el 5 de enero; las series, hasta el 12 de enero.",
+   "url": "https://www.worldphoto.org/es",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "egpp-genero-energia-ene-2027",
+   "titulo": "Género y energía",
+   "organizacion": "Escuela de Gestión Pública Plurinacional",
+   "tipo": "Curso",
+   "lugar": "Bolivia",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-13",
+   "cierreExacto": null,
+   "costo": "Bs 200",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Género",
+    "Energía",
+    "Gestión pública"
+   ],
+   "razon": "Dura 60 horas y empieza el 18 de enero.",
+   "requisito": "Inscribirse en la plataforma de la EGPP. Busca el curso por su nombre.",
+   "url": "https://reserva.egpp.gob.bo/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z",
+   "enlaceGeneral": true
+  },
+  {
+   "id": "enap-etica-servicio-publico",
+   "titulo": "Ética y servicio público",
+   "organizacion": "Enap · Escuela Virtual de Gobierno de Brasil",
+   "tipo": "Curso",
+   "lugar": "Brasil",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Ética pública",
+    "Servicio público"
+   ],
+   "razon": "Certificado de 20 horas.",
+   "requisito": "Crear una cuenta en la Escola Virtual. El curso está en portugués.",
+   "url": "https://www.escolavirtual.gov.br/curso/4",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "enap-liderazgo-gestion-equipos",
+   "titulo": "Liderazgo y gestión de equipos en el sector público",
+   "organizacion": "Enap · Escuela Virtual de Gobierno de Brasil",
+   "tipo": "Curso",
+   "lugar": "Brasil",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "liderazgo"
+   ],
+   "temas": [
+    "Liderazgo",
+    "Equipos"
+   ],
+   "razon": "Certificado de 30 horas.",
+   "requisito": "Crear una cuenta en la Escola Virtual. El curso está en portugués.",
+   "url": "https://www.escolavirtual.gov.br/cursos/lideranca-e-gestao-de-equipes",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "enap-innovacion-social",
+   "titulo": "Innovación social para políticas públicas",
+   "organizacion": "Enap · Escuela Virtual de Gobierno de Brasil",
+   "tipo": "Curso",
+   "lugar": "Brasil",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Políticas públicas",
+    "Innovación"
+   ],
+   "razon": "Certificado de 40 horas.",
+   "requisito": "Crear una cuenta en la Escola Virtual. El curso está en portugués.",
+   "url": "https://www.escolavirtual.gov.br/curso/234",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "enap-gobierno-abierto",
+   "titulo": "Gobierno abierto",
+   "organizacion": "Enap · Escuela Virtual de Gobierno de Brasil",
+   "tipo": "Curso",
+   "lugar": "Brasil",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno",
+    "liderazgo"
+   ],
+   "temas": [
+    "Transparencia",
+    "Participación"
+   ],
+   "razon": "Explica transparencia, participación y rendición de cuentas. Entrega certificado.",
+   "requisito": "Crear una cuenta en la Escola Virtual. El curso está en portugués.",
+   "url": "https://www.escolavirtual.gov.br/curso/140",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "amnistia-introduccion-derechos-humanos",
+   "titulo": "Introducción a los derechos humanos",
+   "organizacion": "Amnistía Internacional",
+   "tipo": "Curso",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Derechos humanos"
+   ],
+   "razon": "Está en español, se hace a tu ritmo y entrega certificado.",
+   "requisito": "Crear una cuenta en la academia de Amnistía.",
+   "url": "https://academy.amnesty.org/learn/course/external/view/elearning/116/introduccion-a-los-derechos-humanos",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "amnistia-defensores-derechos-humanos",
+   "titulo": "Defensores y defensoras de los derechos humanos",
+   "organizacion": "Amnistía Internacional",
+   "tipo": "Curso",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho",
+    "liderazgo"
+   ],
+   "temas": [
+    "Derechos humanos",
+    "Activismo"
+   ],
+   "razon": "Muestra cómo trabajan y se protegen quienes defienden derechos. Entrega certificado.",
+   "requisito": "Crear una cuenta en la academia de Amnistía.",
+   "url": "https://academy.amnesty.org/learn/course/external/view/elearning/114/defensores-y-defensoras-de-los-derechos-humanos",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "cglu-finanzas-publicas-locales",
+   "titulo": "Introducción a las finanzas públicas subnacionales",
+   "organizacion": "CGLU",
+   "tipo": "Curso",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno"
+   ],
+   "temas": [
+    "Municipios",
+    "Presupuesto"
+   ],
+   "razon": "Explica con videos cortos cómo se financian municipios y gobiernos regionales. No da certificado.",
+   "requisito": "Solo pide registrarse.",
+   "url": "https://learningwith.uclg.org/p/introduccion-finanzas-subnacionales",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "caf-24-cursos-economia-2026",
+   "titulo": "24 cursos de economía de la CAF",
+   "organizacion": "CAF",
+   "tipo": "Curso",
+   "lugar": "América Latina",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "gobierno",
+    "proyectos"
+   ],
+   "temas": [
+    "Economía",
+    "Desarrollo"
+   ],
+   "razon": "Se hacen a tu ritmo y dan certificado si apruebas. Puedes llevar los que quieras.",
+   "requisito": "Registrarse hasta el 31 de diciembre.",
+   "url": "https://www.caf.com/es/capacitaciones/mooc-de-economia/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "uned-abierta-cursos",
+   "titulo": "Cursos abiertos de la UNED",
+   "organizacion": "UNED Abierta",
+   "tipo": "Curso",
+   "lugar": "España",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "proyectos"
+   ],
+   "temas": [
+    "Formación general"
+   ],
+   "razon": "El curso y la insignia son gratis.",
+   "requisito": "Crear una cuenta y elegir un curso del catálogo.",
+   "url": "https://unedabierta.uned.es/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z",
+   "enlaceGeneral": true
+  },
+  {
+   "id": "uned-cr-incidencia-politica",
+   "titulo": "Cursos de participación e incidencia política",
+   "organizacion": "U Abierta · UNED Costa Rica",
+   "tipo": "Curso",
+   "lugar": "Costa Rica",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "liderazgo",
+    "gobierno"
+   ],
+   "temas": [
+    "Participación ciudadana",
+    "Incidencia política"
+   ],
+   "razon": "La sección política reúne cursos de participación, liderazgo y gobierno local, a tu ritmo.",
+   "requisito": "Registrarse en la plataforma. No aclara si da certificado a personas de otros países.",
+   "url": "https://uabierta.uned.ac.cr/Categoria/Pol%C3%ADtico",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "defensoria-aula-derechos-humanos",
+   "titulo": "Cursos de derechos humanos para la comunidad",
+   "organizacion": "Defensoría del Pueblo de Bolivia",
+   "tipo": "Curso",
+   "lugar": "Bolivia",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "derecho"
+   ],
+   "temas": [
+    "Derechos humanos",
+    "Bolivia"
+   ],
+   "razon": "Es la sección abierta a cualquier persona.",
+   "requisito": "Crear una cuenta y revisar qué curso tiene inscripción abierta.",
+   "url": "https://academico.defensoria.gob.bo/cursos-categoria/3",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z",
+   "enlaceGeneral": true
+  },
+  {
+   "id": "jornadas-ciencia-politica-litoral-2027",
+   "titulo": "Paneles de estudiantes: 8.ª Jornadas de Ciencia Política del Litoral",
+   "organizacion": "Universidad Nacional del Litoral",
+   "tipo": "Evento",
+   "lugar": "Argentina",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-03-05",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "gobierno",
+    "liderazgo"
+   ],
+   "temas": [
+    "Ciencia política",
+    "Ponencia"
+   ],
+   "razon": "Es para presentar tu primer trabajo ante otros estudiantes. Se realiza el 27 y 28 de mayo en Santa Fe.",
+   "requisito": "Enviar un resumen de hasta 7 páginas por correo. Pregunta si aceptan exponer en línea, porque la página no lo dice.",
+   "url": "https://www.fhuc.unl.edu.ar/cienciapoliticalitoral/paneles-de-estudiantes/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "iighi-violencia-politica-nea-2027",
+   "titulo": "Jornadas Violencia, Política y Sociedad",
+   "organizacion": "IIGHI · CONICET",
+   "tipo": "Evento",
+   "lugar": "Argentina",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-05-26",
+   "cierreExacto": null,
+   "costo": "Arancel por definir",
+   "areas": [
+    "gobierno",
+    "derecho"
+   ],
+   "temas": [
+    "Historia política",
+    "Ponencia"
+   ],
+   "razon": "Es virtual y recibe propuestas de trabajos.",
+   "requisito": "Enviar un resumen hasta el 26 de mayo.",
+   "url": "https://iighi.conicet.gov.ar/iv-jornadas-violencia-politica-y-sociedad-en-el-nea-convocatoria-a-la-presentacion-de-trabajos/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "zooniverse-voluntariado",
+   "titulo": "Ayuda a investigaciones desde tu casa",
+   "organizacion": "Zooniverse",
+   "tipo": "Voluntariado",
+   "lugar": "Internacional",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "proyectos"
+   ],
+   "temas": [
+    "Datos",
+    "Investigación"
+   ],
+   "razon": "Clasificas fotos y documentos para proyectos de ciencia. Eliges cuánto tiempo das.",
+   "requisito": "No pide experiencia. La mayoría de los proyectos está en inglés.",
+   "url": "https://www.zooniverse.org/get-involved/volunteer",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "smithsonian-transcripcion",
+   "titulo": "Transcribe documentos históricos",
+   "organizacion": "Smithsonian",
+   "tipo": "Voluntariado",
+   "lugar": "Estados Unidos",
+   "modalidad": "Virtual",
+   "estado": "Permanente",
+   "cierre": null,
+   "cierreExacto": null,
+   "costo": "Gratis",
+   "areas": [
+    "comunicacion"
+   ],
+   "temas": [
+    "Historia",
+    "Archivo"
+   ],
+   "razon": "Ayudas a pasar a texto cartas y documentos antiguos.",
+   "requisito": "Leer inglés. No pide experiencia.",
+   "url": "https://transcription.si.edu/faqs",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "minoil-reponedor-dic-2026",
+   "titulo": "Reponedor de canal moderno",
+   "organizacion": "Minoil",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2026-12-31",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Ventas",
+    "Almacén"
+   ],
+   "razon": "Pide ser bachiller, sin título universitario.",
+   "requisito": "Bachiller y un año de experiencia.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/logistica-y-almacen/reponedor-canal-moderno-74796",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "bionic-mind-asesor-remoto-ene-2027",
+   "titulo": "Asesor comercial desde casa",
+   "organizacion": "Bionic Mind",
+   "tipo": "Empleo",
+   "lugar": "Bolivia",
+   "modalidad": "Virtual",
+   "estado": "Abierta",
+   "cierre": "2027-01-17",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Ventas",
+    "Trabajo remoto"
+   ],
+   "razon": "Se trabaja desde casa. Pagan solo por cada matrícula que logres, sin sueldo fijo.",
+   "requisito": "Los requisitos completos están en el aviso.",
+   "url": "https://trabajando.com.bo/trabajo/nacional/comercial-y-ventas/asesor-comercial-home-office-74679",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "mokaffee-barista-ene-2027",
+   "titulo": "Barista",
+   "organizacion": "Mokaffee",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-08",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Atención al cliente"
+   ],
+   "razon": "Es un trabajo de atención en cafetería.",
+   "requisito": "Un año de experiencia como barista.",
+   "url": "https://trabajando.com.bo/trabajo/la-paz/atencion-al-cliente/barista-74806",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "bisa-normalizacion-cartera-ene-2027",
+   "titulo": "Asistente de normalización de cartera",
+   "organizacion": "Banco BISA",
+   "tipo": "Empleo",
+   "lugar": "La Paz",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-05",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "puente"
+   ],
+   "temas": [
+    "Banca",
+    "Cobranza"
+   ],
+   "razon": "Acepta egresados, pero de carreras económicas.",
+   "requisito": "Egreso o licenciatura en área económica y dos años en cobranza.",
+   "url": "https://bancobisa.evaluar.com/trabajo/asistente-normalizacion-de-cartera-5/",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
+  },
+  {
+   "id": "mercantil-seguros-proyectos-ene-2027",
+   "titulo": "Ejecutivo de proyectos",
+   "organizacion": "Mercantil Santa Cruz Seguros",
+   "tipo": "Empleo",
+   "lugar": "Bolivia",
+   "modalidad": "Presencial",
+   "estado": "Abierta",
+   "cierre": "2027-01-03",
+   "cierreExacto": null,
+   "costo": "No informado",
+   "areas": [
+    "proyectos"
+   ],
+   "temas": [
+    "Proyectos"
+   ],
+   "razon": "Es un puesto de gestión de proyectos.",
+   "requisito": "Licenciatura y dos años de experiencia.",
+   "url": "https://trabajando.com.bo/trabajo/nacional/administracion-y-oficina/ejecutivo-de-proyectos-74759",
+   "nacional": true,
+   "desde": "Bolivia",
+   "afinidad": 5,
+   "alta": "2026-12-28T07:41:14.000Z",
+   "verificado": "2026-12-28T07:41:14.000Z"
   }
  ]
 }
